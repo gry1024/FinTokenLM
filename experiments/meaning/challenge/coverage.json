@@ -1,0 +1,102 @@
+{
+ "cohort": {
+  "n": 255820,
+  "markets": 32,
+  "eligible": 52921,
+  "matched": {
+   "pairs": 24306,
+   "markets": 32,
+   "changed": 12782,
+   "changed_markets": 32,
+   "rows": 48612,
+   "percent_all": 19.00242357907904,
+   "percent_changed": 52.58783839381223,
+   "percent_pool": 19.00242357907904
+  },
+  "dense": {
+   "pairs": 6062,
+   "markets": 31,
+   "changed": 3896,
+   "changed_markets": 31,
+   "rows": 12124,
+   "percent_all": 4.739269799077476,
+   "percent_changed": 64.26921807984164,
+   "percent_pool": 14.274277102759726
+  }
+ },
+ "early": {
+  "n": 113551,
+  "markets": 16,
+  "eligible": 21049,
+  "matched": {
+   "pairs": 9700,
+   "markets": 16,
+   "changed": 5019,
+   "changed_markets": 16,
+   "rows": 19400,
+   "percent_all": 17.0848341273965,
+   "percent_changed": 51.74226804123711,
+   "percent_pool": 17.0848341273965
+  },
+  "dense": {
+   "pairs": 6409,
+   "markets": 16,
+   "changed": 3422,
+   "changed_markets": 16,
+   "rows": 12818,
+   "percent_all": 11.288319785823111,
+   "percent_changed": 53.39366515837104,
+   "percent_pool": 17.794127854515168
+  }
+ },
+ "transfer": {
+  "n": 249124,
+  "markets": 30,
+  "eligible": 58571,
+  "matched": {
+   "pairs": 26749,
+   "markets": 30,
+   "changed": 13487,
+   "changed_markets": 30,
+   "rows": 53498,
+   "percent_all": 21.474446460397232,
+   "percent_changed": 50.42057647014842,
+   "percent_pool": 21.474446460397232
+  },
+  "dense": {
+   "pairs": 8182,
+   "markets": 29,
+   "changed": 4138,
+   "changed_markets": 28,
+   "rows": 16364,
+   "percent_all": 6.56861643197765,
+   "percent_changed": 50.57443167929602,
+   "percent_pool": 19.412085695983297
+  }
+ },
+ "prior": {
+  "n": 89816,
+  "markets": 14,
+  "eligible": 15414,
+  "matched": {
+   "pairs": 7109,
+   "markets": 14,
+   "changed": 4000,
+   "changed_markets": 14,
+   "rows": 14218,
+   "percent_all": 15.83014162287343,
+   "percent_changed": 56.26670417780279,
+   "percent_pool": 15.83014162287343
+  },
+  "dense": {
+   "pairs": 3906,
+   "markets": 14,
+   "changed": 2117,
+   "changed_markets": 14,
+   "rows": 7812,
+   "percent_all": 8.69778213235949,
+   "percent_changed": 54.19866871479775,
+   "percent_pool": 17.598954695983238
+  }
+ }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "query": {
+      "symbol": "FILUSDT",
+      "fromId": 266890761,
+      "limit": 2
+    },
+    "result": [
+      {
+        "id": 266890761,
+        "price": "0.32000000",
+        "qty": "31.62000000",
+        "quoteQty": "10.11840000",
+        "time": 1760131305864,
+        "isBuyerMaker": false,
+        "isBestMatch": true
+      },
+      {
+        "id": 266890762,
+        "price": "0.62600000",
+        "qty": "4.74000000",
+        "quoteQty": "2.96724000",
+        "time": 1760131305867,
+        "isBuyerMaker": false,
+        "isBestMatch": true
+      }
+    ]
+  },
+  {
+    "query": {
+      "symbol": "FILUSDT",
+      "fromId": 266906925,
+      "limit": 2
+    },
+    "result": [
+      {
+        "id": 266906925,
+        "price": "2.59600000",
+        "qty": "7991.91000000",
+        "quoteQty": "20746.99836000",
+        "time": 1760131465447,
+        "isBuyerMaker": false,
+        "isBestMatch": true
+      },
+      {
+        "id": 266906926,
+        "price": "0.63500000",
+        "qty": "100.41000000",
+        "quoteQty": "63.76035000",
+        "time": 1760131465476,
+        "isBuyerMaker": true,
+        "isBestMatch": true
+      }
+    ]
+  },
+  {
+    "query": {
+      "symbol": "FILUSDT",
+      "fromId": 266895092,
+      "limit": 2
+    },
+    "result": [
+      {
+        "id": 266895092,
+        "price": "0.99300000",
+        "qty": "399.91000000",
+        "quoteQty": "397.11063000",
+        "time": 1760131364948,
+        "isBuyerMaker": true,
+        "isBestMatch": true
+      },
+      {
+        "id": 266895093,
+        "price": "1.02700000",
+        "qty": "75.23000000",
+        "quoteQty": "77.26121000",
+        "time": 1760131365006,
+        "isBuyerMaker": true,
+        "isBestMatch": true
+      }
+    ]
+  },
+  {
+    "query": {
+      "symbol": "PORTALUSDT",
+      "fromId": 50671597,
+      "limit": 2
+    },
+    "result": [
+      {
+        "id": 50671597,
+        "price": "0.01394000",
+        "qty": "1095.10000000",
+        "quoteQty": "15.26569400",
+        "time": 1797155559147,
+        "isBuyerMaker": true,
+        "isBestMatch": true
+      },
+      {
+        "id": 50671598,
+        "price": "0.01403000",
+        "qty": "927.20000000",
+        "quoteQty": "13.00861600",
+        "time": 1797155559160,
+        "isBuyerMaker": false,
+        "isBestMatch": true
+      }
+    ]
+  }
+]

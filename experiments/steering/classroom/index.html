@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' file:; style-src 'unsafe-inline'; base-uri 'none'">
+<title>QuantLLM · 双读者协同预警实验</title>
+<style>
+:root{--ink:#142336;--muted:#536479;--line:#d8e1e8;--teal:#006858;--green:#0a7764;--purple:#6343a8;--warn:#a44706;--stone:#f3f6f8;--mono:ui-monospace,'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{background:var(--stone);color:var(--ink);margin:0;font:14px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit;cursor:pointer}
+button,select{border:1px solid var(--line);background:white;border-radius:6px;min-height:34px;padding:6px 13px;font-weight:550}
+button:hover,select:hover{border-color:#8da5b6}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #44abdc;outline-offset:2px}
+button[aria-pressed=true],button.solid{color:white;background:var(--ink);border-color:var(--ink)}
+button.solid:hover{background:#2a4458}
+a{color:var(--teal)}b,strong{font-weight:650}
+h1,h2,p,h3{margin:0}
+h1{font-size:clamp(24px,2.4vw,34px);font-weight:700;line-height:1.3;letter-spacing:-.5px}
+h2{font-size:17px;font-weight:650}
+h3{font-size:20px;font-weight:650}
+small,.small{font-size:12px;color:var(--muted)}
+.sub{font-size:13px;color:var(--muted)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wrap{flex-wrap:wrap}
+.mono,code{font-family:var(--mono)}
+.mono{letter-spacing:-.25px}
+code{overflow-wrap:anywhere}
+.max{max-width:1210px;margin:auto;padding-inline:26px}
+header{background:white;border-bottom:1px solid var(--line)}
+header>.row{height:53px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.brand svg{width:24px;height:22px}
+.crumb{color:var(--muted);font-size:13px;font-weight:500;padding-left:12px;border-left:1px solid var(--line)}
+main{padding-block:25px 36px}
+.intro{margin-bottom:17px}
+.intro p{margin-top:5px}
+.chooser{display:flex;gap:5px;flex-wrap:wrap}
+.chooser button{font-family:var(--mono);font-size:13px;padding:7px 12px}
+.sheet{background:white;border:1px solid var(--line);border-radius:11px;box-shadow:0 2px 3px #223f5505;overflow:hidden}
+.strip{padding:15px 20px 17px}
+.guide{display:flex;gap:14px;font-size:12px;align-items:center}
+.green{color:var(--teal)}
+.violet{color:var(--purple)}
+.tokens{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:5px;margin-top:11px}
+.tokens button{padding:6px 1px 7px;min-width:0;display:grid;gap:2px;justify-items:center;line-height:1.4}
+.tokens button:hover{background:#f1f7f7;border-color:#85aaac}
+.tokens button[aria-pressed=true]{background:#e2f3ed;color:#063831;border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.tokens b{font-size:12px;letter-spacing:.1px}
+.tokens .bits{font:600 clamp(11px,1vw,14px)/1.3 var(--mono)}
+.bits span:last-child{margin-left:2px}
+.explain{display:flex;justify-content:space-between;margin-top:10px;gap:8px;flex-wrap:wrap}
+.command{display:flex;justify-content:space-between;align-items:center;margin:17px 0 10px;gap:14px;flex-wrap:wrap}
+.range{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:13px}
+input[type=range]{width:165px;accent-color:var(--teal)}
+output{font-family:var(--mono);font-size:17px;font-weight:650;width:39px;text-align:right}
+.link{color:var(--teal);background:none;min-height:26px;padding:0 5px;border:0;font-size:13px}
+.link:hover{text-decoration:underline}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{padding:17px 20px 16px}
+.role{font-weight:500;color:var(--muted);margin-left:9px;font-size:14px}
+.state{padding:3px 9px;border-radius:5px;background:#e9eff4;font-size:13px;color:#405169;font-weight:600}
+.on{background:#e0f2ec;color:var(--teal)}
+.warning{background:#fff1dc;color:var(--warn)}
+.effect{display:flex;align-items:center;gap:20px;margin:12px 0 6px}
+.num{display:grid;gap:0}
+.num strong{font-size:clamp(25px,2.8vw,37px);font-family:var(--mono);line-height:1.3;letter-spacing:-1.7px}
+.num.old strong{color:#607184;font-weight:520}
+.num.next strong{color:var(--teal)}
+.arr{font-size:23px;color:#81919f;padding-top:15px}
+.explaincode{line-height:1.6;min-height:21px}
+.settle{display:grid;grid-template-columns:1fr 123px;align-items:center;gap:10px;border-top:1px solid var(--line);margin-top:13px;padding-top:10px}
+.settle b{font-size:16px}
+.settle svg{width:100%;height:52px}
+.pending{border-top:1px solid var(--line);padding-top:12px;margin-top:13px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#annual{margin-top:16px}
+#annual>.row{padding:14px 20px 10px}
+#annual h2{margin-bottom:2px}
+.comparator{display:flex;align-items:center;gap:9px;font-size:13px}
+.scores{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;padding:10px 20px 12px;align-items:center;gap:8px}
+.scores>div{display:grid;gap:2px}
+.scores+.scores{border-top:1px solid #e6ecf1}
+.scores b{font-size:16px;font-weight:650;line-height:1.3}
+.scores .mono{font-size:19px}
+.scores .sub,.scores .small{font-size:12px}
+.chip{font-size:12px;font-weight:500;color:var(--muted);margin-right:5px}
+.good{color:var(--teal)}
+.cost{color:var(--warn)}
+.note{border-top:1px solid #e6ecf1;background:#f9fbfc;padding:11px 20px}
+details{margin-top:13px}
+summary{padding:12px 20px;cursor:pointer;font-weight:600}
+details[open] summary{border-bottom:1px solid var(--line)}
+details .inside{padding:14px 20px 18px;display:grid;gap:10px}
+.inside p{line-height:1.7}
+#blocks{display:grid;gap:7px}
+#blocks div{overflow-wrap:anywhere}
+footer{margin-top:16px;line-height:1.8}
+[hidden]{display:none!important}
+@media(max-width:960px){.tokens{grid-template-columns:repeat(8,minmax(0,1fr))}.tokens .bits{font-size:13px}.scores{grid-template-columns:1fr 1fr 1fr 1fr}.effect{gap:12px}.role{font-size:13px}.max{padding-inline:18px}.duo{gap:10px}.card{padding:15px}}
+@media(max-width:690px){.max{padding-inline:13px}.duo{grid-template-columns:1fr}.guide{gap:9px}.strip{padding:12px}.tokens{gap:4px}.tokens b{font-size:10px}.tokens .bits{font-size:11px}.intro{gap:13px}.chooser{width:100%}.chooser button{flex-grow:1;padding:7px 3px}.scores{grid-template-columns:1fr 1fr;padding:12px 15px;gap:12px 5px}.scores .mono{font-size:17px}.scores b{font-size:14px}#annual>.row{padding:13px 15px}.command{gap:10px}.range{width:100%;gap:6px}input[type=range]{flex:1;min-width:90px}.command .solid{width:100%}.note{padding-inline:15px}.brand{font-size:15px}.crumb{font-size:12px}.intro p{font-size:13px}main{padding-top:17px}.settle{grid-template-columns:1fr 100px}.effect{gap:18px}.num strong{font-size:30px}.scoretitle{padding-bottom:4px}.scores .sub{font-size:11px}.desk{display:none}}
+@media(max-width:440px){.tokens{grid-template-columns:repeat(4,minmax(0,1fr))}.tokens button{display:flex;justify-content:space-around;align-items:center;padding:6px 3px}.tokens .bits{font-size:10px}.tokens b{font-size:10px}.guide{font-size:12px}.row{gap:8px}.intro{gap:12px}.role{font-size:12px}.effect{gap:12px}.num strong{font-size:28px}.card{padding:13px}.small{font-size:12px}}
+@media(min-width:961px) and (max-height:860px){main{padding-top:13px}header>.row{height:41px}.intro{margin-bottom:12px}.strip{padding:11px 20px}.tokens{margin-top:8px}.explain{margin-top:7px}.command{margin:11px 0 8px}.card{padding:13px 20px 12px}.effect{margin-top:7px}.settle{padding-top:6px;margin-top:10px}#annual{margin-top:11px}#annual>.row{padding-block:10px 6px}.scores{padding-block:9px}}
+@media(max-width:690px){.range{width:100%}.command .solid{width:auto;flex:1}.comparator{gap:5px}.comparator select{padding-inline:6px}}
+</style>
+</head>
+<body>
+<header><div class="max row">
+<div class="brand"><svg viewBox="0 0 24 22" aria-hidden="true"><path d="M1 2H5V20H1Z M7 2H11V12H7Z M13 2H17V17H13Z" fill="#006858"/><path d="M19 2H23V8H19Z M19 10H23V20H19Z" fill="#6343a8"/></svg>QuantLLM <span class="crumb">双读者实验</span></div>
+<div class="small">历史回放 · UTC</div>
+</div></header>
+<main class="max">
+<div class="row wrap intro">
+<div><h1>同一个词，两份预警</h1><p class="sub">基于市场共同语言的跨资产协同预测：每个交易对仅传输 5 位行为词，既服务自身风险预警，又聚合全部 16 个词为其他市场提供跨币情景修正。</p></div>
+<div id="chooser" class="chooser" aria-label="回放时刻"></div>
+</div>
+<noscript>请启用浏览器脚本，或在本目录运行 python3 replay.py。</noscript>
+<p id="err" role="alert" hidden></p>
+<section class="sheet strip">
+<div class="row wrap"><h2>16 个交易对 <span class="role">每整点合计 10 字节</span></h2>
+<div class="guide"><span class="green">前 3 位 · 预期风险</span><span class="violet">后 2 位 · 档内方向</span></div></div>
+<div id="tokens" class="tokens" aria-label="切换本地交易对"></div>
+<div class="explain small"><div id="decode"></div><span class="desk">点选交易对查看本地预报，跨币预报读取全部 16 个词</span></div>
+</section>
+<div class="command">
+<div class="range"><label for="level">越线概率 ≥</label><output id="cut" for="level">20%</output>
+<input id="level" aria-label="提醒概率百分比" type="range" min="5" max="40" step="1" value="20"><button class="link" id="reset">复位</button></div>
+<label class="comparator">J32 对比 <select id="ref" aria-label="更换对照"><option value="none">不收词</option><option value="W">原条件词 W</option><option value="D5">只发方向 D5</option><option value="Grid">等宽双轴 Grid</option></select></label>
+<button class="solid" id="reveal" aria-expanded="false">揭晓实际波动</button>
+</div>
+<section class="duo" id="cards" aria-live="polite"></section>
+<section class="sheet" id="annual">
+<div class="row wrap">
+<div><h2 id="yearTitle">把这条提醒规则用一年</h2><p class="small">2025.08 — 2026.07 · 全部可结算的市场小时 · 统计随提醒线变化</p></div>
+<span class="sub" id="reftext"></span>
+</div>
+<div id="scores"></div>
+<p class="note small" id="note"></p>
+</section>
+<details class="sheet">
+<summary>打开原始字节，复算两边的概率</summary>
+<div class="inside sub">
+<p id="bytes"></p>
+<p id="lookup"></p>
+<p id="logit"></p>
+<p id="alt"></p>
+<div id="blocks"></div>
+<p>实际波动按 12 段五分钟波动的平方和开根号。每段由 20 个 15 秒对数收益计算，以基点表示。越过该交易对当月预先固定的波动警戒线才算发生事件。拖动的提醒线只决定报不报警。</p>
+</div>
+</details>
+<footer class="small">以上为币安现货历史验证记录。样例选取自双端同时跨过 20% 门槛的整点，按固定顺序呈现首次双命中与双误报案例以演示计算流程。百分位区间按同一时刻全部交易对同步抽取 168 小时循环块（共 6,000 次）并折算为全年预报口径。敏感性分析滑条用于观察不同门槛响应。全年统计覆盖同年 16 个发送交易对与 32 个接收交易对的预报表现。10 字节仅计整点行为词编码，通信双方同步共享词典、参数与时钟。<br>完整窗口从起报 5 分钟后开始，持续 60 分钟。浏览器不联网。可运行 <code>python3 replay.py</code> 复算。</footer>
+</main>
+<script>
+window.addEventListener('error',()=>{const p=document.getElementById('err'); p.hidden=false; p.textContent='历史资料未能载入或复算失败。请带上同目录的 ticks.js 和 year.js 后刷新。';});
+</script>
+<script src="ticks.js"></script>
+<script src="year.js"></script>
+<script>
+"use strict";
+const $ = k => document.getElementById(k);
+const pct = x => (x*100).toFixed(2)+'%';
+const signed = n => (n>0?'+':'')+String(n).replace('-','−');
+const comma = n => n.toLocaleString('en-US');
+const fixed = x => x.toFixed(2);
+const clip = (x,a,b) => Math.max(a,Math.min(b,x));
+const bits = n => n.toString(2).padStart(5,'0');
+const bitTag = n => '<span class="bits mono"><span class="green">'+bits(n).slice(0,3)+'</span><span class="violet">'+bits(n).slice(3)+'</span></span>';
+
+const rv = d => Math.sqrt(d.blocks.reduce((a,x)=>a+x*x,0));
+function interpret(d) {
+  const words = d.hex.split('').map(c=>parseInt(c,16).toString(2).padStart(4,'0')).join('').match(/.{5}/g).map(s=>parseInt(s,2));
+  const average = words.reduce((sum,k)=>sum+d.score[k],0)/words.length;
+  const r=d.receiver;
+  const delta = clip(r.rate*(average-r.local),-1.25,1.25);
+  const x=clip(r.x,1e-6,1-1e-6);
+  const remote=1/(1+Math.exp(-Math.log(x/(1-x))-delta));
+  const own=words.map((k,i)=>d.table[d.senders[i].R][k]);
+  if(words.length!==16 || Math.abs(own[d.focus]-d.checks.source)>1e-12 || Math.abs(remote-d.checks.remote)>1e-12 || [...d.senders,r].some(s=>Math.abs(rv(s)-s.rv)>1e-9)) throw new Error('历史记录复算失败');
+  return {...d,words,average,delta,remote,own};
+}
+const stored=TICKS.map(interpret);
+let selected=0, focus=0, revealed=false;
+function setCase(j) {
+  selected=j; focus=stored[j].focus; revealed=false;
+  const d=stored[j];
+  $('chooser').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(j===i)));
+  $('tokens').innerHTML=d.senders.map((s,i)=>'<button type="button" aria-label="查看 '+s.symbol+'，编号 '+d.words[i]+'"><b>'+s.symbol+'</b>'+bitTag(d.words[i])+'</button>').join('');
+  $('tokens').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{focus=i;render()});
+  render();
+}
+function spark(row){
+  let accum=0;
+  const cum=[0,...row.blocks.map(v=>Math.sqrt(accum+=v*v))];
+  const max=Math.max(cum[12],row.gate)*1.08;
+  const y=n=>50-46*n/max;
+  const points=cum.map((v,i)=>(i*10+1)+','+y(v)).join(' ');
+  const middle=y(row.gate);
+  const top=y(cum[12]);
+  return '<svg viewBox="0 0 124 54" role="img" aria-label="每五分钟累计实现波动，虚线为警戒线"><path d="M1 50H121" stroke="#dae3ea"/><path d="M1 '+middle+' H121" stroke="#7c7288" stroke-dasharray="4 3"/><polyline points="'+points+'" fill="none" stroke="#006858" stroke-width="2.2"/><circle cx="121" cy="'+top+'" r="2.6" fill="#006858"/></svg>';
+}
+function card(side,d,row,p,q,cut,why) {
+  const isOwn=side==='sender', old=p>=cut, now=q>=cut, event=rv(row)>row.gate;
+  const change=old===now?(now?'维持提醒':'继续观察'):(now?'新增提醒':'取消提醒');
+  let outcome=now?(event?'命中':'误报'):(event?'漏报':'未越线');
+  let style=revealed?(event===now?'on':'warning'):(now?'on':'');
+  let subtitle=isOwn?'本地预报':'跨币预报';
+  let before=$('ref').value==='none'?(isOwn?'已有波动档 R':'已有连续模型 X'):$('ref').selectedOptions[0].textContent;
+  let after=isOwn?'本地词 J32':'16 个词 J32';
+  let title='<div class="row"><h3>'+row.symbol+'<span class="role">'+subtitle+'</span></h3><span class="state '+style+'">'+change+(revealed?' · '+outcome:'')+'</span></div>';
+  let probs='<div class="effect"><div class="num old"><span class="small">'+before+'</span><strong>'+pct(p)+'</strong></div><span class="arr" aria-hidden="true">→</span><div class="num next"><span class="small">'+after+'</span><strong>'+pct(q)+'</strong></div></div>';
+  let line='<p class="sub explaincode">'+why+'</p>';
+  let window=d.start.slice(-5)+'–'+d.stop.slice(-5)+' UTC';
+  let settle='<div class="pending small"><span>验证时段 '+window+'</span><span>波动警戒线 '+fixed(row.gate)+' bp</span></div>';
+  if(revealed) settle='<div class="settle"><div><b>实际 '+fixed(rv(row))+' bp</b><span class="sub"> '+(event?'&gt;':'≤')+' '+fixed(row.gate)+' bp</span><div class="small">'+window+' · 累计波动与警戒线</div></div>'+spark(row)+'</div>';
+  return '<article class="sheet card">'+title+probs+line+settle+'</article>';
+}
+function annual(cut){
+  const key=$('ref').value;
+  const label=$('ref').selectedOptions[0].textContent;
+  $('reftext').textContent='J32 相对「'+label+'」的变化';
+  const notes={none:'本地已有前一小时波动档，跨币读者已有连续模型概率。',W:'原词 W 优先保留条件分布。两种编码都只发 5 位。',D5:'D5 直接把原始位移分成 32 档，同样是 5 位，输入与 J32 不同。',Grid:'等宽双轴沿用同一风险与方向分数，改用固定宽度的 8 × 4 个格子。'};
+  $('yearTitle').textContent='全年以 '+cut+'% 为提醒线';
+  $('scores').innerHTML=['sender','cross'].map(role=>{
+    const a=YEAR[role], src=role==='sender';
+    const r=a.groups[key], j=a.groups.J32;
+    const [tp,fp,more,lost,extra,fewer]=r[cut];
+    const gain=100*(1-j.brier/r.brier);
+    const ci=r.intervals[cut].map(pair=>'['+pair.map(x=>signed(x.toFixed(1))).join(', ')+']');
+    const tone=(n)=>n===0?'':(n>0?'good':'cost');
+    const name=src?'本地 · 16 个交易对':'跨币 · 32 个交易对';
+    return '<div class="scores"><div><b>'+name+'</b><span class="sub">'+comma(a.n)+' 次预报</span></div>'+
+      '<div><span><span class="chip">命中</span><b class="mono '+tone(more-lost)+'">'+signed(more-lost)+'</b></span><span class="sub">新增 '+comma(more)+'，丢失 '+comma(lost)+'</span><span class="small">95% 区间 '+ci[0]+'</span></div>'+
+      '<div><span><span class="chip">误报</span><b class="mono '+tone(fewer-extra)+'">'+signed(extra-fewer)+'</b></span><span class="sub">新增 '+comma(extra)+'，撤销 '+comma(fewer)+'</span><span class="small">95% 区间 '+ci[1]+'</span></div>'+
+      '<div><span><span class="chip">Brier 降幅</span><b class="mono '+tone(gain)+'">'+signed(gain.toFixed(3))+'%</b></span><span class="sub">'+r.brier.toFixed(6)+' → '+j.brier.toFixed(6)+'</span></div></div>';
+  }).join('');
+  $('note').textContent=notes[key]+'命中和误报为 J32 相对“'+label+'”的净变化。区间按整周同步重抽估算。Brier 衡量概率预测的均方误差，降幅为正表示预测精度提升，且独立于提醒门槛设定。';
+}
+function render(){
+  const d=stored[selected],s=d.senders[focus],k=d.words[focus],r=d.receiver;
+  const h=Number($('level').value);
+  $('cut').value=h+'%';
+  $('level').setAttribute('aria-valuetext',h+'%');
+  $('reveal').textContent=revealed?'隐藏实际结果':'揭晓实际波动';
+  $('reveal').setAttribute('aria-expanded',String(revealed));
+  $('tokens').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===focus)));
+  $('decode').innerHTML='<b>'+s.symbol+'</b>　'+bitTag(k)+' = 编号 '+k+'　风险档 '+Math.floor(k/4)+'，组内方向档 '+(k%4)+'，标准化位移均值 '+d.direction[k].toFixed(3);
+  const neg=d.words.filter(id=>d.direction[id]<0).length;
+  $('cards').innerHTML=card('sender',d,s,s[$('ref').value]??d.base[s.R],d.own[focus],h/100,'拿过去一小时的波动档 <b>'+s.R+'</b> 和编号 <b>'+k+'</b> 一起查表。')+
+   card('cross',d,r,r[$('ref').value]??r.x,d.remote,h/100,'按历史均值还原，<b>'+neg+' / 16</b> 个交易对的位移为负。');
+  $('bytes').innerHTML='<b>10 字节原文</b>　<code>'+d.hex.match(/../g).join(' ')+'</code><br>从高位起每 5 位一组，依次为 <code>'+d.words.join(' ')+'</code>。编号和档位从 0 计。';
+  $('lookup').innerHTML='<b>'+s.symbol+' 本地读表</b>　<code>R['+s.R+'] = '+d.base[s.R].toFixed(6)+'　J['+s.R+']['+k+'] = '+d.own[focus].toFixed(6)+'</code>。按 2025 年 7 月的条件分布造词，用 8、9 月已结算的发送组资料校准。';
+  $('logit').innerHTML='<b>'+r.symbol+' 跨币修正</b>　16 个编号查表所得分数平均为 '+d.average.toFixed(6)+'。扣去本地资料可解释的 '+r.local.toFixed(6)+'，乘 '+r.rate.toFixed(6)+' 再限于 ±1.25，得到对数胜算修正 '+signed(d.delta.toFixed(6))+'。<br><code>sigmoid(logit('+r.x.toFixed(6)+') '+(d.delta>=0?'+':'−')+' '+Math.abs(d.delta).toFixed(6)+') = '+d.remote.toFixed(6)+'</code>。';
+  $('alt').innerHTML='<b>若只发方向 D5</b>　同一时点，'+s.symbol+' 报 '+pct(s.D5)+'，'+r.symbol+' 报 '+pct(r.D5)+'。这条对照使用原始位移，J32 只使用量化前的 66 维条件分布。';
+  $('blocks').innerHTML=revealed?[s,r].map(o=>'<div><b>'+o.symbol+' 的 12 段波动</b>（bp）　<code>'+o.blocks.map(b=>b.toFixed(4)).join(' · ')+'</code></div>').join(''):'<span>揭晓结果后可查看 12 段实测波动。</span>';
+  annual(h);
+}
+$('chooser').innerHTML=stored.map(d=>'<button>'+d.utc+'</button>').join('');
+$('chooser').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>setCase(i));
+$('level').oninput=render;
+$('ref').onchange=render;
+$('reset').onclick=()=>{$('level').value=20;$('ref').value='none';setCase(selected)};
+$('reveal').onclick=()=>{revealed=!revealed; render()};
+setCase(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="690" viewBox="0 0 1400 690" role="img" aria-labelledby="title desc">
+<title id="title">两套模型为什么能互补</title><desc id="desc">左边是组合相对连续对照的降损曲线，右边是固定四分之一权重后各自重训的不同对照。</desc>
+<style>text{font-family:Inter,Arial,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}.id{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}</style>
+<rect x="0" y="0" width="1400" height="690" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="30" y="44" fill="#172741" font-size="30" font-weight="700" text-anchor="start" class="label">让行为读者修正连续模型，修正多少才合适？</text>
+<circle cx="928" cy="35" r="8" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="945" y="43" fill="#172741" font-size="19" font-weight="600" text-anchor="start" class="label">另外 30 个市场</text>
+<rect x="1154" y="28" width="14" height="14" rx="0" fill="#08695B" stroke="none" stroke-width="1"/>
+<text x="1178" y="43" fill="#172741" font-size="19" font-weight="600" text-anchor="start" class="label">更早 14 个市场</text>
+<path d="M30 70 L1370 70" stroke="#172741" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<text x="30" y="115" fill="#172741" font-size="23" font-weight="700" text-anchor="start" class="label">改变行为读者的权重</text>
+<text x="30" y="151" fill="#52617A" font-size="18" font-weight="400" text-anchor="start" class="label">相对单用连续模型 X 的 Brier 降幅（%）</text>
+<text x="665" y="115" fill="#172741" font-size="23" font-weight="700" text-anchor="start" class="label">同样取四分之一，只换第二位读者</text>
+<text x="665" y="151" fill="#52617A" font-size="18" font-weight="400" text-anchor="start" class="label">固定方案比每一种对照少犯多少错？相对 Brier 降幅（%）</text>
+<path d="M109 202.8 L580 202.8" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="89" y="208.8" fill="#52617A" font-size="17" font-weight="500" text-anchor="end" class="id">+0.5</text>
+<path d="M109 291.8 L580 291.8" stroke="#172741" stroke-width="1.6" stroke-dasharray="none" fill="none"/>
+<text x="89" y="297.8" fill="#52617A" font-size="17" font-weight="500" text-anchor="end" class="id">0</text>
+<path d="M109 380.8 L580 380.8" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="89" y="386.8" fill="#52617A" font-size="17" font-weight="500" text-anchor="end" class="id">-0.5</text>
+<path d="M109 469.8 L580 469.8" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="89" y="475.8" fill="#52617A" font-size="17" font-weight="500" text-anchor="end" class="id">-1.0</text>
+<path d="M109 558.8 L580 558.8" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="89" y="564.8" fill="#52617A" font-size="17" font-weight="500" text-anchor="end" class="id">-1.5</text>
+<path d="M109 558.8 L109 564.8" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="109" y="591" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="id">0%</text>
+<path d="M226.75 558.8 L226.75 564.8" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="226.75" y="591" fill="#172741" font-size="18" font-weight="700" text-anchor="middle" class="id">25%</text>
+<path d="M344.5 558.8 L344.5 564.8" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="344.5" y="591" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="id">50%</text>
+<path d="M462.25 558.8 L462.25 564.8" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="462.25" y="591" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="id">75%</text>
+<path d="M580 558.8 L580 564.8" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="580" y="591" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="id">100%</text>
+<text x="358" y="622" fill="#172741" font-size="17" font-weight="500" text-anchor="middle" class="label">行为读者 T 在组合中的占比</text>
+<path d="M226.75 169 L226.75 558.8" stroke="#A8411E" stroke-width="1.5" stroke-dasharray="5,5" fill="none"/>
+<text x="237.75" y="192" fill="#A8411E" font-size="17" font-weight="600" text-anchor="start" class="label">事先固定 25%</text>
+<path d="M628 103 L628 608" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<rect x="653" y="484" width="717" height="77" rx="6" fill="#F5F7FB" stroke="none" stroke-width="1"/>
+<path d="M850 177 L850 561" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="850" y="591" fill="#52617A" font-size="17" font-weight="400" text-anchor="middle" class="id">-0.2</text>
+<path d="M938 177 L938 561" stroke="#172741" stroke-width="1.6" stroke-dasharray="none" fill="none"/>
+<text x="938" y="591" fill="#52617A" font-size="17" font-weight="400" text-anchor="middle" class="id">0</text>
+<path d="M1026 177 L1026 561" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="1026" y="591" fill="#52617A" font-size="17" font-weight="400" text-anchor="middle" class="id">+0.2</text>
+<path d="M1114 177 L1114 561" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="1114" y="591" fill="#52617A" font-size="17" font-weight="400" text-anchor="middle" class="id">+0.4</text>
+<path d="M1202 177 L1202 561" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="1202" y="591" fill="#52617A" font-size="17" font-weight="400" text-anchor="middle" class="id">+0.6</text>
+<text x="665" y="221" fill="#172741" font-size="18" font-weight="500" text-anchor="start" class="label">只用连续模型 X</text>
+<text x="665" y="298" fill="#172741" font-size="18" font-weight="500" text-anchor="start" class="label">第二套去掉 W</text>
+<text x="665" y="375" fill="#172741" font-size="18" font-weight="500" text-anchor="start" class="label">第二套另训 X</text>
+<text x="665" y="452" fill="#172741" font-size="18" font-weight="500" text-anchor="start" class="label">第二套读形态</text>
+<text x="665" y="529" fill="#52617A" font-size="18" font-weight="500" text-anchor="start" class="label">第二套读强度档</text>
+<polyline points="109.00,291.80 111.36,290.42 113.71,289.06 116.06,287.73 118.42,286.43 120.78,285.15 123.13,283.90 125.48,282.67 127.84,281.47 130.19,280.29 132.55,279.14 134.91,278.02 137.26,276.92 139.62,275.85 141.97,274.80 144.32,273.78 146.68,272.78 149.03,271.81 151.39,270.87 153.75,269.95 156.10,269.06 158.45,268.19 160.81,267.35 163.16,266.54 165.52,265.75 167.88,264.98 170.23,264.25 172.59,263.53 174.94,262.85 177.30,262.19 179.65,261.55 182.00,260.94 184.36,260.36 186.72,259.80 189.07,259.27 191.43,258.77 193.78,258.29 196.13,257.83 198.49,257.40 200.84,257.00 203.20,256.62 205.56,256.27 207.91,255.95 210.26,255.65 212.62,255.37 214.98,255.13 217.33,254.90 219.69,254.71 222.04,254.54 224.39,254.39 226.75,254.27 229.11,254.18 231.46,254.11 233.81,254.07 236.17,254.05 238.53,254.06 240.88,254.10 243.24,254.16 245.59,254.24 247.94,254.36 250.30,254.49 252.66,254.66 255.01,254.85 257.37,255.06 259.72,255.31 262.08,255.57 264.43,255.87 266.78,256.18 269.14,256.53 271.50,256.90 273.85,257.29 276.20,257.72 278.56,258.16 280.91,258.64 283.27,259.14 285.62,259.66 287.98,260.21 290.34,260.79 292.69,261.39 295.05,262.02 297.40,262.67 299.75,263.35 302.11,264.06 304.47,264.79 306.82,265.54 309.17,266.33 311.53,267.13 313.88,267.97 316.24,268.83 318.60,269.71 320.95,270.62 323.31,271.56 325.66,272.52 328.01,273.51 330.37,274.53 332.73,275.57 335.08,276.63 337.44,277.72 339.79,278.84 342.14,279.98 344.50,281.15 346.86,282.35 349.21,283.57 351.56,284.81 353.92,286.09 356.27,287.38 358.63,288.71 360.99,290.06 363.34,291.43 365.69,292.83 368.05,294.26 370.41,295.71 372.76,297.19 375.12,298.69 377.47,300.22 379.83,301.78 382.18,303.36 384.53,304.97 386.89,306.60 389.25,308.26 391.60,309.94 393.95,311.65 396.31,313.39 398.67,315.15 401.02,316.94 403.38,318.75 405.73,320.59 408.08,322.45 410.44,324.34 412.80,326.26 415.15,328.20 417.50,330.17 419.86,332.16 422.22,334.18 424.57,336.23 426.93,338.30 429.28,340.39 431.64,342.51 433.99,344.66 436.35,346.84 438.70,349.04 441.06,351.26 443.41,353.51 445.76,355.79 448.12,358.09 450.47,360.42 452.83,362.77 455.19,365.15 457.54,367.56 459.89,369.99 462.25,372.45 464.61,374.93 466.96,377.44 469.31,379.97 471.67,382.53 474.03,385.12 476.38,387.73 478.74,390.37 481.09,393.03 483.44,395.72 485.80,398.44 488.16,401.18 490.51,403.94 492.87,406.73 495.22,409.55 497.58,412.40 499.93,415.26 502.28,418.16 504.64,421.08 507.00,424.03 509.35,427.00 511.70,430.00 514.06,433.02 516.41,436.07 518.77,439.15 521.12,442.25 523.48,445.38 525.84,448.53 528.19,451.71 530.55,454.91 532.90,458.14 535.25,461.40 537.61,464.68 539.97,467.99 542.32,471.32 544.67,474.68 547.03,478.06 549.38,481.47 551.74,484.91 554.10,488.37 556.45,491.86 558.81,495.37 561.16,498.91 563.51,502.48 565.87,506.07 568.22,509.68 570.58,513.33 572.93,516.99 575.29,520.69 577.64,524.41 580.00,528.15" fill="none" stroke="#244CA9" stroke-width="3.6"/>
+<circle cx="226.75" cy="254.271" r="8" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="241.75" y="282.271" fill="#244CA9" font-size="18" font-weight="700" text-anchor="start" class="id">+0.211</text>
+<path d="M977.858 201 L1084.37 201" stroke="#244CA9" stroke-width="2.6" stroke-dasharray="none" fill="none"/>
+<path d="M977.858 196 L977.858 206" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1084.37 196 L1084.37 206" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="1030.77" cy="201" r="7.5" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="1360" y="207" fill="#244CA9" font-size="18" font-weight="600" text-anchor="end" class="id">+0.211</text>
+<path d="M1089.44 278 L1230.51 278" stroke="#244CA9" stroke-width="2.6" stroke-dasharray="none" fill="none"/>
+<path d="M1089.44 273 L1089.44 283" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1230.51 273 L1230.51 283" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="1160.69" cy="278" r="7.5" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="1360" y="284" fill="#244CA9" font-size="18" font-weight="600" text-anchor="end" class="id">+0.506</text>
+<path d="M959.717 355 L1062.33 355" stroke="#244CA9" stroke-width="2.6" stroke-dasharray="none" fill="none"/>
+<path d="M959.717 350 L959.717 360" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1062.33 350 L1062.33 360" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="1009.95" cy="355" r="7.5" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="1360" y="361" fill="#244CA9" font-size="18" font-weight="600" text-anchor="end" class="id">+0.164</text>
+<path d="M998.093 432 L1122.29 432" stroke="#244CA9" stroke-width="2.6" stroke-dasharray="none" fill="none"/>
+<path d="M998.093 427 L998.093 437" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1122.29 427 L1122.29 437" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="1061.03" cy="432" r="7.5" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="1360" y="438" fill="#244CA9" font-size="18" font-weight="600" text-anchor="end" class="id">+0.280</text>
+<path d="M891.158 509 L1076.86 509" stroke="#244CA9" stroke-width="2.6" stroke-dasharray="none" fill="none"/>
+<path d="M891.158 504 L891.158 514" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1076.86 504 L1076.86 514" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="978.901" cy="509" r="7.5" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="1360" y="515" fill="#244CA9" font-size="18" font-weight="600" text-anchor="end" class="id">+0.093</text>
+<polyline points="109.00,291.80 111.36,289.55 113.71,287.33 116.06,285.15 118.42,283.00 120.78,280.88 123.13,278.80 125.48,276.75 127.84,274.73 130.19,272.74 132.55,270.79 134.91,268.87 137.26,266.99 139.62,265.13 141.97,263.31 144.32,261.53 146.68,259.77 149.03,258.05 151.39,256.36 153.75,254.71 156.10,253.09 158.45,251.50 160.81,249.95 163.16,248.42 165.52,246.93 167.88,245.48 170.23,244.06 172.59,242.67 174.94,241.31 177.30,239.99 179.65,238.69 182.00,237.44 184.36,236.21 186.72,235.02 189.07,233.86 191.43,232.74 193.78,231.65 196.13,230.59 198.49,229.56 200.84,228.57 203.20,227.61 205.56,226.68 207.91,225.79 210.26,224.93 212.62,224.10 214.98,223.31 217.33,222.54 219.69,221.82 222.04,221.12 224.39,220.46 226.75,219.83 229.11,219.23 231.46,218.67 233.81,218.14 236.17,217.64 238.53,217.18 240.88,216.75 243.24,216.35 245.59,215.99 247.94,215.66 250.30,215.36 252.66,215.09 255.01,214.86 257.37,214.66 259.72,214.50 262.08,214.36 264.43,214.26 266.78,214.20 269.14,214.16 271.50,214.16 273.85,214.20 276.20,214.26 278.56,214.36 280.91,214.49 283.27,214.66 285.62,214.85 287.98,215.09 290.34,215.35 292.69,215.65 295.05,215.98 297.40,216.34 299.75,216.74 302.11,217.17 304.47,217.63 306.82,218.12 309.17,218.65 311.53,219.22 313.88,219.81 316.24,220.44 318.60,221.10 320.95,221.79 323.31,222.52 325.66,223.28 328.01,224.07 330.37,224.90 332.73,225.76 335.08,226.65 337.44,227.58 339.79,228.54 342.14,229.53 344.50,230.55 346.86,231.61 349.21,232.70 351.56,233.83 353.92,234.98 356.27,236.17 358.63,237.40 360.99,238.65 363.34,239.94 365.69,241.27 368.05,242.62 370.41,244.01 372.76,245.43 375.12,246.89 377.47,248.37 379.83,249.90 382.18,251.45 384.53,253.04 386.89,254.66 389.25,256.31 391.60,258.00 393.95,259.72 396.31,261.47 398.67,263.25 401.02,265.07 403.38,266.92 405.73,268.81 408.08,270.73 410.44,272.68 412.80,274.66 415.15,276.68 417.50,278.73 419.86,280.81 422.22,282.93 424.57,285.08 426.93,287.26 429.28,289.48 431.64,291.73 433.99,294.01 436.35,296.32 438.70,298.67 441.06,301.05 443.41,303.47 445.76,305.91 448.12,308.39 450.47,310.91 452.83,313.45 455.19,316.03 457.54,318.65 459.89,321.29 462.25,323.97 464.61,326.68 466.96,329.43 469.31,332.20 471.67,335.02 474.03,337.86 476.38,340.74 478.74,343.65 481.09,346.59 483.44,349.57 485.80,352.58 488.16,355.62 490.51,358.69 492.87,361.80 495.22,364.95 497.58,368.12 499.93,371.33 502.28,374.57 504.64,377.84 507.00,381.15 509.35,384.49 511.70,387.86 514.06,391.27 516.41,394.71 518.77,398.18 521.12,401.69 523.48,405.23 525.84,408.80 528.19,412.40 530.55,416.04 532.90,419.71 535.25,423.42 537.61,427.15 539.97,430.92 542.32,434.73 544.67,438.56 547.03,442.43 549.38,446.34 551.74,450.27 554.10,454.24 556.45,458.24 558.81,462.28 561.16,466.35 563.51,470.45 565.87,474.58 568.22,478.75 570.58,482.95 572.93,487.18 575.29,491.45 577.64,495.75 580.00,500.08" fill="none" stroke="#08695B" stroke-width="3.6"/>
+<rect x="219.75" y="212.83" width="14" height="14" rx="0" fill="#08695B" stroke="white" stroke-width="1.6"/>
+<text x="212.75" y="214.83" fill="#08695B" font-size="18" font-weight="700" text-anchor="end" class="id">+0.404</text>
+<path d="M1039.5 227 L1193.54 227" stroke="#08695B" stroke-width="2.6" stroke-dasharray="none" fill="none"/>
+<path d="M1039.5 222 L1039.5 232" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1193.54 222 L1193.54 232" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="1109.9" y="221" width="12" height="12" rx="0" fill="#08695B" stroke="white" stroke-width="1.4"/>
+<text x="1360" y="233" fill="#08695B" font-size="18" font-weight="600" text-anchor="end" class="id">+0.404</text>
+<path d="M1001.76 304 L1183.68 304" stroke="#08695B" stroke-width="2.6" stroke-dasharray="none" fill="none"/>
+<path d="M1001.76 299 L1001.76 309" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1183.68 299 L1183.68 309" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="1085.91" y="298" width="12" height="12" rx="0" fill="#08695B" stroke="white" stroke-width="1.4"/>
+<text x="1360" y="310" fill="#08695B" font-size="18" font-weight="600" text-anchor="end" class="id">+0.350</text>
+<path d="M1064.53 381 L1215.92 381" stroke="#08695B" stroke-width="2.6" stroke-dasharray="none" fill="none"/>
+<path d="M1064.53 376 L1064.53 386" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1215.92 376 L1215.92 386" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="1132.91" y="375" width="12" height="12" rx="0" fill="#08695B" stroke="white" stroke-width="1.4"/>
+<text x="1360" y="387" fill="#08695B" font-size="18" font-weight="600" text-anchor="end" class="id">+0.457</text>
+<path d="M973.715 458 L1130.8 458" stroke="#08695B" stroke-width="2.6" stroke-dasharray="none" fill="none"/>
+<path d="M973.715 453 L973.715 463" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1130.8 453 L1130.8 463" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="1046.68" y="452" width="12" height="12" rx="0" fill="#08695B" stroke="white" stroke-width="1.4"/>
+<text x="1360" y="464" fill="#08695B" font-size="18" font-weight="600" text-anchor="end" class="id">+0.261</text>
+<path d="M972.616 535 L1097.46 535" stroke="#08695B" stroke-width="2.6" stroke-dasharray="none" fill="none"/>
+<path d="M972.616 530 L972.616 540" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M1097.46 530 L1097.46 540" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="1024.85" y="529" width="12" height="12" rx="0" fill="#08695B" stroke="white" stroke-width="1.4"/>
+<text x="1360" y="541" fill="#08695B" font-size="18" font-weight="600" text-anchor="end" class="id">+0.211</text>
+<text x="1010" y="622" fill="#172741" font-size="17" font-weight="500" text-anchor="middle" class="label">点为相对降损，横线为 95% 配对区间</text>
+<path d="M30 642 L1370 642" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="30" y="673" fill="#52617A" font-size="18" font-weight="400" text-anchor="start" class="label">预案固定了左图的 25% 和右图的前四项对照。其余权重只说明误差怎样变化。底部浅灰行为相同位数的专用波动码。</text>
+</svg>

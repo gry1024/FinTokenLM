@@ -1,0 +1,296 @@
+{
+  "client": {
+    "group": "client",
+    "installs": {
+      "x": {
+        "full": 243272864,
+        "selective": 146184155,
+        "one_per_gb": 0.097088709,
+        "break_even_per_1000": 0.005549194615912208
+      },
+      "64": {
+        "full": 158831209,
+        "selective": 108208686,
+        "one_per_gb": 0.050622523,
+        "break_even_per_1000": 0.002893376943301326
+      },
+      "32": {
+        "full": 102066108,
+        "selective": 83548426,
+        "one_per_gb": 0.018517682,
+        "break_even_per_1000": 0.001058395176040238
+      }
+    },
+    "delay": [
+      {
+        "kbps": 1,
+        "late_hours": 1254,
+        "late_requests": 2508,
+        "p95_s": 378.336,
+        "slowest_s": 669.792,
+        "brier": 0.02587409802594229
+      },
+      {
+        "kbps": 4,
+        "late_hours": 0,
+        "late_requests": 0,
+        "p95_s": 139.584,
+        "slowest_s": 212.448,
+        "brier": 0.025818507450795364
+      },
+      {
+        "kbps": 8,
+        "late_hours": 0,
+        "late_requests": 0,
+        "p95_s": 99.792,
+        "slowest_s": 136.224,
+        "brier": 0.025818507450795364
+      },
+      {
+        "kbps": 64,
+        "late_hours": 0,
+        "late_requests": 0,
+        "p95_s": 64.974,
+        "slowest_s": 69.528,
+        "brier": 0.025818507450795364
+      }
+    ],
+    "alert": {
+      "check_change": -272,
+      "hit_change": -48,
+      "value": 32.0,
+      "per_1000": 0.22862368541380887,
+      "ci": [
+        -0.6714304900151854,
+        1.1139101688471489
+      ]
+    },
+    "contrasts": {
+      "both": 16076,
+      "different": 1420,
+      "affected_hours": 1086,
+      "improved_hours": 5445,
+      "harmed_hours": 3303
+    },
+    "contributions": [
+      {
+        "event": 0,
+        "selected": 14154,
+        "sum": 29.60568151464415,
+        "difference": 0.0002115175005332944,
+        "interval": [
+          0.0001367929157915608,
+          0.00028710127937445874
+        ]
+      },
+      {
+        "event": 1,
+        "selected": 3342,
+        "sum": 7.259013849917794,
+        "difference": 5.186195308869023e-05,
+        "interval": [
+          -8.679925771845397e-05,
+          0.000188932294084198
+        ]
+      }
+    ],
+    "peak": 76224,
+    "bps_required": 2540.8
+  },
+  "cohort": {
+    "group": "cohort",
+    "installs": {
+      "x": {
+        "full": 412224685,
+        "selective": 204955445,
+        "one_per_gb": 0.20726924,
+        "break_even_per_1000": 0.00757147908675799
+      },
+      "64": {
+        "full": 237854629,
+        "selective": 139710126,
+        "one_per_gb": 0.098144503,
+        "break_even_per_1000": 0.003585187324200913
+      },
+      "32": {
+        "full": 152332625,
+        "selective": 106869692,
+        "one_per_gb": 0.045462933,
+        "break_even_per_1000": 0.0016607464109589041
+      }
+    },
+    "delay": [
+      {
+        "kbps": 1,
+        "late_hours": 2151,
+        "late_requests": 6818,
+        "p95_s": 455.136,
+        "slowest_s": 1279.584,
+        "brier": 0.03561232627127803
+      },
+      {
+        "kbps": 4,
+        "late_hours": 2,
+        "late_requests": 8,
+        "p95_s": 158.784,
+        "slowest_s": 364.896,
+        "brier": 0.03552751891820502
+      },
+      {
+        "kbps": 8,
+        "late_hours": 0,
+        "late_requests": 0,
+        "p95_s": 109.392,
+        "slowest_s": 212.448,
+        "brier": 0.03552770072222191
+      },
+      {
+        "kbps": 64,
+        "late_hours": 0,
+        "late_requests": 0,
+        "p95_s": 66.174,
+        "slowest_s": 79.056,
+        "brier": 0.03552770072222191
+      }
+    ],
+    "alert": {
+      "check_change": -909,
+      "hit_change": -164,
+      "value": 89.0,
+      "per_1000": 0.3479008677976702,
+      "ci": [
+        -0.6854003495709682,
+        1.3356003434275274
+      ]
+    },
+    "contrasts": {
+      "both": 22248,
+      "different": 5127,
+      "affected_hours": 3236,
+      "improved_hours": 4752,
+      "harmed_hours": 3996
+    },
+    "contributions": [
+      {
+        "event": 0,
+        "selected": 18795,
+        "sum": 109.30547766184677,
+        "difference": 0.0004272749498156781,
+        "interval": [
+          0.0002718513182202586,
+          0.000590647404945148
+        ]
+      },
+      {
+        "event": 1,
+        "selected": 8576,
+        "sum": -38.52784901313023,
+        "difference": -0.00015060530456231032,
+        "interval": [
+          -0.0003545081095694083,
+          4.777117549253703e-05
+        ]
+      }
+    ],
+    "peak": 152448,
+    "bps_required": 5081.6
+  },
+  "early": {
+    "group": "early",
+    "installs": {
+      "x": {
+        "full": 202327206,
+        "selective": 111255388,
+        "one_per_gb": 0.091071818,
+        "break_even_per_1000": 0.009738218349016253
+      },
+      "64": {
+        "full": 137684850,
+        "selective": 88786934,
+        "one_per_gb": 0.048897916,
+        "break_even_per_1000": 0.005228605218135158
+      },
+      "32": {
+        "full": 89175137,
+        "selective": 71060172,
+        "one_per_gb": 0.018114965,
+        "break_even_per_1000": 0.0019370150769888795
+      }
+    },
+    "delay": [
+      {
+        "kbps": 1,
+        "late_hours": 944,
+        "late_requests": 1043,
+        "p95_s": 364.896,
+        "slowest_s": 669.792,
+        "brier": 0.02991041433197583
+      },
+      {
+        "kbps": 4,
+        "late_hours": 0,
+        "late_requests": 0,
+        "p95_s": 136.224,
+        "slowest_s": 212.448,
+        "brier": 0.029895917761678017
+      },
+      {
+        "kbps": 8,
+        "late_hours": 0,
+        "late_requests": 0,
+        "p95_s": 98.112,
+        "slowest_s": 136.224,
+        "brier": 0.029895917761678017
+      },
+      {
+        "kbps": 64,
+        "late_hours": 0,
+        "late_requests": 0,
+        "p95_s": 64.764,
+        "slowest_s": 69.528,
+        "brier": 0.029895917761678017
+      }
+    ],
+    "alert": {
+      "check_change": -62,
+      "hit_change": -6,
+      "value": 32.0,
+      "per_1000": 0.2818116969467464,
+      "ci": [
+        -0.775788026692243,
+        1.3535737974488506
+      ]
+    },
+    "contrasts": {
+      "both": 8119,
+      "different": 1233,
+      "affected_hours": 1217,
+      "improved_hours": 5514,
+      "harmed_hours": 3232
+    },
+    "contributions": [
+      {
+        "event": 0,
+        "selected": 6948,
+        "sum": -10.36358408668842,
+        "difference": -9.126810055999876e-05,
+        "interval": [
+          -0.00025612594794506403,
+          5.833159739206058e-05
+        ]
+      },
+      {
+        "event": 1,
+        "selected": 2402,
+        "sum": 50.39354353716794,
+        "difference": 0.0004437965631052826,
+        "interval": [
+          8.210545469945578e-05,
+          0.0008796885090602448
+        ]
+      }
+    ],
+    "peak": 76224,
+    "bps_required": 2540.8
+  }
+}

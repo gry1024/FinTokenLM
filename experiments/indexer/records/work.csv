@@ -1,0 +1,6 @@
+arm,requests,distinct,valid_distinct,all_wrong,three_or_more
+IPD,960,663,320,343,59
+W,960,698,363,335,41
+Wonly,960,744,263,481,22
+shape,960,737,423,314,33
+manual,960,718,472,246,40

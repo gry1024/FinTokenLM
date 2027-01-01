@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="840" viewBox="0 0 1360 840" role="img" aria-labelledby="title desc">
+<title id="title">同一枚行为词，交给谁最有用？</title><desc id="desc">三批市场中，给基础序列补词与替换手工码都降低越线概率误差。已有连续输入时直接拼入编号反而退步。专用波动档和两份预测的比较随样本变化。</desc>
+<style>text{font-family:Inter,Arial,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}.id{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}</style>
+<rect x="0" y="0" width="1360" height="840" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="32" y="47" fill="#172741" font-size="32" font-weight="680" text-anchor="start" class="label">同一枚行为词，交给谁最有用？</text>
+<text x="1327" y="45" fill="#52617A" font-size="22" font-weight="500" text-anchor="end" class="label">一小时波动越线   /   Brier 降幅（%）</text>
+<circle cx="43" cy="87" r="7" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="62" y="94" fill="#244CA9" font-size="20" font-weight="590" text-anchor="start" class="label">年度 A</text>
+<rect x="211" y="81" width="12" height="12" rx="1" fill="#08695B" stroke="white" stroke-width="1.6"/>
+<text x="236" y="94" fill="#08695B" font-size="20" font-weight="590" text-anchor="start" class="label">年度 B</text>
+<path d="M395 78 l9 9 -9 9 -9 -9 Z" fill="#A8411E" stroke="white" stroke-width="1.7"/>
+<text x="414" y="94" fill="#A8411E" font-size="20" font-weight="590" text-anchor="start" class="label">固定 7 月版，跨市场四个月</text>
+<text x="1327" y="93" fill="#52617A" font-size="19" font-weight="420" text-anchor="end" class="label">同一整点配对，线段表示 95% 区间</text>
+<path d="M32 117 L1328 117" stroke="#C9D5E3" stroke-width="1.35" stroke-dasharray="none" fill="none"/>
+<text x="33" y="153" fill="#52617A" font-size="19" font-weight="550" text-anchor="start" class="label">读者已经知道什么</text>
+<text x="1101" y="153" fill="#52617A" font-size="19" font-weight="550" text-anchor="end" class="label">降幅</text>
+<text x="1325" y="153" fill="#52617A" font-size="19" font-weight="550" text-anchor="end" class="label">95% 配对区间</text>
+<rect x="24" y="281" width="1312" height="113" rx="0" fill="#F6F9FC" stroke="none" stroke-width="1"/>
+<rect x="24" y="507" width="1312" height="113" rx="0" fill="#F6F9FC" stroke="none" stroke-width="1"/>
+<path d="M375 168 L375 731" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="4 5" fill="none"/>
+<text x="375" y="153" fill="#52617A" font-size="18" font-weight="450" text-anchor="middle" class="label">−2</text>
+<path d="M467 168 L467 731" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="4 5" fill="none"/>
+<text x="467" y="153" fill="#52617A" font-size="18" font-weight="450" text-anchor="middle" class="label">−1</text>
+<path d="M559 168 L559 731" stroke="#8795AE" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<text x="559" y="153" fill="#172741" font-size="18" font-weight="590" text-anchor="middle" class="label">0</text>
+<path d="M651 168 L651 731" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="4 5" fill="none"/>
+<text x="651" y="153" fill="#52617A" font-size="18" font-weight="450" text-anchor="middle" class="label">+1</text>
+<path d="M743 168 L743 731" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="4 5" fill="none"/>
+<text x="743" y="153" fill="#52617A" font-size="18" font-weight="450" text-anchor="middle" class="label">+2</text>
+<path d="M835 168 L835 731" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="4 5" fill="none"/>
+<text x="835" y="153" fill="#52617A" font-size="18" font-weight="450" text-anchor="middle" class="label">+3</text>
+<path d="M927 168 L927 731" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="4 5" fill="none"/>
+<text x="927" y="153" fill="#52617A" font-size="18" font-weight="450" text-anchor="middle" class="label">+4</text>
+<path d="M1019 168 L1019 731" stroke="#DFE6F0" stroke-width="1" stroke-dasharray="4 5" fill="none"/>
+<text x="1019" y="153" fill="#52617A" font-size="18" font-weight="450" text-anchor="middle" class="label">+5</text>
+<text x="34" y="218" fill="#172741" font-size="22" font-weight="610" text-anchor="start" class="label">给基础序列加一个词</text>
+<text x="34" y="250" fill="#52617A" font-size="19" font-weight="400" text-anchor="start" class="label">强度、节奏、位移</text>
+<path d="M209 243 L239 243" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M232 237 L239 243" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M232 249 L239 243" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<rect x="250" y="226" width="73" height="34" rx="6" fill="#E6EDFF" stroke="none" stroke-width="1"/>
+<text x="286" y="250" fill="#244CA9" font-size="19" font-weight="630" text-anchor="middle" class="label">加 W</text>
+<path d="M684.746 192 L800.819 192" stroke="#244CA9" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M684.746 187 L684.746 197" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M800.819 187 L800.819 197" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="742.826" cy="192" r="7" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="1100" y="199" fill="#244CA9" font-size="20" font-weight="650" text-anchor="end" class="id">+2.00</text>
+<text x="1326" y="199" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[+1.37, +2.63]</text>
+<path d="M677.313 224 L823.1 224" stroke="#08695B" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M677.313 219 L677.313 229" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M823.1 219 L823.1 229" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="744.738" y="218" width="12" height="12" rx="1" fill="#08695B" stroke="white" stroke-width="1.6"/>
+<text x="1100" y="231" fill="#08695B" font-size="20" font-weight="650" text-anchor="end" class="id">+2.08</text>
+<text x="1326" y="231" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[+1.29, +2.87]</text>
+<path d="M828.4 256 L953.228 256" stroke="#A8411E" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M828.4 251 L828.4 261" stroke="#A8411E" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M953.228 251 L953.228 261" stroke="#A8411E" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M892.11 247 l9 9 -9 9 -9 -9 Z" fill="#A8411E" stroke="white" stroke-width="1.7"/>
+<text x="1100" y="263" fill="#A8411E" font-size="20" font-weight="650" text-anchor="end" class="id">+3.62</text>
+<text x="1326" y="263" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[+2.93, +4.29]</text>
+<text x="34" y="331" fill="#172741" font-size="22" font-weight="610" text-anchor="start" class="label">同样五位，换掉手工码</text>
+<text x="34" y="363" fill="#52617A" font-size="19" font-weight="400" text-anchor="start" class="label">改价与成交加速 C</text>
+<path d="M209 356 L239 356" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M232 350 L239 356" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M232 362 L239 356" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<rect x="250" y="339" width="73" height="34" rx="6" fill="#E6EDFF" stroke="none" stroke-width="1"/>
+<text x="286" y="363" fill="#244CA9" font-size="19" font-weight="630" text-anchor="middle" class="label">换 W</text>
+<path d="M700.497 305 L979.973 305" stroke="#244CA9" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M700.497 300 L700.497 310" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M979.973 300 L979.973 310" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="837.46" cy="305" r="7" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="1100" y="312" fill="#244CA9" font-size="20" font-weight="650" text-anchor="end" class="id">+3.03</text>
+<text x="1326" y="312" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[+1.54, +4.58]</text>
+<path d="M644.922 337 L805.126 337" stroke="#08695B" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M644.922 332 L644.922 342" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M805.126 332 L805.126 342" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="718.934" y="331" width="12" height="12" rx="1" fill="#08695B" stroke="white" stroke-width="1.6"/>
+<text x="1100" y="344" fill="#08695B" font-size="20" font-weight="650" text-anchor="end" class="id">+1.80</text>
+<text x="1326" y="344" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[+0.93, +2.68]</text>
+<path d="M731.722 369 L881.23 369" stroke="#A8411E" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M731.722 364 L731.722 374" stroke="#A8411E" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M881.23 364 L881.23 374" stroke="#A8411E" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M809.859 360 l9 9 -9 9 -9 -9 Z" fill="#A8411E" stroke="white" stroke-width="1.7"/>
+<text x="1100" y="376" fill="#A8411E" font-size="20" font-weight="650" text-anchor="end" class="id">+2.73</text>
+<text x="1326" y="376" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[+1.88, +3.50]</text>
+<text x="34" y="444" fill="#172741" font-size="22" font-weight="610" text-anchor="start" class="label">同样五位，换掉专用码</text>
+<text x="34" y="476" fill="#52617A" font-size="19" font-weight="400" text-anchor="start" class="label">相对波动档 R</text>
+<path d="M209 469 L239 469" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M232 463 L239 469" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M232 475 L239 469" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<rect x="250" y="452" width="73" height="34" rx="6" fill="#E6EDFF" stroke="none" stroke-width="1"/>
+<text x="286" y="476" fill="#244CA9" font-size="19" font-weight="630" text-anchor="middle" class="label">换 W</text>
+<path d="M474.957 418 L717.321 418" stroke="#244CA9" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M474.957 413 L474.957 423" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M717.321 413 L717.321 423" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="589.722" cy="418" r="7" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="1100" y="425" fill="#244CA9" font-size="20" font-weight="650" text-anchor="end" class="id">+0.33</text>
+<text x="1326" y="425" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[−0.91, +1.72]</text>
+<path d="M578.874 450 L758.89 450" stroke="#08695B" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M578.874 445 L578.874 455" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M758.89 445 L758.89 455" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="653.615" y="444" width="12" height="12" rx="1" fill="#08695B" stroke="white" stroke-width="1.6"/>
+<text x="1100" y="457" fill="#08695B" font-size="20" font-weight="650" text-anchor="end" class="id">+1.09</text>
+<text x="1326" y="457" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[+0.22, +2.17]</text>
+<path d="M548.62 482 L661.137 482" stroke="#A8411E" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M548.62 477 L548.62 487" stroke="#A8411E" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M661.137 477 L661.137 487" stroke="#A8411E" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M600.685 473 l9 9 -9 9 -9 -9 Z" fill="#A8411E" stroke="white" stroke-width="1.7"/>
+<text x="1100" y="489" fill="#A8411E" font-size="20" font-weight="650" text-anchor="end" class="id">+0.45</text>
+<text x="1326" y="489" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[−0.11, +1.11]</text>
+<text x="34" y="557" fill="#172741" font-size="22" font-weight="610" text-anchor="start" class="label">拼到完整连续特征上</text>
+<text x="34" y="589" fill="#52617A" font-size="19" font-weight="400" text-anchor="start" class="label">64 项连续特征 X</text>
+<path d="M209 582 L239 582" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M232 576 L239 582" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M232 588 L239 582" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<rect x="250" y="565" width="73" height="34" rx="6" fill="#E6EDFF" stroke="none" stroke-width="1"/>
+<text x="286" y="589" fill="#244CA9" font-size="19" font-weight="630" text-anchor="middle" class="label">加 W</text>
+<path d="M460.803 531 L513.93 531" stroke="#244CA9" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M460.803 526 L460.803 536" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M513.93 526 L513.93 536" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="487.677" cy="531" r="7" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="1100" y="538" fill="#244CA9" font-size="20" font-weight="650" text-anchor="end" class="id">−0.78</text>
+<text x="1326" y="538" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[−1.07, −0.49]</text>
+<path d="M428.011 563 L520.971 563" stroke="#08695B" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M428.011 558 L428.011 568" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M520.971 558 L520.971 568" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="468.955" y="557" width="12" height="12" rx="1" fill="#08695B" stroke="white" stroke-width="1.6"/>
+<text x="1100" y="570" fill="#08695B" font-size="20" font-weight="650" text-anchor="end" class="id">−0.91</text>
+<text x="1326" y="570" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[−1.42, −0.41]</text>
+<path d="M453.745 595 L536.904 595" stroke="#A8411E" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M453.745 590 L453.745 600" stroke="#A8411E" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M536.904 590 L536.904 600" stroke="#A8411E" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M495.631 586 l9 9 -9 9 -9 -9 Z" fill="#A8411E" stroke="white" stroke-width="1.7"/>
+<text x="1100" y="602" fill="#A8411E" font-size="20" font-weight="650" text-anchor="end" class="id">−0.69</text>
+<text x="1326" y="602" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[−1.14, −0.24]</text>
+<text x="34" y="670" fill="#172741" font-size="22" font-weight="610" text-anchor="start" class="label">两份预测各自算完再合并</text>
+<text x="34" y="702" fill="#52617A" font-size="19" font-weight="400" text-anchor="start" class="label">第二份读基础序列</text>
+<path d="M209 695 L239 695" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M232 689 L239 695" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M232 701 L239 695" stroke="#52617A" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<rect x="250" y="678" width="73" height="34" rx="6" fill="#E6EDFF" stroke="none" stroke-width="1"/>
+<text x="286" y="702" fill="#244CA9" font-size="19" font-weight="630" text-anchor="middle" class="label">加 W</text>
+<path d="M561.1 644 L589.578 644" stroke="#244CA9" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M561.1 639 L561.1 649" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M589.578 639 L589.578 649" stroke="#244CA9" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<circle cx="575.512" cy="644" r="7" fill="#244CA9" stroke="white" stroke-width="2"/>
+<text x="1100" y="651" fill="#244CA9" font-size="20" font-weight="650" text-anchor="end" class="id">+0.18</text>
+<text x="1326" y="651" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[+0.02, +0.33]</text>
+<path d="M562.957 676 L601.107 676" stroke="#08695B" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M562.957 671 L562.957 681" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M601.107 671 L601.107 681" stroke="#08695B" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<rect x="576.255" y="670" width="12" height="12" rx="1" fill="#08695B" stroke="white" stroke-width="1.6"/>
+<text x="1100" y="683" fill="#08695B" font-size="20" font-weight="650" text-anchor="end" class="id">+0.25</text>
+<text x="1326" y="683" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[+0.04, +0.46]</text>
+<path d="M591.953 708 L624.569 708" stroke="#A8411E" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<path d="M591.953 703 L591.953 713" stroke="#A8411E" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M624.569 703 L624.569 713" stroke="#A8411E" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<path d="M608.101 699 l9 9 -9 9 -9 -9 Z" fill="#A8411E" stroke="white" stroke-width="1.7"/>
+<text x="1100" y="715" fill="#A8411E" font-size="20" font-weight="650" text-anchor="end" class="id">+0.53</text>
+<text x="1326" y="715" fill="#172741" font-size="19" font-weight="420" text-anchor="end" class="id">[+0.36, +0.71]</text>
+<path d="M32 735 L1328 735" stroke="#C9D5E3" stroke-width="1.4" stroke-dasharray="none" fill="none"/>
+<text x="32" y="771" fill="#172741" font-size="20" font-weight="510" text-anchor="start" class="label">零线右侧表示误差降低。最后一组保持连续模型占 75%，只改变另一份占 25% 的预测。</text>
+<text x="32" y="808" fill="#52617A" font-size="18" font-weight="400" text-anchor="start" class="label">每批按连续七天重抽 6,000 次。图中为单项区间，正文另按计划校正 11 项比较。</text>
+</svg>

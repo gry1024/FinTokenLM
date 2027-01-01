@@ -1,0 +1,266 @@
+{
+ "INJ": {
+  "reference": [
+   17.54242702303264,
+   7908.737209999999,
+   150.0
+  ],
+  "local": [
+   17.485125033928284,
+   19979.742065,
+   43.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 1317
+  }
+ },
+ "JASMY": {
+  "reference": [
+   25.47772078798083,
+   908.8351,
+   13.0
+  ],
+  "local": [
+   16.463059861366183,
+   243.81660384999998,
+   10.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 742
+  }
+ },
+ "LDO": {
+  "reference": [
+   19.8650181643113,
+   5008.519769,
+   93.0
+  ],
+  "local": [
+   19.557061250810165,
+   1013.1425595000001,
+   21.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 397
+  }
+ },
+ "MAGIC": {
+  "reference": [
+   22.296553272695974,
+   170.89758,
+   5.0
+  ],
+  "local": [
+   7.620667305392439,
+   1.0,
+   1.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 430
+  }
+ },
+ "MANA": {
+  "reference": [
+   15.14004831215221,
+   215.03109999999998,
+   5.0
+  ],
+  "local": [
+   12.412656257675481,
+   193.3618559,
+   12.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 231
+  }
+ },
+ "OP": {
+  "reference": [
+   20.027578786795246,
+   3977.023535,
+   39.0
+  ],
+  "local": [
+   16.569580833667345,
+   1627.6380962000003,
+   43.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 932
+  }
+ },
+ "PORTAL": {
+  "reference": [
+   36.877058081078495,
+   2953.365028,
+   66.0
+  ],
+  "local": [
+   33.08220009578825,
+   257.96381895499997,
+   14.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 932
+  }
+ },
+ "ROSE": {
+  "reference": [
+   19.02950146086546,
+   611.9335350000001,
+   11.0
+  ],
+  "local": [
+   10.867213084298534,
+   3.628925795,
+   1.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 277
+  }
+ },
+ "SNX": {
+  "reference": [
+   9.81032918787987,
+   344.2899,
+   6.0
+  ],
+  "local": [
+   9.960672962322507,
+   78.54282849999998,
+   2.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 234
+  }
+ },
+ "THETA": {
+  "reference": [
+   15.902626881770972,
+   485.76565000000005,
+   10.0
+  ],
+  "local": [
+   8.449490924194428,
+   39.2325025,
+   2.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 178
+  }
+ },
+ "XTZ": {
+  "reference": [
+   13.380579250292726,
+   438.75534,
+   9.0
+  ],
+  "local": [
+   10.035123772400567,
+   92.85535199999998,
+   2.0
+  ],
+  "valid": {
+   "exchange": 694,
+   "same": 694,
+   "activity": 694,
+   "local": 694
+  },
+  "badBlocks": 1,
+  "audit": {
+   "total": 43200,
+   "unmatched": 1,
+   "corrected": 339
+  }
+ }
+}

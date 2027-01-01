@@ -1,0 +1,60 @@
+{
+  "clock_7": {
+    "reference": true,
+    "n": 34512,
+    "error": 2.220446049250313e-16
+  },
+  "clock_15": {
+    "reference": true,
+    "n": 34512,
+    "error": 2.220446049250313e-16
+  },
+  "variance_7": {
+    "reference": true,
+    "n": 34512,
+    "error": 2.220446049250313e-16
+  },
+  "variance_15": {
+    "reference": true,
+    "n": 34512,
+    "error": 2.220446049250313e-16
+  },
+  "recent_7": {
+    "reference": false
+  },
+  "recent_15": {
+    "reference": true,
+    "n": 34512,
+    "error": 1.1102230246251565e-16
+  },
+  "micro_7": {
+    "reference": true,
+    "n": 34512,
+    "error": 2.220446049250313e-16
+  },
+  "micro_15": {
+    "reference": true,
+    "n": 34512,
+    "error": 2.220446049250313e-16
+  },
+  "timing_variance_7": {
+    "reference": true,
+    "n": 34512,
+    "error": 2.220446049250313e-16
+  },
+  "timing_variance_15": {
+    "reference": true,
+    "n": 34512,
+    "error": 2.220446049250313e-16
+  },
+  "lag_variance_7": {
+    "reference": true,
+    "n": 34512,
+    "error": 2.220446049250313e-16
+  },
+  "lag_variance_15": {
+    "reference": true,
+    "n": 34512,
+    "error": 2.220446049250313e-16
+  }
+}

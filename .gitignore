@@ -1,0 +1,11 @@
+__pycache__/
+.ruff_cache/
+.venv/
+*.pyc
+*.writing
+*.sqlite3*
+*.lock
+incidents.jsonl
+recovery/results/initial/
+!**/results/
+!**/results/**

@@ -1,0 +1,63 @@
+{
+ "names": [
+  "前半波动集中",
+  "后半波动集中",
+  "前半成交繁忙",
+  "后半成交繁忙",
+  "先涨后跌",
+  "先跌后涨"
+ ],
+ "descriptions": [
+  "前半小时的 15 秒收益平方和大于后半两倍",
+  "后半小时的 15 秒收益平方和大于前半两倍",
+  "前半小时的成交笔数大于后半两倍",
+  "后半小时的成交笔数大于前半两倍",
+  "前半上涨、后半下跌，两段幅度都超过门槛",
+  "前半下跌、后半上涨，两段幅度都超过门槛"
+ ],
+ "convention": "起报后先留 5 分钟，再将一小时分成两段。折返门槛为该币 8 月五分钟波动单位乘 √6，按基点对数收益判断。相等记为否。",
+ "total": 1106028,
+ "freq": [
+  2060,
+  8410,
+  20137,
+  16952,
+  36746,
+  12400,
+  37690,
+  28751,
+  31778,
+  29546,
+  18263,
+  66124,
+  52485,
+  58107,
+  65911,
+  20319,
+  52184,
+  79530,
+  23120,
+  33912,
+  22722,
+  65367,
+  66814,
+  58384,
+  38208,
+  42021,
+  39363,
+  8810,
+  13582,
+  27843,
+  20562,
+  7927
+ ],
+ "prior": [
+  1260,
+  1295,
+  1241,
+  1293,
+  483,
+  479
+ ],
+ "values": "2gYaBLYFZQSoBHUE9Aa3BOAG6ATYBE4EXwVMA6IDgQJ0BNQDpwC7ADcCgwImAB4AxQMTA9oC9AJgAyQDJwbNBCEHygUAAxkD8wMsA38CawIWA1oDbwNIA6QDSgMwASIBEgY/BdUGOgbRAs4CMAWfBLMFlQTxAe4BrwgBCLgIwAirAocCOANvAzYC5wKYApkCRwNrA7UC2gJVAnkCTQL/AtgCcAPcANAAGgRwBMgENQXeAccBKQZ/Ah0GPgJHA9sDnAaoBhQHmwfdAdABGAPgA+4B5wIXAhkCrgaLBNIHIAVRApgCTwmpCUIJKwrRAcQBQQeCB2cIaAhGATwBKwNFBHwCDwOJAXMB9QI3BEQCJwOiAaEBqQSgBXMFPQYGAecAWgcnCKwHlQgWASABWgkqCkcJ9woqASkBIAQfBJQDAAN5AWsBhQjQAsoIeAJQAzoDxggSCrcJ8wreAOYAEwbNBvsG5gaqALsAVwl/CtIJMguvALYAaAnVCzsKVQy4ALYA"
+}

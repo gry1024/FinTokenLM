@@ -1,0 +1,6 @@
+operation,repeats,cpu_ms,wall_ms
+open,7,1801.775,1540.317
+first_W,7,168.352,164.106
+first_IPD,7,155.695,126.915
+change_W,66,23.005,23.011
+change_IPD,66,22.399,22.311

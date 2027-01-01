@@ -1,0 +1,1 @@
+{"cpu":"AMD Ryzen 9 7945HX with Radeon Graphics","python":"3.11.15","numpy":"2.4.6","torch":"2.4.0+cu121","threads":1,"markets":["INJ","OP","XTZ"],"day":15,"trials":6,"batch":6,"peak":"485 MiB"}

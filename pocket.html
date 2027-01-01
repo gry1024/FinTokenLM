@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>QuantLLM · 行为词典与轻量接收端（Financial Tokenizer 解码器）</title>
+<style>
+*{box-sizing:border-box}html{background:#f6f8fb;color:#162a43;font:15px/1.6 -apple-system,BlinkMacSystemFont,Inter,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+body{margin:0}h1,h2,p{margin:0}button,select,input{color:inherit;font:inherit}button,select,label.btn,summary{cursor:pointer}button,select,label.btn{border:1px solid #d4dcea;box-shadow:0 1px 1px #16396c08;background:white;font-size:13px;padding:7px 13px;border-radius:7px}button:hover,select:hover,label.btn:hover{background:#edf3ff;border-color:#aac4f3}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #8caeff}
+header{background:#fff;border-bottom:1px solid #e0e5ec}nav,main{width:min(1090px,93%);margin:auto}
+nav,section,.top,.act,.row,.key,.about,.bit,.line,.switch,.head{display:flex;gap:12px;align-items:center}nav{height:66px;font-size:13px;color:#536680}
+nav strong{display:inline-flex;gap:10px;align-items:center;letter-spacing:-.4px;font-size:19px;color:#172b47}nav small{margin-left:auto}nav svg{width:27px}
+main{padding:30px 0 50px}.head{margin-bottom:18px;justify-content:space-between}.act{gap:8px}.act button:last-child{background:#214dba;color:white;border-color:#214dba}.act button:last-child:hover{background:#153c9a}
+h1{font-size:26px;line-height:1.3;letter-spacing:-.8px}h1 span{font-size:14px;font-weight:400;color:#697995;letter-spacing:0;margin-left:12px}
+.page{background:white;overflow:hidden;border:1px solid #dbe3ee;border-radius:13px;box-shadow:0 4px 18px #16396c05}
+section{align-items:stretch;gap:0}.info{background:#f2f6ff;padding:25px 27px;width:335px;border-right:1px solid #d6e1fa;flex-shrink:0}
+.info select{width:100%;font-size:14px;background:#fff;border-color:#c8d8ee}.bit{gap:15px;align-items:baseline;margin:24px 0 4px;color:#204eae}
+.bit strong{font:600 44px/1.15 ui-monospace,Consolas,monospace;letter-spacing:-2.5px}.bit span{display:flex;gap:3px}.bit b{display:block;font:600 15px/28px ui-monospace,Consolas,monospace;cursor:pointer;text-align:center;background:#fff;color:#6e83ac;border:1px solid #d5e0ec;border-radius:5px;width:22px}.bit button{padding:0;border:0;box-shadow:none}.bit .on{background:#2355bf;border-color:#2355bf;color:#fff}
+h2{font-size:20px;margin:9px 0 6px;letter-spacing:-.4px}.info p{font-size:14px;color:#4c6485;min-height:72px}.sep{height:1px;background:#d2def3;margin:21px 0 18px}.info small,.about,footer,details p{color:#5b6b84;font-size:13px}.info small{display:block}.picker{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin:13px 0 18px}
+.picker button{border-radius:4px;padding:5px 0;font:13px/18px ui-monospace,Consolas,monospace;background:#fff;color:#325184;border-color:#d4dff2}
+.picker button:hover{border-color:#7c9ed9}.picker .sel{background:#1d4db6;color:white;border-color:#1d4db6}
+.story{flex-grow:1;min-width:0;padding:25px 30px 4px}.top{justify-content:space-between}.switch{gap:1px;padding:3px;background:#eff2f7;border-radius:8px}
+.switch button{border:0;background:none;box-shadow:none;color:#4e6079;padding:7px 15px}.switch button.sel{background:white;color:#1d4db6;font-weight:600;box-shadow:0 1px 5px #142a421a;border-radius:6px}
+.key{font-size:13px;color:#546681}.key select{max-width:200px}.line{justify-content:space-between;border-bottom:1px solid #dde5f0;font-size:12px;color:#62738e;padding:12px 0 13px}
+.row{padding:17px 0;border-bottom:1px solid #e4e9f1;gap:15px}.row:last-child{border-bottom:none}.name{width:158px;display:grid;gap:3px;flex-shrink:0}.name strong{font-size:15px;font-weight:600}
+.name select{font-size:12px;padding:0;border:0;border-radius:0;color:#526684;box-shadow:none;background:none;max-width:156px}
+.scale{flex:1;min-width:40px}.bar{position:relative;background:#edf1f6;height:7px;border-radius:3px;margin:11px 0 7px}.bar i{position:absolute;top:0;bottom:0;left:0;background:#396acd;border-radius:3px}
+.bar b{width:2px;background:#283d5a;position:absolute;height:17px;bottom:-5px}.scale small{font-size:12px;color:#697b92}.vals{width:107px;text-align:right;flex-shrink:0;line-height:1.4}
+.vals strong{font:600 23px/1.15 Arial,sans-serif;letter-spacing:-.8px;color:#163f9a}.vals small{display:block;font-size:12px}.up{color:#096a5a}.down{color:#935226}
+.about{background:#fbfcfe;border-top:1px solid #e0e6ef;display:block;padding:14px 26px}.about strong{color:#214aa4;font-weight:600}
+footer{margin:18px 3px 0}details{margin-top:8px}summary{font-weight:600;color:#243e64}details p{margin:8px 0;max-width:910px}
+#note{background:#e7f2fc;color:#163e87;padding:10px 14px;border-radius:8px;margin-bottom:12px;font-size:14px}#note:empty{display:none}
+@media(max-width:960px){.info{width:286px;padding:22px 18px}.story{padding:22px 20px 4px}.key select{max-width:110px}.name{width:136px}.name select{max-width:136px}.switch button{padding:7px 9px}.row{gap:12px}}
+@media(max-width:795px){section{display:block}.info{width:auto;border:0;border-bottom:1px solid #d6e1fa}.bit{margin:12px 0 4px}.bit strong{font-size:36px}.info p{min-height:0}.sep,.picker,.info small:last-child{display:none}.info small{margin-top:10px}.page{border-radius:9px}main{padding-top:18px}nav{height:55px}h1{font-size:20px}h1 span{display:none}.head{flex-wrap:wrap;gap:8px;margin-bottom:12px}.line{gap:3px;flex-wrap:wrap}.top{flex-wrap:wrap;gap:8px}.key select{max-width:195px}.row{gap:8px}.name{width:123px}.name select{max-width:123px}.story{padding:16px 14px 4px}.vals{width:85px}.vals strong{font-size:20px}.scale small,.vals small{font-size:11px}.about{padding:14px}nav small{font-size:11px}nav{gap:6px}nav strong{font-size:16px}.act button,label.btn{font-size:12px;padding:6px 9px}}
+#batch:empty{display:none}#batch{background:white;border-radius:12px;border:1px solid #d9e3ee;margin:0 0 18px;padding:19px 24px}
+.bl-top,.bl-select,.bnav,.tline,.bdl{display:flex;align-items:center;gap:10px}.bl-top,.bdl{flex-wrap:wrap;justify-content:space-between}.bl-top h2{font-size:18px;margin:0}
+.bl-top small,.tline,.bdl{font-size:13px;color:#516781}.tline{justify-content:space-between;margin:14px 0;flex-wrap:wrap}
+.bl-hex{font:13px ui-monospace,monospace;display:flex;gap:3px;align-items:center;flex-wrap:wrap}.bl-hex span{background:#eff3f8;color:#275598;padding:2px 4px;border-radius:4px}
+.blist{display:grid;gap:7px;grid-template-columns:repeat(8,minmax(0,1fr))}.blist button{text-align:left;padding:8px 9px;transition:border-color .15s}
+.blist button.sel{border-color:#2153bc;background:#eef4ff}.blist b{display:block;font:600 18px/1.4 Arial,sans-serif;color:#143e89}
+.blist button div{display:flex;flex-wrap:wrap;gap:0 4px;justify-content:space-between;font-weight:600;font-size:12px}.blist small{font-weight:400;color:#526885;font-size:12px}
+.blist i{height:4px;background:#dfe6f2;display:block;margin:4px 0 1px;border-radius:3px}.blist em{display:block;height:100%;border-radius:3px;background:#4474d9}
+.bdl{margin:12px 0 0;font-size:12px}.bdl button{border:0;box-shadow:none;padding:0;color:#2253b5}
+@media(max-width:885px){.blist{grid-template-columns:repeat(4,minmax(0,1fr))}#batch{padding:14px}.bl-top,.bnav{gap:6px}.bnav select{max-width:260px}}
+@media(max-width:495px){.blist{gap:4px}.blist b{font-size:15px}.blist button{padding:7px 5px}.blist button div{display:block;font-size:11px}.blist small{display:block;font-size:11px}.bl-top small{font-size:12px}.bl-hex{font-size:11px}.bnav select{max-width:230px}}
+.new-facts{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:10px 0 0}.new-facts small{color:#63588b;font-size:12px}.new-facts button{color:#594893;font-size:13px;border-color:#d4cee7;background:#faf9ff}#steps button[data-h="3"]{color:#6145a8}#steps button[data-h="3"].sel{background:#6243a9;color:white}
+#rows.pulses .row{padding:13px 0}#rows.pulses .bar i,#batch.pulses .blist em{background:#7954bf}.pulses .vals strong,#batch.pulses .blist b{color:#603e9c}.pulses .name small{font-size:11.5px;line-height:1.5;color:#5e728f}#batch.pulses .blist button.sel{background:#f4f0fd;border-color:#6344ac}
+@media(max-width:1140px){.top{flex-wrap:wrap;gap:10px}.switch button{padding:6px 10px}.key select{max-width:160px}}
+@media(max-width:470px){.switch button{padding:6px 7px;font-size:12px}.new-facts{gap:6px}.pulses .name small{font-size:10.5px}}
+
+#phase:not([hidden]){display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;background:#edf4ff;color:#264d89;font-size:12px;border-radius:6px;margin-top:13px}
+#phase label{display:flex;align-items:center;gap:5px;flex-shrink:0;cursor:pointer;font-size:13px;font-weight:600}
+#phase input{accent-color:#214dba;width:16px;height:16px;margin:0}
+#phase span{color:#526783}#alt-name{font-size:13px;color:#294674}
+@media(max-width:795px){#phase:not([hidden]){flex-wrap:wrap}}
+</style>
+<header><nav><strong><svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#204fb9"/><path d="M6 12v7m6-13v18m6-15v12m6-9v6" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round"/></svg>QuantLLM</strong> / 金融语言单词接收端<small>离线解码 · 2026.09 行为词典</small></nav></header>
+<main>
+<div class="head"><h1><b id="topic">解码市场行为词</b><span>32 个行为词　·　66 项核心情景与 6 项扩展问答</span></h1><div class="act"><button id="open">读 .w16 或 .qlm</button><input type="file" id="file" hidden accept=".w16,.qlm"><button id="export">导出 66 项 CSV ↓</button></div></div>
+<div id="note" role="status"></div>
+<div id="batch"></div>
+<div class="page">
+<section>
+<div class="info">
+<select id="word" aria-label="选择行为词"></select>
+<div class="bit"><strong id="code"></strong><span id="bits"></span></div>
+<h2 id="title"></h2><p id="desc"></p>
+<small id="count"></small>
+<div class="sep"></div>
+<small>换一个词，或点击上面的位来翻转</small>
+<div class="picker" id="picker"></div>
+<small>词号按相对波动放大概率排序，短名称概括了各行为词在历史分布中的典型微观结构特征。</small>
+</div>
+<div class="story">
+<div class="top"><div class="switch" id="steps"></div><label class="key">对照<select id="compare"></select><span id="alt-name" hidden>同一词 · 原表</span></label></div>
+<div id="phase" hidden><label><input type="checkbox" id="phase-toggle">按整点校准</label><span id="phase-note"></span></div>
+<div class="line"><span id="window"></span><span>蓝条为词的概率　竖线为对照</span></div>
+<div id="rows"></div>
+</div>
+</section>
+<div class="about"><strong>怎么读</strong>　选择每行的小箭头可更换门槛。每组问题可以同时发生，概率不需要相加为 100%。相对波动衡量未来相对前一小时的放大倍数，绝对风险阈值判断需结合当期波动水平。</div>
+</div>
+<footer>
+将 10 字节的 .w16 文件拖进页面，一次读 16 个市场。单词只占 5 位。接收端预先存好 4,224 字节的概率表，另有界面、释义和对照均值。追加六题单独使用 384 字节的表。整点的前五分钟可改用 1,408 字节专表。三张表都已内置。这里不调用时序模型，也不读取未来行情。
+<details><summary>这些概率从哪里来？</summary>
+<p>先用 2026 年 9 月的开发行情学词。用同一批 63 个开发市场在 10 月和 11 月已结算的 1,106,028 条记录，按末词和真实结局拟合查表概率。每项用截距和 32 个词的独热指示做岭回归，截距不惩罚，正则系数 128。概率保留到万分之一。默认对照是汇集所有训练记录的发生率。</p>
+<p>两个短窗紧跟截点。长窗先跳过五分钟，再取接下来一小时。读入单日 .qlm 时只用它最后五位，日期和市场只作标注。概率表基于该版本词典的历史尺度标定，跨期稳定性可通过多月回放检验。</p></details>
+<details><summary>整点时可以换哪一张表？</summary>
+<p>切到 5 分钟，在整点校准前后对照同一个词。整点表只取训练期 92,169 个整点的起报，按原表概率加 256 份先验。波动、成交和方向用相同门槛。勾选后竖线显示原表读数，导出只包括这 22 道短窗题。</p>
+<p>报文的十个字节不含时间。未给时间时用勾选模拟整点，时间已知却不在整点则不能使用。短窗从截点立即起算，实际收报时可能已经开始，现场预报只判第 5 至 65 分钟。</p></details>
+<details><summary>为什么发出后还能追加问题？</summary>
+<p>我们给旧编号配了另一张 32 行 6 列的表。这六个问题没有参与词表训练，收件人只需在旧训练记录里数出新事件出现的次数，用同一套岭回归做平滑。一份旧报文就能查两张表。</p>
+<p>跳过五分钟，将下一小时平分。波动集中指半小时的收益平方和严格大于另一半两倍。成交繁忙指笔数达到同样标准。先涨后跌要求前半净收益为正、后半为负，两段幅度都超过 8 月五分钟波动单位的 √6 倍。先跌后涨反之。两半也可能都不符合。</p>
+<p>概率刻画的是行为词对应的条件分布；扩展新问题时，接收端只需基于同一批历史记录增配对应查询表即可直接复用原报文。</p></details>
+<details><summary>五类问题怎么定义？</summary>
+<p>价格、金额和笔数先用市场各自的历史单位归一化。波动等于 15 秒对数收益的平方和开方。比较相对波动时，先除以所含五分钟格数的平方根，未来与前一小时两端各加 0.1 再相除。相对笔数用每五分钟均值，两端各加 0.2。</p>
+<p>净位移为总对数收益除以（同期波动 + 0.1）。表中保留模型的浮点训练目标口径，严格等值边界的复核详见独立校验模块。主动净买为主动买卖额之差除以（总额 + 0.1）。单跳集中度为最大一次 15 秒绝对收益除以（同期波动 + 0.1），衡量波动在时间上的集中程度，与绝对跳幅互补。</p></details>
+</footer></main>
+<script>
+/* Same byte layout as tape.py. Body is one consecutive MSB-first bit stream.
+   The 64-byte header is little endian. No prices, forecasts, or targets in it. */
+((host)=>{
+  "use strict";
+  const width=[6,4,4,5],caps=[48,16,14,32],T=288;
+  const expected="dda444a33ab2a915";
+  const hex=a=>Array.from(a,x=>x.toString(16).padStart(2,"0")).join("");
+  const bin=(x,k)=>x.toString(2).padStart(width[k],"0");
+  function crc(bytes){
+    let n=-1;
+    for(let j=0;j<bytes.length;j++){
+      if(j>=60&&j<64)continue;
+      n^=bytes[j];
+      for(let k=0;k<8;k++)n=(n>>>1)^(n&1?0xedb88320:0);
+    }
+    return (n^-1)>>>0;
+  }
+  function check(asset,t,u){
+    if(!/^[A-Z0-9]{1,20}$/.test(asset))throw Error("资产代码需要 1 至 20 个大写字母或数字");
+    if(!Number.isInteger(t)||t<=0||t>=2**32||t%300)throw Error("请使用五分钟整点的 UTC 秒");
+    if(u.length!==3||!u.every(x=>Number.isFinite(x)&&x>0))throw Error("缺少波动、成交额或笔数的历史尺度");
+  }
+  function pack({asset,t,u,tokens},useW=true){
+    check(asset,t,u);
+    if(tokens.length!==T)throw Error("文件需要连续 288 个时点");
+    const data=new Uint8Array(useW?748:568),view=new DataView(data.buffer),encoder=new TextEncoder();
+    data.set(encoder.encode(useW?"QLM1":"QLI1"));
+    view.setUint32(4,t,true);data.set(encoder.encode(asset),8);
+    u.forEach((x,k)=>view.setFloat64(28+8*k,x,true));
+    for(let j=0;j<8;j++)data[52+j]=parseInt(expected.slice(2*j,2*j+2),16);
+    let b=64*8;
+    for(const row of tokens)for(let k=0;k<(useW?4:3);k++){
+      const x=row[k];
+      if(!Number.isInteger(x)||x<0||x>=caps[k])throw Error("无效的分量编号");
+      for(let r=width[k]-1;r>=0;r--,b++)data[b>>3]|=((x>>r)&1)<<(7-(b&7));
+    }
+    view.setUint32(60,crc(data),true);
+    return data;
+  }
+  function unpack(bytes){
+    const data=bytes instanceof Uint8Array?bytes:new Uint8Array(bytes);
+    const decoder=new TextDecoder();
+    const format=decoder.decode(data.slice(0,4)),hasW=format==="QLM1";
+    if(!hasW&&format!=="QLI1")throw Error("请选择行为编码器导出的 .qlm 或 .qli 文件");
+    if(data.length!==(hasW?748:568))throw Error("文件长度与分量数不符");
+    const view=new DataView(data.buffer,data.byteOffset,data.length),tag=hex(data.slice(52,60));
+    if(crc(data)!==view.getUint32(60,true))throw Error("文件内容不完整");
+    if(tag!==expected)throw Error("不属于此版词典，请使用当时的读者");
+    const asset=decoder.decode(data.slice(8,28)).replace(/\0+$/,""),t=view.getUint32(4,true);
+    const u=[0,1,2].map(j=>view.getFloat64(28+8*j,true));check(asset,t,u);
+    const tokens=[];let b=64*8;
+    for(let j=0;j<T;j++){
+      const row=[];
+      for(let k=0;k<(hasW?4:3);k++){
+        let x=0;
+        for(let r=width[k]-1;r>=0;r--,b++)x=x*2+((data[b>>3]>>(7-(b&7)))&1);
+        if(x>=caps[k])throw Error("存在超出范围的分量");
+        row.push(x);
+      }
+      tokens.push(row);
+    }
+    return {format,asset,t,u,book:tag,tokens};
+  }
+  function download(bytes,name){
+    const a=document.createElement("a");
+    a.download=name;
+    const url=URL.createObjectURL(new Blob([bytes],{type:"application/octet-stream"}));
+    a.href=url;document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),3000);
+  }
+  // The reader below never uses a tape of market observations. Every invocation
+  // creates a clean worker and receives only the packet and shared parameters.
+  async function receive(bytes,bundle,draws=128){
+    const q=unpack(bytes);
+    const run=QInfer.worker(bundle,{once:true});
+    const forecast=await run({t:q.t,tokens:q.tokens},{draws,sampleBase:q.format==="QLI1",seed:q.t,batch:batch(q.asset)});
+    return {packet:q,forecast};
+  }
+  function batch(asset){
+    const slots="ADA ASTR ATOM BTC CHR DOT ETC ETH GLM KAVA NEAR ONE STX SUI UNI XLM".split(" ");
+    const slot=slots.indexOf(asset);
+    return slot<0?{size:1,slot:0}:{size:slots.length,slot};
+  }
+  function from64(s){
+    const bytes=atob(s);return Uint8Array.from(bytes,c=>c.charCodeAt(0));
+  }
+  async function archive(raw){
+    const stream=new Blob([raw]).stream().pipeThrough(new DecompressionStream("gzip"));
+    const bytes=new Uint8Array(await new Response(stream).arrayBuffer());
+    const n=bytes.length/748;
+    if(!Number.isInteger(n)||n<2)throw Error("月份文件须由连续的 .qlm 文件组成。");
+    const packets=Array.from({length:n},(_,i)=>unpack(bytes.subarray(i*748,(i+1)*748)));
+    const first=packets[0];
+    if(packets.some((p,i)=>p.t!==first.t+i*86400||p.asset!==first.asset||p.u.some((v,j)=>v!==first.u[j])))
+      throw Error("月份文件的时点、币种或尺度不连续。");
+    const all=packets.flatMap(p=>p.tokens);
+    const origin=first.t-86400;
+    const start=first.t+3600,end=packets.at(-1).t;
+    function window(t,hasW=true){
+      const stop=(t-origin)/300;
+      if(t<start||t>end||!Number.isInteger(stop))throw Error("要保留前一小时预热，需选有完整历史的五分钟收盘时点");
+      return pack({asset:first.asset,u:first.u,t,tokens:all.slice(stop-T,stop)},hasW);
+    }
+    return {start,end,asset:first.asset,u:first.u,n,window};
+  }
+  host.QPacket={batch,pack,archive,from64,unpack,download,receive,hex,bin,width,caps,expected};
+})(globalThis);
+
+</script>
+<script>
+"use strict";
+const D={"prior":[8891,7719,5486,3725,1513,670,189,57,8860,6563,3675,1211,414,7704,4096,2146,7283,4746,2595,9128,5813,1590,9679,8867,6489,4131,1383,550,145,48,9403,7421,4108,1179,361,7815,4483,2004,7695,4868,2123,8987,3260,694,9936,9434,7286,4651,1547,620,180,60,9652,8007,4749,1362,410,7956,4659,1824,8620,4782,1156,5007,979,63],"freq":[2060,8410,20137,16952,36746,12400,37690,28751,31778,29546,18263,66124,52485,58107,65911,20319,52184,79530,23120,33912,22722,65367,66814,58384,38208,42021,39363,8810,13582,27843,20562,7927],"total":1106028,"keys":["amplitude1>0.45","amplitude1>0.65","amplitude1>0.85","amplitude1>1.0","amplitude1>1.3","amplitude1>1.6","amplitude1>2.2","amplitude1>3.0","count1>0.35","count1>0.66","count1>1.0","count1>1.75","count1>3.0","body1>-0.7","body1>0","body1>0.7","flow1>-0.3","flow1>0","flow1>0.3","jump1>0.3","jump1>0.5","jump1>0.75","amplitude3>0.45","amplitude3>0.65","amplitude3>0.85","amplitude3>1.0","amplitude3>1.3","amplitude3>1.6","amplitude3>2.2","amplitude3>3.0","count3>0.35","count3>0.66","count3>1.0","count3>1.75","count3>3.0","body3>-0.7","body3>0","body3>0.7","flow3>-0.3","flow3>0","flow3>0.3","jump3>0.3","jump3>0.5","jump3>0.75","amplitude12>0.45","amplitude12>0.65","amplitude12>0.85","amplitude12>1.0","amplitude12>1.3","amplitude12>1.6","amplitude12>2.2","amplitude12>3.0","count12>0.35","count12>0.66","count12>1.0","count12>1.75","count12>3.0","body12>-0.7","body12>0","body12>0.7","flow12>-0.3","flow12>0","flow12>0.3","jump12>0.3","jump12>0.5","jump12>0.75"],"words":[["大跳之后降温","最剧烈的15秒贡献了整小时约一半的方差。最后15分钟的波动已明显回落。"],["成交挤在一段","最忙的5分钟占整小时约四成成交笔数。到最后15分钟，交易速度已经放缓。"],["高波动回落","这一小时的波动常越过风险线，最近15分钟比前45分钟安静。"],["密集成交中的往返","几乎每个15秒格都有交易。许多格内价格变化在合并成分钟后相互抵消。"],["连续成交后放缓","这一小时成交笔数较多，近15分钟的速度降至此前六成左右。"],["间断放量后转静","约一半的15秒格有成交，最忙的5分钟占整小时约三成笔数。"],["持续成交，卖方偏多","交易贯穿整小时，主动卖出额略多于主动买入额。"],["间歇成交，价格往返","部分15秒格没有成交，按分钟观察的波动比细看15秒时更低。"],["间歇大额成交","交易分布在约三分之一的15秒格内，笔均成交额高于基期参照。"],["卖单偏多，净移很小","主动卖出额较多，但一小时净价格变动的中位数接近零。"],["短时放量后放缓","约五分之一的15秒格出现交易，最忙5分钟占整小时约三分之一笔数。"],["成交均匀，买方稍多","多数15秒格都有交易，单个忙碌时段对总笔数影响较小。"],["主动卖出，后段下行","成交接近连续，后半小时净价格变动偏负。"],["小幅往返，少见大跳","最大单步对整小时方差的贡献较低，前后两段的成交速度接近。"],["成交断续，净移不大","约一半的15秒格有成交，一小时累计价格变动相对波动较小。"],["下行加快","后半小时净下行明显，最后15分钟的交易速度接近前45分钟的两倍。"],["零散成交，单笔较大","约五分之一的15秒格有交易，笔均成交额高于基期参照。"],["平稳成交，略向上","交易贯穿整小时，各5分钟的笔数分布较均匀，净变动略偏正。"],["间歇成交中下行加速","多数15秒格没有交易，最后15分钟成交提速，价格偏向下行。"],["少数跳动占比较大","约十分之一的15秒格有成交，最大一步贡献了整小时约四分之一方差。"],["成交成批出现","许多15秒格没有成交，但整小时平均笔数仍高，成交聚集在少数时段。"],["连续成交，后段卖出","交易接近连续，最后15分钟笔数增加，主动卖出额较多。"],["连续成交，温和上行","成交接近连续，后半小时净变动偏正，主动买入额较多。"],["间断成交，略向上","约三成的15秒格有交易，小时价格变动中位数略偏正。"],["低活跃，少量跳动","活跃的15秒格较少，零散价格变化构成了大部分波动。"],["交易稀少，单跳突出","整小时平均笔数低于基期，最大一步贡献了约三成方差。"],["成交提速，价格上行","最后15分钟交易速度提高，整小时净上行幅度接近一倍小时波动。"],["快速上行","后半小时明显上行，最后15分钟成交速度接近此前三倍。"],["短时成交后沉寂","最忙5分钟占整小时约四成笔数，最后5分钟方差占比的中位数接近零。"],["稀疏交易中上行提速","只有约五分之一的15秒格有交易，最后15分钟笔数和价格变动都在增加。"],["稀疏交易，波动偏低","小时波动低于近期六小时水平，最大一步贡献约四分之一方差。"],["极静，偶有跳价","约二十分之一的15秒格出现交易，最近5分钟方差占比的中位数接近零。"]],"extra":{"names":["前半波动集中","后半波动集中","前半成交繁忙","后半成交繁忙","先涨后跌","先跌后涨"],"descriptions":["前半小时的 15 秒收益平方和大于后半两倍","后半小时的 15 秒收益平方和大于前半两倍","前半小时的成交笔数大于后半两倍","后半小时的成交笔数大于前半两倍","前半上涨、后半下跌，两段幅度都超过门槛","前半下跌、后半上涨，两段幅度都超过门槛"],"convention":"起报后先留 5 分钟，再将一小时分成两段。折返门槛为该币 8 月五分钟波动单位乘 √6，按基点对数收益判断。相等记为否。","total":1106028,"freq":[2060,8410,20137,16952,36746,12400,37690,28751,31778,29546,18263,66124,52485,58107,65911,20319,52184,79530,23120,33912,22722,65367,66814,58384,38208,42021,39363,8810,13582,27843,20562,7927],"prior":[1260,1295,1241,1293,483,479],"values":"2gYaBLYFZQSoBHUE9Aa3BOAG6ATYBE4EXwVMA6IDgQJ0BNQDpwC7ADcCgwImAB4AxQMTA9oC9AJgAyQDJwbNBCEHygUAAxkD8wMsA38CawIWA1oDbwNIA6QDSgMwASIBEgY/BdUGOgbRAs4CMAWfBLMFlQTxAe4BrwgBCLgIwAirAocCOANvAzYC5wKYApkCRwNrA7UC2gJVAnkCTQL/AtgCcAPcANAAGgRwBMgENQXeAccBKQZ/Ah0GPgJHA9sDnAaoBhQHmwfdAdABGAPgA+4B5wIXAhkCrgaLBNIHIAVRApgCTwmpCUIJKwrRAcQBQQeCB2cIaAhGATwBKwNFBHwCDwOJAXMB9QI3BEQCJwOiAaEBqQSgBXMFPQYGAecAWgcnCKwHlQgWASABWgkqCkcJ9woqASkBIAQfBJQDAAN5AWsBhQjQAsoIeAJQAzoDxggSCrcJ8wreAOYAEwbNBvsG5gaqALsAVwl/CtIJMguvALYAaAnVCzsKVQy4ALYA"},"hour":{"values":"LxAhBrsCmAGVACYACwAFAPwRaQbKAq0AGgA8Ha0R0ghmHUQTbQp6Jk8XzgTZH6ITxwl3BeABrAAjAAwAfRgBDNoFcwFrABIcug/NBywdlBO5CRYmlBpIB/Al4h0+EFoILwK5AC8AFgBZJSYZfAoBAmsANR7AEeQHoSDzE5EHAidbEwUB0Sa6Jccf2xOjAnYAFQABANQmtCHkEgwFPQHfJLYMZQJrGW8SAAyhG/cGfAC3Jh4jRBd9DZADMwFGABUAgSWbGoQLFQJ5ADAdORHfByogQBTuB/smrxLqAOUj4RwTE6AMWASrAX0AMgChGLMM0gbOAY0AHx18EEQI3xuEEw0MUSb9HGcG9Cb4JE0cOBJSBYUBTgARAMMmjyHmEQwDawDjHMcQbgciH1QRMAX0JrgRjAABJgEkTBxGFKgG1QFTAAQADSZ1Ho0RuwTxAEEf+g3KBZYbdxP8Cuok6hL4AWkkUR89F14QRQd9AmYAGgDxIB8XsQ57BdkBWhypD48IVxq/E9sMXCbqHxQJDSUCIXAYyBGNB3cCfgAmAFwj9BmZD34FhAGOHZ4OVQc5GF4RzwrnJfAahgUYHmMYrREaDQ8H9gKnACkAdxlAEWgLzQUpAvcbSQ5gCaYXeRFgDc0h9h+cEfUmTSW0HcIU+AY3AnsAJgDPJuIheROKA7wAdBz3EPgHRyCYFHkI5CbmEZYA+ibqJWsgaxiBCRIDfwAiANsmOiOwFxIGOgH3HOQQlwe+HEkQYAbVJgsRoQDFJsEl0SCcGQEKHQOYACEA4yYLJNcZxge4AQwfXQ//BsYc7xNPClslBhHoAEUmfiPCHKcVsgmFA4cAIACZJWUe1BMjB+IB+hxVEA4IextkE18LqSY8G7MDBidLJt4jLx/eElcJBAODAe0moSXQIB4SfgbcHsgS6wj5HpcSpAb6JmsUVQFtIkMe2xfnEi8KjQTUACIA6CL8GosS/giIA4scbg5LCL4YJhJvDEok6SD8Dfom2iWTINoYIQqOA6oAJAD5JkgkDBgrBfAABx3AEUQIIiCwFMAH3SagEIYAwiXtIpcdnhiNDVgGmAGmAFwlNCA6GeoMOAWvHgMRmggLHOYUdw1kJvEdNgYbHEkYiROeD2sJNgWTAVYAvxyDFesPIAl2BJIbfgwmCZoYSBC4DCceNR0AE/gg4h3YF1gTXgsDBqIBRAD0GxcTEA1rBsECWxxNDWEIHhiKEp8NUyL/HvQNBSc+JqkiQByXDaMFFgFHAP8mTCVsHOUIxgFiHZ4R/QcCHf8QNAbPJuoQuwD4Jh8mwyFIG0YNbwUqATIAAycCJfga7welATEd9hFzCLofQRVACc0mbBHGADcl6SI0HaUX8wz+BWgBSQBrJVsfjhYiCqcD6ByRDsAHZBkCEvwKmyUdHEIGsiD6HUUZ5RQdDVsHCwJlAJciPRvTE0MKigQ0HD8NTAnOGMkR8wy8IWMfcg/DGjkYNhX/EQEMwwekArwAmSJsGroToQsVBmgcYguuCGEaUw9ZC8sbIxvIEusmKybUItQdFhJUCZgCzQDlJiIlQh8cDloERB6qEosI4B5xFKcItSbvEhQB2yZlJqQksyHVGJEPzQZjA6MmcSX/It4ZVw6fGrgOfgf8H8ISmwblJmYYngM5GmcZfRc1FJwN2gh+AxAB2RnCEtUNagiJBEcdmQpxCLoZ3A98DHsaLhkuEAwkWiLZHQ4ZnA96COQBgwDmJOcfjhbfClkEXB0SD30IbRoHE2IMfSQ8HP0HChliGN8WXxVCEAIM0QUIAhUhbhk5E+oLqAYuHYYKaAigGusO0gogGb8X7A/zFOMUdBReE8kR/g40CXwE2iDOGYcSEgw1B7keZghDB7YbRA0mCloUwROKDQ==","freq":[223,816,2144,1406,4232,1240,3713,2808,3109,2762,1863,7191,4335,4399,6104,832,4621,7078,1402,3196,2110,3988,4308,4382,3076,3419,1653,409,1227,1746,1711,666],"total":92169},"values":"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"};
+const $=id=>document.getElementById(id), pad=n=>String(n).padStart(2,"0"), code=n=>"W"+pad(n);
+const view=new DataView(Uint8Array.from(atob(D.values),c=>c.charCodeAt(0)).buffer);
+const E=D.extra,extra=new DataView(Uint8Array.from(atob(E.values),c=>c.charCodeAt(0)).buffer);
+function value(j,k){
+ if(k>=66)return j<0?E.prior[k-66]:extra.getUint16((j*6+k-66)*2,true);
+ return j<0?D.prior[k]:view.getUint16((j*66+k)*2,true)
+}
+const hourView=new DataView(Uint8Array.from(atob(D.hour.values),c=>c.charCodeAt(0)).buffer);
+let atHour=false,asOf=null;
+const canRefine=()=>asOf===null||asOf%3600===0;
+const refined=()=>h===0&&atHour&&canRefine();
+const shortP=(j,k)=>hourView.getUint16(2*(22*j+k),true);
+const pct=v=>(v/100).toFixed(2)+"%";
+const types=["相对波动","相对成交笔数","净位移","主动净买占比","单跳集中度"];
+const offsets=[0,8,13,16,19,22],picked=[3,10,14,17,20],horizon=[5,15,60];
+let word=4,h=2,other=-1;
+const options=D.words.map(([name],i)=>`<option value="${i}">${code(i)}　${name}</option>`).join("");
+$("word").innerHTML=options;
+$("compare").innerHTML='<option value="-1">训练均值</option>'+options;
+$("picker").innerHTML=D.words.map(([name],i)=>`<button title="${name}" aria-label="${code(i)}" data-id="${i}">${pad(i)}</button>`).join("");
+$("steps").innerHTML=[...horizon.map(n=>n+" 分钟"),"追加 6 题"].map((n,i)=>`<button data-h="${i}">${n}</button>`).join("");
+function label(i,k){
+ const v=+D.keys[k].split(">")[1];
+ if(i===2&&v===0)return "大于 0 · 编码值";
+ if(i===3&&v===0)return "大于 0 · 买方占优";
+ return "大于 "+(i>=3?Math.round(v*100)+"%":v+(i<2?" 倍":""));
+}
+function draw(){
+ const use=refined();
+ $("phase").hidden=h!==0;
+ $("phase-toggle").checked=use;
+ $("phase-toggle").disabled=!canRefine();
+ $("phase-note").textContent=!canRefine()?"这次截点不在整点，沿用原表。":use?(asOf===null?"模拟整点。":"整点。")+"训练期该词共 "+D.hour.freq[word].toLocaleString("en-US")+" 次，向原表收缩。":"只改紧接整点的五分钟，核对同一个词。";
+ $("compare").hidden=use;
+ $("alt-name").hidden=!use;
+ $("rows").classList.toggle("pulses",h===3);
+ $("export").textContent=use?"导出整点 22 项 CSV ↓":h===3?"导出 6 项 CSV ↓":"导出 66 项 CSV ↓";
+ $("window").nextElementSibling.textContent=h===3?"紫条为词的概率　竖线为对照":"蓝条为词的概率　竖线为对照";
+ $("window").textContent=use?"整点起始的 5 分钟 · 不留准备时间":h===3?"词表学完后，换张表再问一次":h===2?"截点后第 5 至 65 分钟":"紧接截点的 "+horizon[h]+" 分钟";
+ $("steps").querySelectorAll("button").forEach((b,i)=>{b.classList.toggle("sel",i===h);b.setAttribute("aria-pressed",i===h)});
+ if(h===3){
+   $("rows").innerHTML=E.names.map((name,i)=>{
+    const p=value(word,66+i),base=value(other,66+i),diff=p-base;
+    const sub=["前半方差 > 后半两倍","后半方差 > 前半两倍","前半笔数 > 后半两倍","后半笔数 > 前半两倍","两段幅度均超过门槛","两段幅度均超过门槛"][i];
+    return `<div class="row"><div class="name" title="${E.descriptions[i]}"><strong>${name}</strong><small>${sub}</small></div>
+     <div class="scale"><div class="bar"><i style="width:${p/100}%"></i><b style="left:${base/100}%"></b></div><small>${use?"原表":other<0?"均值":code(other)} ${pct(base)}</small></div>
+     <div class="vals"><strong>${pct(p)}</strong><small class="${diff>0?"up":diff<0?"down":""}">${diff>0?"+":""}${(diff/100).toFixed(2)} 个百分点</small></div></div>`
+   }).join("");
+   return;
+ }
+ $("rows").innerHTML=types.map((name,i)=>{
+   const ix=picked[i]+h*22,p=use?shortP(word,ix):value(word,ix),base=value(use?word:other,ix),diff=p-base;
+   const opts=Array.from({length:offsets[i+1]-offsets[i]},(_,j)=>j+offsets[i]).map(k=>`<option value="${k}" ${picked[i]===k?"selected":""}>${label(i,k)}</option>`).join("");
+   return `<div class="row"><div class="name"><strong>${name}</strong><select aria-label="${name}门槛" data-k="${i}">${opts}</select></div>
+   <div class="scale"><div class="bar"><i style="width:${p/100}%"></i><b style="left:${base/100}%"></b></div><small>${use?"原表":other<0?"均值":code(other)} ${pct(base)}</small></div>
+   <div class="vals"><strong>${pct(p)}</strong><small class="${diff>0?"up":diff<0?"down":""}">${diff>0?"+":""}${(diff/100).toFixed(2)} 个百分点</small></div></div>`;
+ }).join("");
+}
+function show(n,note=""){
+ word=n;
+ $("topic").textContent=packet?"解码批量行为词":"解码市场行为词";
+ $("note").textContent=note;
+ $("word").value=word;
+ $("code").textContent=code(word);
+ $("bits").innerHTML=word.toString(2).padStart(5,"0").split("").map((s,j)=>`<button aria-label="翻转第 ${j+1} 位" data-j="${j}"><b class="${+s?"on":""}">${s}</b></button>`).join("");
+ $("title").textContent=D.words[word][0];$("desc").textContent=D.words[word][1];
+ $("count").textContent="训练里出现 "+D.freq[word].toLocaleString("en-US")+" 次，占 "+(100*D.freq[word]/D.total).toFixed(2)+"%";
+ $("picker").querySelectorAll("button").forEach((b,i)=>{b.classList.toggle("sel",i===word);b.setAttribute("aria-pressed",i===word)});
+ draw();
+}
+function choose(n,note,stamp=null){
+ asOf=stamp;
+ if(packet){packet=null;$("batch").replaceChildren()}
+ try{history.replaceState(null,"",(refined()?"#clock-":"#")+code(n))}catch{}
+ show(n,note);
+}
+const assets="INJ IOST IOTA JASMY LDO LPT MAGIC MANA OP PORTAL ROSE RSR SKL SNX THETA XTZ".split(" ");
+let packet=null,selected=0,metric=3;
+const fullLabel=k=>{let i=offsets.findIndex(x=>x>k)-1;return types[i]+" "+label(i,k)};
+function receive(blob,name,added=false,stamp=null){
+ if(blob.length!==10)throw Error("一份 .w16 文件必须正好有十个字节。");
+ const bits=Array.from(blob,n=>n.toString(2).padStart(8,"0")).join("");
+ const ids=assets.map((a,i)=>parseInt(bits.slice(i*5,i*5+5),2));
+ packet={blob,ids,name};atHour=false;asOf=stamp;
+ selected=0;h=added?3:2;metric=added?22:3;
+ const ref=(added?"#new-":"#batch-")+QPacket.hex(blob)+(stamp===null?"":"-"+stamp);
+ try{history.replaceState(null,"",ref)}catch{}
+ selectAsset(0);
+}
+function selectAsset(i){
+ const more=metric>=22;
+ selected=i;h=more?3:2;
+ if(!more)picked[offsets.findIndex(x=>x>metric)-1]=metric;
+ $("batch").classList.toggle("pulses",more);
+ show(packet.ids[i],packet.name+"　·　"+assets[i]+" / USDT　·　"+packet.ids[i].toString(2).padStart(5,"0"));
+ const bars=packet.ids.map((n,j)=>{
+  const v=value(n,metric+44);
+  return `<button data-asset="${j}" class="${j===i?"sel":""}" aria-pressed="${j===i}" title="${D.words[n][0]}"><div>${assets[j]}<small>${code(n)}</small></div><b>${pct(v)}</b><i><em style="width:${v/100}%"></em></i></button>`
+ }).join("");
+ $("batch").innerHTML=`<div class="bl-top"><h2>${more?"同一份报文，换六个新问题":"十个字节，十六个市场"}</h2>
+ <label class="bnav"><small>${more?"追加题":"长窗读数"}</small><select id="metric" aria-label="本批问题">${(more?E.names:Array.from({length:22},(_,j)=>fullLabel(j))).map((n,i)=>{const j=more?22+i:i;return `<option value="${j}" ${j===metric?"selected":""}>${n}</option>`}).join("")}</select></label></div>
+ <div class="tline"><span class="bl-hex">${Array.from(packet.blob,x=>`<span>${x.toString(16).padStart(2,"0").toUpperCase()}</span>`).join("")}</span>
+ <span>截点后第 5 至 65 分钟　·　训练均值 ${pct(value(-1,44+metric))}</span></div>
+ <div class="blist">${bars}</div>
+ <div class="new-facts"><button id="new-facts">${more?"← 原来 22 项":"换一张表，再问 6 题 →"}</button><small>${more?E.descriptions[metric-22]+"。384 字节新表，原报文未改。":"收件人换张表，就能问发报时没学过的问题。"}</small></div>
+ <div class="bdl"><span>交易对顺序和词表预先约定，时间由发送方另行提供。</span><button id="all-csv">导出 16 × ${more?6:22} 项 CSV ↓</button></div>`;
+ $("new-facts").onclick=()=>{metric=more?3:22;selectAsset(selected)};
+ $("metric").onchange=e=>{metric=+e.target.value;selectAsset(selected);$("metric").focus()};
+ $("all-csv").onclick=()=>{
+  const rows=assets.flatMap((a,j)=>(more?E.names:D.keys.slice(44)).map((k,i)=>[a,code(packet.ids[j]),60,5,k,(value(packet.ids[j],i+(more?66:44))/10000).toFixed(4),(value(-1,i+(more?66:44))/10000).toFixed(4)].join(",")));
+  QPacket.download(new TextEncoder().encode(["asset,word,minutes,delay_minutes,event,probability,mean",...rows].join("\r\n")+"\r\n"),more?"16-markets-6-events.csv":"16-markets-22-events.csv")
+ };
+}
+$("batch").onclick=e=>{const b=e.target.closest("button[data-asset]");if(b&&packet)selectAsset(+b.dataset.asset)};
+function readHash(){
+ const m=location.hash.match(/^#(?:clock-)?W([0-9]{1,2})$/i),m2=location.hash.match(/^#(?:batch|new)-([0-9a-f]{20})(?:-([0-9]{10}))?$/i);
+ if(m2)return receive(new Uint8Array(m2[1].match(/../g).map(k=>parseInt(k,16))),"收到 10 字节",location.hash.startsWith("#new-"),m2[2]?Number(m2[2]):null);
+ asOf=null;atHour=location.hash.startsWith("#clock-");h=atHour?0:2;
+ if(atHour)picked[0]=4;
+ packet=null;$("batch").replaceChildren();show(m&&+m[1]<32?+m[1]:4)
+}
+window.addEventListener("hashchange",readHash);
+$("word").onchange=e=>choose(+e.target.value);
+$("picker").onclick=e=>{if(e.target.dataset.id!==undefined)choose(+e.target.dataset.id)};
+$("bits").onclick=e=>{const b=e.target.closest("button");if(b)choose(word^(16>>+b.dataset.j))};
+$("steps").onclick=e=>{if(e.target.dataset.h!==undefined){const next=+e.target.dataset.h;if(packet&&next===3&&metric<22){metric=22;selectAsset(selected)}else if(packet&&next===2&&metric>=22){metric=3;selectAsset(selected)}else{h=next;draw()}}};
+$("phase-toggle").onchange=e=>{
+ atHour=e.target.checked&&canRefine();
+ if(!packet&&asOf===null){try{history.replaceState(null,"",(atHour?"#clock-":"#")+code(word))}catch{}}
+ draw();
+};
+$("compare").onchange=e=>{other=+e.target.value;draw()};
+$("rows").onchange=e=>{const i=+e.target.dataset.k;picked[i]=+e.target.value;draw();$("rows").querySelectorAll("select")[i].focus()};
+$("export").onclick=()=>{
+ if(refined()){
+  const data=D.keys.slice(0,22).map((s,j)=>[code(word),5,0,s,(shortP(word,j)/10000).toFixed(4),(value(word,j)/10000).toFixed(4)].join(","));
+  return QPacket.download(new TextEncoder().encode(["word,minutes,delay_minutes,event,top_of_hour,original",...data].join("\r\n")+"\r\n"),code(word)+"-hour-5m.csv");
+ }
+ const rows=(h===3?E.names:D.keys).map((s,j)=>{const i=h===3?66+j:j;return [code(word),i>=44?60:horizon[Math.floor(i/22)],i>=44?5:0,s,(value(word,i)/10000).toFixed(4),other<0?"mean":code(other),(value(other,i)/10000).toFixed(4)].join(",")});
+ QPacket.download(new TextEncoder().encode(["word,minutes,delay_minutes,event,probability,reference,reference_probability",...rows].join("\r\n")+"\r\n"),code(word)+(h===3?"-new-6.csv":"-66.csv"))
+};
+async function load(file){
+ if(!file)return;
+ try{
+  const blob=new Uint8Array(await file.arrayBuffer());
+  if(file.name.toLowerCase().endsWith(".w16")){
+   const m=file.name.match(/^(\d{10})\.w16$/i);
+   return receive(blob,m?new Date(Number(m[1])*1000).toISOString().slice(0,16).replace("T"," ")+" UTC（按文件名）":file.name,false,m?Number(m[1]):null)
+  }
+  const p=QPacket.unpack(blob);
+  if(p.format!=="QLM1")throw Error("去词文件里没有行为词。请使用含 W 的 .qlm 文件。");
+  choose(p.tokens.at(-1)[3],p.asset+"　"+new Date(p.t*1000).toISOString().slice(0,16).replace("T"," ")+" UTC　仅使用最后一组的 W。",p.t);
+ }catch(e){$("note").textContent=e.message}
+}
+$("open").onclick=()=>$("file").click();
+$("file").onchange=e=>{load(e.target.files[0]);e.target.value=""};
+window.ondragover=e=>e.preventDefault();
+window.ondrop=e=>{e.preventDefault();load(e.dataTransfer.files[0])};
+readHash();
+</script></html>

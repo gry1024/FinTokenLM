@@ -1,0 +1,374 @@
+[
+  {
+    "group": "client",
+    "changed_to_correct": true,
+    "t": 1754316000,
+    "origin_utc": "2025-08-04T14:00:00+00:00",
+    "example": "1INCH",
+    "selected": 2,
+    "board": [
+      {
+        "rank": 1,
+        "asset": 0,
+        "symbol": "1INCH",
+        "p": 0.23900340497493744,
+        "uncertainty": 0.1818807773853235,
+        "chosen": true,
+        "bytes": 1680,
+        "x_after": 0.1604117602109909,
+        "truth_after": 0.790349543094635
+      },
+      {
+        "rank": 2,
+        "asset": 6,
+        "symbol": "CRV",
+        "p": 0.09672361612319946,
+        "uncertainty": 0.08736815820725141,
+        "chosen": true,
+        "bytes": 1680,
+        "x_after": 0.05589469522237778,
+        "truth_after": 0.6704691052436829
+      },
+      {
+        "rank": 3,
+        "asset": 2,
+        "symbol": "ARB",
+        "p": 0.056782715022563934,
+        "uncertainty": 0.053558438297230226,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.6266111135482788
+      },
+      {
+        "rank": 4,
+        "asset": 1,
+        "symbol": "ALGO",
+        "p": 0.022994736209511757,
+        "uncertainty": 0.022465978316166726,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.5969270467758179
+      },
+      {
+        "rank": 5,
+        "asset": 10,
+        "symbol": "ICP",
+        "p": 0.013659666292369366,
+        "uncertainty": 0.013473079809150475,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.4741777181625366
+      },
+      {
+        "rank": 6,
+        "asset": 5,
+        "symbol": "CHZ",
+        "p": 0.008989999070763588,
+        "uncertainty": 0.008909178987471258,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.4309689402580261
+      },
+      {
+        "rank": 7,
+        "asset": 7,
+        "symbol": "EGLD",
+        "p": 0.008728508837521076,
+        "uncertainty": 0.008652321970994394,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.4581034779548645
+      },
+      {
+        "rank": 8,
+        "asset": 3,
+        "symbol": "AXS",
+        "p": 0.0077340384013950825,
+        "uncertainty": 0.007674223051400829,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.43770915269851685
+      },
+      {
+        "rank": 9,
+        "asset": 13,
+        "symbol": "SAND",
+        "p": 0.00734310457482934,
+        "uncertainty": 0.007289183390032461,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.5289146304130554
+      },
+      {
+        "rank": 10,
+        "asset": 11,
+        "symbol": "IMX",
+        "p": 0.007115907967090607,
+        "uncertainty": 0.007065271820894503,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.4577231705188751
+      },
+      {
+        "rank": 11,
+        "asset": 8,
+        "symbol": "FIL",
+        "p": 0.006553260609507561,
+        "uncertainty": 0.006510315384891437,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.5011672973632812
+      },
+      {
+        "rank": 12,
+        "asset": 4,
+        "symbol": "BEL",
+        "p": 0.005444626789540052,
+        "uncertainty": 0.005414982828662675,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.3334127366542816
+      },
+      {
+        "rank": 13,
+        "asset": 14,
+        "symbol": "TAO",
+        "p": 0.002199370414018631,
+        "uncertainty": 0.0021945331838005705,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.38872990012168884
+      },
+      {
+        "rank": 14,
+        "asset": 12,
+        "symbol": "NEO",
+        "p": 0.0021117518190294504,
+        "uncertainty": 0.0021072923232842763,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.4239077866077423
+      },
+      {
+        "rank": 15,
+        "asset": 15,
+        "symbol": "WLD",
+        "p": 0.0010139187797904015,
+        "uncertainty": 0.0010128907484983898,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.3862183094024658
+      },
+      {
+        "rank": 16,
+        "asset": 9,
+        "symbol": "GMT",
+        "p": 0.000868468836415559,
+        "uncertainty": 0.000867714598295734,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.26802611351013184
+      }
+    ]
+  },
+  {
+    "group": "client",
+    "changed_to_correct": false,
+    "t": 1754053200,
+    "origin_utc": "2025-08-01T13:00:00+00:00",
+    "example": "ARB",
+    "selected": 2,
+    "board": [
+      {
+        "rank": 1,
+        "asset": 10,
+        "symbol": "ICP",
+        "p": 0.1724379062652588,
+        "uncertainty": 0.1427030747481126,
+        "chosen": true,
+        "bytes": 38112,
+        "x_after": 0.1856786608695984,
+        "truth_after": 0.8419070839881897
+      },
+      {
+        "rank": 2,
+        "asset": 2,
+        "symbol": "ARB",
+        "p": 0.16524767875671387,
+        "uncertainty": 0.13794088342223176,
+        "chosen": true,
+        "bytes": 1680,
+        "x_after": 0.2787814140319824,
+        "truth_after": 0.948957085609436
+      },
+      {
+        "rank": 3,
+        "asset": 5,
+        "symbol": "CHZ",
+        "p": 0.13386036455631256,
+        "uncertainty": 0.11594176735716366,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.8157519102096558
+      },
+      {
+        "rank": 4,
+        "asset": 0,
+        "symbol": "1INCH",
+        "p": 0.09714347124099731,
+        "uncertainty": 0.08770661723624684,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.9487754702568054
+      },
+      {
+        "rank": 5,
+        "asset": 13,
+        "symbol": "SAND",
+        "p": 0.05030200257897377,
+        "uncertainty": 0.047771711115518686,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.8161395788192749
+      },
+      {
+        "rank": 6,
+        "asset": 8,
+        "symbol": "FIL",
+        "p": 0.04828640818595886,
+        "uncertainty": 0.04595483097045783,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.870114803314209
+      },
+      {
+        "rank": 7,
+        "asset": 3,
+        "symbol": "AXS",
+        "p": 0.037326499819755554,
+        "uncertainty": 0.03593323223096134,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.7767244577407837
+      },
+      {
+        "rank": 8,
+        "asset": 7,
+        "symbol": "EGLD",
+        "p": 0.031448327004909515,
+        "uncertainty": 0.030459329733501794,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.7218325138092041
+      },
+      {
+        "rank": 9,
+        "asset": 4,
+        "symbol": "BEL",
+        "p": 0.02606193907558918,
+        "uncertainty": 0.025382714407209458,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.7455700039863586
+      },
+      {
+        "rank": 10,
+        "asset": 1,
+        "symbol": "ALGO",
+        "p": 0.025594551116228104,
+        "uncertainty": 0.02493947006938689,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.6928410530090332
+      },
+      {
+        "rank": 11,
+        "asset": 14,
+        "symbol": "TAO",
+        "p": 0.011204022914171219,
+        "uncertainty": 0.011078492784709945,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.5623903870582581
+      },
+      {
+        "rank": 12,
+        "asset": 12,
+        "symbol": "NEO",
+        "p": 0.010269545018672943,
+        "uncertainty": 0.010164081463782393,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.5329478979110718
+      },
+      {
+        "rank": 13,
+        "asset": 11,
+        "symbol": "IMX",
+        "p": 0.009924052283167839,
+        "uncertainty": 0.00982556546944879,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.7191978693008423
+      },
+      {
+        "rank": 14,
+        "asset": 6,
+        "symbol": "CRV",
+        "p": 0.007392666302621365,
+        "uncertainty": 0.007338014787559451,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.6914631724357605
+      },
+      {
+        "rank": 15,
+        "asset": 15,
+        "symbol": "WLD",
+        "p": 0.005205775611102581,
+        "uncertainty": 0.005178675511389431,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.49269387125968933
+      },
+      {
+        "rank": 16,
+        "asset": 9,
+        "symbol": "GMT",
+        "p": 0.0018745146226137877,
+        "uncertainty": 0.0018710008175433948,
+        "chosen": false,
+        "bytes": 0,
+        "x_after": null,
+        "truth_after": 0.43898245692253113
+      }
+    ]
+  }
+]

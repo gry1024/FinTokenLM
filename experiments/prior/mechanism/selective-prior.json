@@ -1,0 +1,110 @@
+{
+ "group": "prior",
+ "complete_pending": true,
+ "origins": 89822,
+ "settled": 89816,
+ "pending_calls": 0,
+ "x": {
+  "checks": 15382,
+  "hits": 8682,
+  "false": 6700,
+  "missed": 2630,
+  "brier": 0.05597956054267735,
+  "expected": 11262.702858370458
+ },
+ "readers": {
+  "all": {
+   "calls": 89822,
+   "batches": 7310,
+   "decisions": {
+    "checks": 15495,
+    "hits": 8726,
+    "false": 6769,
+    "missed": 2586,
+    "brier": 0.05586529923192043,
+    "expected": 11280.1542554751
+   },
+   "versus_x": {
+    "add_hits": 102,
+    "lost_hits": 58,
+    "add_false": 313,
+    "removed_false": 244,
+    "changes": 717,
+    "net_hits": 44,
+    "extra_checks": 113,
+    "saved": 107,
+    "ci_total": [
+     -9.98389208658152,
+     228.22031705563404
+    ],
+    "per1000": 1.1913244856150353,
+    "ci": [
+     -0.11115939349983878,
+     2.5409761852635837
+    ],
+    "p": 0.08315280786535577,
+    "monthly": [
+     -1,
+     41,
+     36,
+     -18,
+     24,
+     7,
+     10,
+     -8,
+     14,
+     2
+    ]
+   }
+  },
+  "selected": {
+   "calls": 11010,
+   "batches": 4940,
+   "decisions": {
+    "checks": 15428,
+    "hits": 8706,
+    "false": 6722,
+    "missed": 2606,
+    "brier": 0.055945701026769,
+    "expected": 11279.815153730566
+   },
+   "versus_x": {
+    "add_hits": 91,
+    "lost_hits": 67,
+    "add_false": 289,
+    "removed_false": 267,
+    "changes": 714,
+    "net_hits": 24,
+    "extra_checks": 46,
+    "saved": 74,
+    "ci_total": [
+     -43.52162760861903,
+     190.1884555167659
+    ],
+    "per1000": 0.8239066536029216,
+    "ci": [
+     -0.4845643048968895,
+     2.1175342424152257
+    ],
+    "p": 0.2284619230128312,
+    "monthly": [
+     -14,
+     45,
+     19,
+     -25,
+     22,
+     -3,
+     28,
+     -12,
+     12,
+     2
+    ]
+   }
+  }
+ },
+ "full_changes": 717,
+ "kept": 609,
+ "lost_skipped": 0,
+ "lost_recalibrated": 108,
+ "new_changes": 105
+}

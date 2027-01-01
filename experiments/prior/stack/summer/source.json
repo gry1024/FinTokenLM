@@ -1,0 +1,22 @@
+{
+ "train": 280896,
+ "linear_arrays": "e6e7dba5893cb9e7655594bd36cde6053ac4dc764ef966f2780372760ffb86f9",
+ "seeds": [
+  47,
+  131,
+  509
+ ],
+ "checkpoint": {
+  "walk/2026-07/sequence/lexicon.npz": "615d1e2db6fc543df09a547f967e291d107cdad8846ad83dc131247636a1ed37",
+  "combination/2026-07/ratio.npz": "6629539999f621710620797f8b88c9e9fae3d064c10eff0d7cb1c1fffec1ccd5",
+  "walk/2026-07/sequence/raw-47.pt": "587185a959410c7904847ae0966cd7a5db595b6a68a6b575ce63f3f31e2aaeac",
+  "walk/2026-07/sequence/base-47.pt": "ca43e9ea9c40f2b8db1bd1b1049402ea54a929b494a3763ec4451f0be54038ba",
+  "same_price/2026-07/ratio-47.pt": "65c71ac9b977686bba10e3343de9edbe891b9827d068f569e626ac4a9f994eed",
+  "walk/2026-07/sequence/raw-131.pt": "85f36f2810ea0a2ffef7c7b7788121734dd36d4058dbc191005d5ba5a25fdc88",
+  "walk/2026-07/sequence/base-131.pt": "0ff9239bbfcc75193db95ec04a54730334e3a957f8259770c0bd189865b565c8",
+  "same_price/2026-07/ratio-131.pt": "268bf2e160e9a62a92121438cb6f70e5a762ddec107856dd0b8bf8b0860de047",
+  "walk/2026-07/sequence/raw-509.pt": "ebade6dcbab7d22deb9d676eaa5bd3d5ad0906b61f132bdb82a4ab620002432a",
+  "walk/2026-07/sequence/base-509.pt": "134b672e3e4f09e0f83e002ba7d75ef3b64c17e8bee1b78181f3b3d4bc2a7a3a",
+  "same_price/2026-07/ratio-509.pt": "27cc2e78e907d380adb3001e6295c077c02f14592350a640907672cd966d8e03"
+ }
+}

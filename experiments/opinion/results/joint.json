@@ -1,0 +1,72 @@
+{
+ "mixture": {
+  "raw": {
+   "worst_p": 0.9981669721713048,
+   "holm": 1.0,
+   "positive": false,
+   "negative": false
+  },
+  "base": {
+   "worst_p": 0.0071654724212631225,
+   "holm": 0.03582736210631561,
+   "positive": true,
+   "negative": false
+  },
+  "repeat": {
+   "worst_p": 0.9503416097317113,
+   "holm": 1.0,
+   "positive": false,
+   "negative": false
+  },
+  "shape": {
+   "worst_p": 0.47275454090984836,
+   "holm": 1.0,
+   "positive": false,
+   "negative": false
+  },
+  "soft": {
+   "worst_p": 0.5009165139143477,
+   "holm": 1.0,
+   "positive": false,
+   "negative": false
+  }
+ },
+ "factor": {
+  "word_next": {
+   "worst_p": 0.2026328945175804,
+   "holm": 1.0,
+   "positive": false,
+   "negative": false
+  },
+  "word_hour": {
+   "worst_p": 0.017163806032327946,
+   "holm": 0.10298283619396767,
+   "positive": false,
+   "negative": false
+  },
+  "word_interaction": {
+   "worst_p": 0.21563072821196466,
+   "holm": 1.0,
+   "positive": false,
+   "negative": false
+  },
+  "raw_word_next": {
+   "worst_p": 0.7515414097650391,
+   "holm": 1.0,
+   "positive": false,
+   "negative": false
+  },
+  "raw_word_hour": {
+   "worst_p": 0.8198633561073154,
+   "holm": 1.0,
+   "positive": false,
+   "negative": false
+  },
+  "raw_word_interaction": {
+   "worst_p": 0.25229128478586904,
+   "holm": 1.0,
+   "positive": false,
+   "negative": false
+  }
+ }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "t": 1798779600,
+    "status": "missing"
+  },
+  {
+    "t": 1798779900,
+    "status": "missing"
+  },
+  {
+    "t": 1798780200,
+    "status": "missing"
+  },
+  {
+    "t": 1798780500,
+    "status": "missing"
+  },
+  {
+    "t": 1798780800,
+    "status": "missing"
+  },
+  {
+    "t": 1798781100,
+    "status": "missing"
+  },
+  {
+    "t": 1798781400,
+    "status": "missing"
+  },
+  {
+    "t": 1798781700,
+    "status": "missing"
+  },
+  {
+    "t": 1798782000,
+    "status": "closed",
+    "source": "2bfc9938f469affd0b50a8730b1c8208e694a9748dc2534a786c0e62a37021ea",
+    "asset": "GLM",
+    "issued": "3445d86d58df72b31ca22c1b35630de6611f98b593725f853a8928016093bb37",
+    "receipt": "5bfa203ed67adfe694dd0c89b101ea45ee9ccfb91b06af4ed226a8e0aed86e8e"
+  },
+  {
+    "t": 1798782300,
+    "status": "closed",
+    "source": "ed7f410aa073e2515332a70f519afa907fb3d818e3fee2bf683825fdc941d2c3",
+    "asset": "GLM",
+    "issued": "5de790da56dfed88d1b666dd61bae6a89a319cdb159df36effc058ea6f8e4f42",
+    "receipt": "07779ea6dfdae2d2957e5332b31914fd7c5245fdab21014f1ab2f499b5133f87"
+  },
+  {
+    "t": 1798782600,
+    "status": "closed",
+    "source": "40d5275f025c668be2dfa7500090a65d5838436ba2e1a53fd2b2397715b68750",
+    "asset": "GLM",
+    "issued": "50a0f23c62b86616120a1046721e1179d2597dd68c7d969fe94209e298e9d2a7",
+    "receipt": "21f27c2107719b9a9e010c448a95f2fa0cc095fd45039cacbd881a3769d6e43e"
+  },
+  {
+    "t": 1798782900,
+    "status": "closed",
+    "source": "a9dac16acec1051e9181e6f8055b50f711cd588a98257d9a3856702680167718",
+    "asset": "GLM",
+    "issued": "f2a457fa515c624b424fd9dc1e390ba36321a04de283db4959e080a6829b8788",
+    "receipt": "6e87a534d09e6b8a9b45342e40533ff3f6059eb351090fed79764c64f24b3621"
+  },
+  {
+    "t": 1798783200,
+    "status": "closed",
+    "source": "bef712d2a471e3bd1745550960892299bf0a4485faf2420342338948dbdfbee7",
+    "asset": "GLM",
+    "issued": "c187df5e71860870f5771cdb9908c653a019f622bddc7057d7e28e553bffd385",
+    "receipt": "7f55ae993f2046b1e863868b750e8e187927b5dd59c8ca014518cf58bbb22ba8"
+  }
+]

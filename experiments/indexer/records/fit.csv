@@ -1,0 +1,11 @@
+group,arm,blocks,fitting_cpu_s,prepare_all_source_cpu_s
+base,IPD,281088,2.6805,32.9745
+base,W,281088,2.9539,32.9745
+base,Wonly,281088,0.6075,32.9745
+base,shape,281088,2.2802,32.9745
+base,manual,281088,2.3303,32.9745
+source,IPD,1106784,6.3667,32.9745
+source,W,1106784,18.2144,32.9745
+source,Wonly,1106784,0.6492,32.9745
+source,shape,1106784,12.1859,32.9745
+source,manual,1106784,17.7249,32.9745

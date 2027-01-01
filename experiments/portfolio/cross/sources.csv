@@ -1,0 +1,5 @@
+asset,venue,date,size,sha256,official_sha256,url
+FIL,Binance,2025-10-10,5982121,1862348cf1b4a795c0e7bb308dcacca8210b1df7fa4f08ce069cb536d06a69a2,1862348cf1b4a795c0e7bb308dcacca8210b1df7fa4f08ce069cb536d06a69a2,https://data.binance.vision/data/spot/daily/trades/FILUSDT/FILUSDT-trades-2025-10-10.zip
+FIL,Bybit,2025-10-10,536540,b8ff2afcbb3730dba8050eef8f8a3baaaefaacad3b8b16c5c3bbe4b829c34066,,https://public.bybit.com/spot/FILUSDT/FILUSDT_2025-10-10.csv.gz
+PORTAL,Binance,2026-12-13,1254518,2902df1dd387c45b8bb4ccc295396936cb9bd8f130cabf581229a479c769a246,2902df1dd387c45b8bb4ccc295396936cb9bd8f130cabf581229a479c769a246,https://data.binance.vision/data/spot/daily/trades/PORTALUSDT/PORTALUSDT-trades-2026-12-13.zip
+PORTAL,Bybit,2026-12-13,109024,baeaa802c0baef2c1aff5ca79d284f3ae4477cb9c379a38e4b5e9a6414ff9af5,,https://public.bybit.com/spot/PORTALUSDT/PORTALUSDT_2026-12-13.csv.gz

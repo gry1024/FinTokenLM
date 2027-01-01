@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模型何时认出这次冲击？</title>
+<style>
+:root{color-scheme:light;--ink:#152c35;--muted:#536d74;--edge:#d9e2e3;--paper:#fff;--acc:#066861;--light:#e4f3ee;--gold:#9f4a10}
+*{box-sizing:border-box}
+body{font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:#f1f4f4;margin:0}
+main{width:min(1120px,96%);margin:auto;padding:22px 8px 70px}
+header,section{margin-bottom:14px}
+h1,h2,p{margin:0}
+h1{font-weight:650;font-size:clamp(23px,3vw,32px);letter-spacing:-.6px;line-height:1.4}
+h2{font-size:18px;font-weight:650}
+header small{font-size:12px;letter-spacing:.8px;font-weight:650;color:var(--acc)}
+header p{color:var(--muted);font-size:14px;margin-top:4px}
+button{border:none;background:none;color:inherit;cursor:pointer;font:inherit;line-height:1.35}
+button:focus-visible{outline:3px solid #5fb4a7;outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:12px}
+nav button{background:var(--paper);text-align:left;border:1px solid var(--edge);border-radius:7px;padding:9px 14px;font-weight:600}
+nav small{font-weight:400;display:block;line-height:1.5;opacity:.88;margin-top:2px}
+nav button.active{background:var(--ink);color:white;border-color:var(--ink)}
+section{background:var(--paper);border-radius:8px;padding:16px 20px;border:1px solid var(--edge)}
+.lead{font-weight:600;font-size:17px}
+.foot,.note{color:var(--muted);font-size:13px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);margin:12px 0 8px;gap:16px}
+.metric{padding-left:18px;border-left:1px solid var(--edge)}
+.metric:first-child{padding:0;border:none}
+.metric b{font-size:26px;font-weight:550;display:block;line-height:1.25;letter-spacing:-.7px;font-variant-numeric:tabular-nums}
+.metric small{font-size:13px;color:var(--muted)}
+.metric:nth-child(3) b{color:var(--acc)}
+.metric:nth-child(4) b{color:var(--gold)}
+.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.actions{display:flex;flex-wrap:wrap;gap:6px}
+.actions button{font-size:13px;border-radius:4px;background:#f2f6f5;color:var(--acc);padding:6px 11px;border:1px solid var(--edge)}
+.actions .strong{background:var(--acc);color:white;border-color:var(--acc)}
+#tape{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:5px;margin:12px 0 7px}
+#tape button{border:1px dashed #c8d2d5;border-radius:4px;color:#6a8089;font-size:12px;padding:6px 0 5px;font-variant-numeric:tabular-nums}
+#tape b{font-size:16px;display:block;font-weight:600;margin:2px 0}
+#tape small{display:block;font-size:11px;line-height:1.35}
+#tape .known{border:1px solid #cbe5db;background:var(--light);color:var(--acc)}
+#tape .selected{border:1px solid var(--acc);color:white;background:var(--acc)}
+#tape .next{border:1px solid #e0a26f;color:var(--gold);background:#fff5ed}
+#tape .buffer{border-style:dotted}
+#fact{margin:5px 0 12px;font-size:14px}
+#fact strong{color:var(--gold)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+#bars{margin-top:4px}
+.row{display:grid;grid-template-columns:102px 1fr 65px;align-items:center;gap:10px;color:var(--muted);font-size:13px;min-height:28px}
+.row span{background:#eff3f3;height:10px;border-radius:2px}
+.row i{display:block;background:#8ba1a9;height:100%;border-radius:2px}
+.row:nth-child(2) i{background:var(--acc)}
+.row:last-child i{background:#bd6a31}
+.row b{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink);font-size:14px}
+figcaption{font-weight:600;color:var(--ink);font-size:15px}
+#breakdown{font-size:14px;color:var(--muted);margin:6px 0}
+#breakdown b{color:var(--ink);font-weight:600}
+#mid{font-size:13px;background:#f2f6f5;border-radius:4px;padding:9px 12px}
+#mid b{color:var(--acc)}
+hr{border:none;border-top:1px solid var(--edge);margin:14px 0}
+details{font-size:14px}
+summary{cursor:pointer;font-weight:600;padding:4px 0}
+details p{margin:8px 0;color:var(--muted)}
+table{border-collapse:collapse;text-align:right;min-width:530px;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:6px 9px;border-bottom:1px solid var(--edge)}
+td:first-child,th:first-child{text-align:left}
+.scroll{overflow:auto}
+@media(max-width:760px){
+ main{width:100%;padding:15px 10px 40px}nav{grid-template-columns:repeat(2,1fr);gap:5px}nav button{padding:8px;font-size:14px}
+ section{padding:13px}h2{font-size:16px}.lead{font-size:15px}.metrics{grid-template-columns:repeat(2,1fr);gap:10px}
+ .metric:nth-child(3){padding:0;border:none}.metric b{font-size:23px}.metric small{font-size:12px}
+ .split{grid-template-columns:1fr;gap:12px}
+ #tape{grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+ #tape b{font-size:14px}#tape small{font-size:10px}#tape button{font-size:11px}
+ .actions{gap:4px}.actions button{padding:6px 8px}
+ .row{grid-template-columns:96px 1fr 60px;gap:6px}
+}
+</style>
+<main>
+<header>
+<small>QuantLLM　/　失误复盘　·　UTC　·　2026 年</small>
+<h1>模型何时认出这次冲击？</h1>
+<p>同一次行情，逐段给模型看已经发生的行为词。只评估还没发生的部分，找出预警在哪一步失效。</p>
+</header>
+<nav id="cases" aria-label="选择起报时刻"></nav>
+<section>
+<div class="lead" id="lead"></div>
+<div class="metrics" id="metrics"></div>
+<p class="foot" id="history"></p>
+</section>
+<section>
+<div class="line">
+<h2 id="when"></h2>
+<div class="actions"><button id="reset">回到起报</button><button id="before">首次达到峰值档前</button><button id="prev">上一段</button><button class="strong" id="next">看完下一段 →</button></div>
+</div>
+<div id="tape" aria-label="选择已读到的词"></div>
+<div class="note">点击任一块推进或倒退。每块依次标注结束时间、强度档 I、实际波动（bp）。首块缓冲不计分。橙色框为下一块。</div>
+<p id="fact" aria-live="polite"></p>
+<div class="split">
+<div><figcaption id="remaining"></figcaption><div id="bars"></div><p id="loss" class="foot"></p></div>
+<div><figcaption>完整一小时的 P90 为什么会变？</figcaption><div id="breakdown"></div><div id="mid"></div></div>
+</div>
+</section>
+<section>
+<details id="details">
+<summary>继续拆开行为词，逐项代入真实的强度、节奏、方向和 W</summary>
+<p>每行只比较同一时刻的剩余波动，CRPS 越小越好。列名表示强制给模型的真实分量，缺的分量由模型按条件抽取。点击时间跳转。</p>
+<div class="scroll"><table>
+<thead><tr><th>看至 UTC</th><th>不更新</th><th>只给 I</th><th>给 IPD</th><th>给 IPDW</th></tr></thead><tbody id="partial"></tbody>
+</table></div>
+<p>W 从历史交易中编码了条件分布相近的行为。这里改变的是已读区间，起报前 24 小时的词相同。单例的高低不能代替删去 W 重新训练后的样本外比较。</p>
+</details>
+<hr>
+<details>
+<summary>查看峰值档的训练支持、概率与解码边界</summary>
+<div id="support"></div>
+</details>
+<hr>
+<details>
+<summary>复算口径与限制</summary>
+<p>先用 9 月词表编码每个五分钟的 I（强度）、P（节奏）、D（方向与跳跃）、W（学习出的行为类别）。KAVA 用 10 月拟合的 Transformer，BTC 用 10–11 月拟合的模型。每个起报生成 3 × 1,024 条路径，跨种子合并后计算分位数。第一块留作五分钟缓冲，后十二块按波动平方和开根号。1 bp 为万分之一。</p>
+<p>“连续读出”沿用相同的已生成词和抽样分位，改读分档前的连续幅度。“真实 I”给出了实际未来强度档，再按 9 月档内 64 个分位抽取 65,536 条路径。它只测能否还原，不能用于预警。</p>
+<p>两次 BTC 登记覆盖同一次冲击，KAVA 也来自同一场行情。所有窗口因已知失误或极端波动入选。这里新模型的结果均为事后回放，无法评估此类行情的发生频率或盈利能力。原始数据表见同目录 prefixes.csv 和 steps.csv。</p>
+</details>
+</section>
+</main>
+<script>
+const cases=__AUDIT__;
+const $=id=>document.getElementById(id);
+let index=0,r=0,c;
+const titles=['同一次冲击 · 第一轮','同一次冲击 · 第二轮','从平静到跳变','波动已经升高'];
+const headlines=[
+'BTC 最大的一段落在 I35。模型能还原它，却几乎没有预期它会出现。',
+'五分钟后再次起报，仍然低估了同一次 BTC 冲击。',
+'KAVA 首小时，模型极少走到 I47。即使提前给出真实档，解码也偏高。',
+'KAVA 第二小时，模型已进入高波动状态。此时连续读出反而会拉宽尾部。'];
+const f=(x,d=2)=>x.toFixed(d);
+const pct=x=>f(100*x,x<.0001?5:x<.01?3:2)+'%';
+const hh=t=>t.slice(-5);
+const sign=x=>(x>=0?'+':'')+f(x);
+const split=xs=>xs.join(' / ');
+const word=s=>s.codes.map((v,j)=>'IPDW'[j]+v).join(' · ');
+const actions=(el,arr,fn)=>el.querySelectorAll(arr).forEach(b=>b.addEventListener('click',()=>fn(Number(b.dataset.n))));
+function choose(i){
+ index=i;c=cases[i];
+ $('cases').innerHTML=cases.map((b,j)=>'<button class="'+(i===j?'active':'')+'" data-n="'+j+'" aria-pressed="'+(i===j)+'">'+b.symbol+'　'+b.utc.slice(5)+'<small>'+titles[j]+'</small></button>').join('');
+ actions($('cases'),'button',choose);
+ $('lead').textContent=headlines[i];
+ $('metrics').innerHTML=[['原起点自由生成 · P90',c.baseline.q90],['只换连续读出 · P90',c.latent.q90],['给真实 I 后还原 · 中位数',c.oracle.q50],['整小时实际波动 · bp',c.actual]].map(m=>'<div class="metric"><small>'+m[0]+'</small><b>'+f(m[1])+'</b></div>').join('');
+ $('history').textContent='计分窗口 '+hh(c.steps[0].utc)+'–'+hh(c.steps[12].utc)+'。前三列为新模型事后诊断。'+(i<2?'旧版当时登记的 P90 为 '+f(c.checks.archived_p90)+' bp。':'新模型仅使用 10 月拟合权重。')+'P90 表示 90% 的模拟波动不高于这个值。';
+ $('partial').innerHTML=c.prefixes.filter(a=>a.only_i_crps!==undefined).map(a=>'<tr><td><button data-n="'+a.prefix+'"><u>'+hh(a.through)+'</u></button></td>'+[a.remaining_unconditioned_crps,a.only_i_crps,a.only_ipd_crps,a.remaining_reforecast_crps].map(x=>'<td>'+f(x)+'</td>').join('')+'</tr>').join('');
+ actions($('partial'),'button',render);
+ let peak=c.steps[c.peak],b=c.baseline;
+ $('support').innerHTML='<p>峰值段结束于 '+hh(peak.utc)+'，实测 '+f(peak.block)+' bp，对应 '+word(peak)+'。9 月复核到 '+peak.n_support+' 个同强度档样本。该档 64 个读出值'+(peak.min_value===peak.max_value?' 完全相同，均为 '+f(peak.min_value):' 在 '+f(peak.min_value)+' 至 '+f(peak.max_value)+' 之间')+' bp。</p><p>起报时，模型估计未来十二段任一段达到 I'+peak.codes[0]+' 或以上的概率约 '+pct(b.entry_anywhere)+'，三个种子分别为 '+split(b.entry_by_seed.map(pct))+'。先对每一时刻首次进入该档的条件概率求平均，再累加。阈值由事后实际峰值选定，极小概率仅供诊断。</p><p>使用事前固定警戒线 '+f(c.gate)+' bp，起报预测整小时超过警戒线的概率为 '+pct(b.gate)+'。改读连续幅度后，P99 从 '+f(b.q99)+' 变为 '+f(c.latent.q99)+' bp。历史缩到 11 小时，原 P90 从 '+f(b.q90)+' 变为 '+f(c.short)+' bp。</p><p>保留原先 24 小时的词，改用已发生的精确波动计算滚动尺度，P90 为 '+f(c.alternative.exact_history_q90)+' bp。用同一模型的一小时预测头一次给出分布，P90 为 '+f(c.alternative.direct_q90)+' bp。</p>';
+ render(c.entry);
+}
+function render(n){
+ r=Math.max(0,Math.min(13,n));
+ const a=c.prefixes[r],s=c.steps[r],last=c.steps[r-1],done=r===13;
+ $('prev').disabled=r===0;$('next').disabled=done;
+ $('when').textContent='已读至 '+hh(a.through)+'　·　'+a.known_scored+' / 12 段计分';
+ $('tape').innerHTML=c.steps.map((t,j)=>'<button data-n="'+(j+1)+'" class="'+(j+1===r?'selected':j<r?'known':j===r?'next':'future')+(!j?' buffer':'')+'" aria-label="读至 '+hh(t.utc)+'">'+hh(t.utc)+'<b>'+(j<r?'I'+t.codes[0]:'·')+'</b><small>'+(!j?'缓冲':j<r?f(t.block,1):j===r?'下一段':'待揭晓')+'</small></button>').join('');
+ actions($('tape'),'button',render);
+ $('fact').innerHTML=(r?'最近读到 <b>'+word(last)+'</b>。':'尚未看到任何未来词。')+(done?'已全部揭晓。':'读完上述内容，模型认为下一段达到实际档 <strong>I'+s.codes[0]+' 或以上</strong> 的概率为 <strong>'+pct(s.true_prefix.reach)+'</strong>。实际档仅用作事后参照。');
+ $('remaining').textContent=done?'窗口已结束':'还剩 '+(12-a.known_scored)*5+' 分钟 · 未发生部分的波动（bp）';
+ let values=[['沿用原预测 P90',a.remaining_unconditioned_q90],['重读后预测 P90',a.remaining_reforecast_q90],['余段真实值',a.remaining_actual]],max=Math.max(...values.map(o=>o[1]),1e-6);
+ $('bars').innerHTML=done?'':values.map(o=>'<div class="row">'+o[0]+'<span><i style="width:'+f(100*o[1]/max)+'%"></i></span><b>'+f(o[1])+'</b></div>').join('');
+ $('loss').textContent=done?'没有未来部分可供预测。':'余段分布误差 CRPS　'+f(a.remaining_unconditioned_crps)+' → '+f(a.remaining_reforecast_crps)+' bp，越小越好。';
+ $('breakdown').innerHTML='原先是 <b>'+f(a.original)+'</b> bp。把已发生的波动换成实测值，保留原预测的余段，得到 <b>'+f(a.replace_only)+'</b> bp。再根据读到的词续写，变为 <b>'+f(a.true_prefix)+'</b> bp。';
+ $('mid').innerHTML=done?'所有波动均已实际发生。':'已发生部分贡献 <b>'+sign(a.prefix_contribution)+'</b> bp，重写余段贡献 <b>'+sign(a.state_contribution)+'</b> bp。只看第二项才能隔开已经知道的行情。';
+}
+$('reset').onclick=()=>render(0);$('before').onclick=()=>render(c.entry);
+$('prev').onclick=()=>render(r-1);$('next').onclick=()=>render(r+1);
+choose(0);
+</script>
+</html>

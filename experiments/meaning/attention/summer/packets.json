@@ -1,0 +1,56 @@
+{
+ "markets": [
+  "GUN",
+  "XVS",
+  "SXT",
+  "BANK",
+  "FORM",
+  "AUDIO",
+  "CTSI",
+  "BABY",
+  "SOPH",
+  "HMSTR",
+  "SHELL",
+  "C",
+  "QI",
+  "AIXBT",
+  "TOWNS",
+  "PROM",
+  "RVN",
+  "KAITO",
+  "ROBO",
+  "USUAL",
+  "CELR",
+  "PUMP",
+  "HOLO",
+  "SENT",
+  "PENDLE",
+  "MUBARAK",
+  "NIL",
+  "MOVR",
+  "TKO"
+ ],
+ "tasks": [
+  "RV50",
+  "RV100",
+  "RV200",
+  "N300",
+  "N600",
+  "N1200",
+  "J25",
+  "J50",
+  "J100"
+ ],
+ "private": 15,
+ "examples": [
+  {
+   "hour": 0,
+   "issue_utc": "2026-08-01T00:00:00Z",
+   "local_W": "015ec47e8fc6e8bbfbffe7d6af125d55e34ff4",
+   "Pair": "27f6902c9165521f4155",
+   "L": "01be704f3c048802138b7e8e24978061d773",
+   "Rank": "7540b36b8d2ca74196c0a6931b5d5cba273c",
+   "RVonly": "02306d88f75f02c15780726617570b180baf"
+  }
+ ]
+}

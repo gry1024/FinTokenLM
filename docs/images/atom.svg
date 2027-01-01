@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="784" viewBox="0 0 1350 784" role="img" aria-labelledby="title desc">
+<title id="title">ATOM 的最后一个词</title><desc id="desc">过去一小时的五分钟成交活动与行为词。用 66 项预测给最后五分钟归类。完整序列给出的下一小时风险对比。</desc>
+<style>text{font-family:Inter,Arial,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}.id{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}</style>
+<rect x="0" y="0" width="1350" height="784" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="32" y="44" fill="#172741" font-size="30" font-weight="700" text-anchor="start" class="label">把一小时的交易读成 12 个词</text>
+<text x="1318" y="42" fill="#52617A" font-size="19" font-weight="500" text-anchor="end" class="label">ATOM / USDT      2026.12.31    北京时间</text>
+<path d="M32 68 L1318 68" stroke="#172741" stroke-width="2" stroke-dasharray="none" fill="none"/>
+<text x="32" y="107" fill="#172741" font-size="20" font-weight="600" text-anchor="start" class="label">每格五分钟</text>
+<text x="32" y="148" fill="#52617A" font-size="18" font-weight="400" text-anchor="start" class="label">成交笔数</text>
+<text x="32" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="start" class="label">波动 / bp</text>
+<text x="32" y="260" fill="#52617A" font-size="18" font-weight="400" text-anchor="start" class="label">行为词</text>
+<rect x="1209" y="83" width="92" height="195" rx="7" fill="#EBF0FE" stroke="#244CA9" stroke-width="1.5"/>
+<rect x="202" y="168.169" width="38" height="9.83051" rx="3" fill="#B2C6F2" stroke="none" stroke-width="1"/>
+<text x="221" y="158.169" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">40</text>
+<text x="221" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">40.9</text>
+<rect x="184" y="228" width="74" height="42" rx="5" fill="#D8E4FF" stroke="none" stroke-width="1"/>
+<text x="221" y="256" fill="#244CA9" font-size="21" font-weight="700" text-anchor="middle" class="id">W04</text>
+<rect x="296" y="172.347" width="38" height="5.65254" rx="3" fill="#B2C6F2" stroke="none" stroke-width="1"/>
+<text x="315" y="162.347" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">23</text>
+<text x="315" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">25.0</text>
+<rect x="278" y="228" width="74" height="42" rx="5" fill="#D8E4FF" stroke="none" stroke-width="1"/>
+<text x="315" y="256" fill="#244CA9" font-size="21" font-weight="700" text-anchor="middle" class="id">W04</text>
+<rect x="390" y="167.924" width="38" height="10.0763" rx="3" fill="#B2C6F2" stroke="none" stroke-width="1"/>
+<text x="409" y="157.924" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">41</text>
+<text x="409" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">20.3</text>
+<rect x="372" y="228" width="74" height="42" rx="5" fill="#D8E4FF" stroke="none" stroke-width="1"/>
+<text x="409" y="256" fill="#244CA9" font-size="21" font-weight="700" text-anchor="middle" class="id">W04</text>
+<rect x="484" y="170.873" width="38" height="7.12712" rx="3" fill="#B2C6F2" stroke="none" stroke-width="1"/>
+<text x="503" y="160.873" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">29</text>
+<text x="503" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">22.7</text>
+<rect x="466" y="228" width="74" height="42" rx="5" fill="#D8E4FF" stroke="none" stroke-width="1"/>
+<text x="503" y="256" fill="#244CA9" font-size="21" font-weight="700" text-anchor="middle" class="id">W04</text>
+<rect x="578" y="120" width="38" height="58" rx="3" fill="#F8C399" stroke="none" stroke-width="1"/>
+<text x="597" y="110" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">236</text>
+<text x="597" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">69.2</text>
+<rect x="560" y="228" width="74" height="42" rx="5" fill="#EEF1F6" stroke="none" stroke-width="1"/>
+<text x="597" y="256" fill="#172741" font-size="21" font-weight="700" text-anchor="middle" class="id">W27</text>
+<rect x="672" y="163.008" width="38" height="14.9915" rx="3" fill="#B2C6F2" stroke="none" stroke-width="1"/>
+<text x="691" y="153.008" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">61</text>
+<text x="691" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">44.8</text>
+<rect x="654" y="228" width="74" height="42" rx="5" fill="#EEF1F6" stroke="none" stroke-width="1"/>
+<text x="691" y="256" fill="#172741" font-size="21" font-weight="700" text-anchor="middle" class="id">W11</text>
+<rect x="766" y="137.203" width="38" height="40.7966" rx="3" fill="#F8C399" stroke="none" stroke-width="1"/>
+<text x="785" y="127.203" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">166</text>
+<text x="785" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">59.2</text>
+<rect x="748" y="228" width="74" height="42" rx="5" fill="#EEF1F6" stroke="none" stroke-width="1"/>
+<text x="785" y="256" fill="#172741" font-size="21" font-weight="700" text-anchor="middle" class="id">W15</text>
+<rect x="860" y="152.686" width="38" height="25.3136" rx="3" fill="#F8C399" stroke="none" stroke-width="1"/>
+<text x="879" y="142.686" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">103</text>
+<text x="879" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">36.3</text>
+<rect x="842" y="228" width="74" height="42" rx="5" fill="#EEF1F6" stroke="none" stroke-width="1"/>
+<text x="879" y="256" fill="#172741" font-size="21" font-weight="700" text-anchor="middle" class="id">W12</text>
+<rect x="954" y="159.322" width="38" height="18.678" rx="3" fill="#B2C6F2" stroke="none" stroke-width="1"/>
+<text x="973" y="149.322" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">76</text>
+<text x="973" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">26.8</text>
+<rect x="936" y="228" width="74" height="42" rx="5" fill="#E1DDFB" stroke="none" stroke-width="1"/>
+<text x="973" y="256" fill="#6247BC" font-size="21" font-weight="700" text-anchor="middle" class="id">W06</text>
+<rect x="1048" y="167.432" width="38" height="10.5678" rx="3" fill="#B2C6F2" stroke="none" stroke-width="1"/>
+<text x="1067" y="157.432" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">43</text>
+<text x="1067" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">20.3</text>
+<rect x="1030" y="228" width="74" height="42" rx="5" fill="#E1DDFB" stroke="none" stroke-width="1"/>
+<text x="1067" y="256" fill="#6247BC" font-size="21" font-weight="700" text-anchor="middle" class="id">W06</text>
+<rect x="1142" y="163.992" width="38" height="14.0085" rx="3" fill="#B2C6F2" stroke="none" stroke-width="1"/>
+<text x="1161" y="153.992" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">57</text>
+<text x="1161" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">35.3</text>
+<rect x="1124" y="228" width="74" height="42" rx="5" fill="#D8E4FF" stroke="none" stroke-width="1"/>
+<text x="1161" y="256" fill="#244CA9" font-size="21" font-weight="700" text-anchor="middle" class="id">W04</text>
+<rect x="1236" y="169.89" width="38" height="8.11017" rx="3" fill="#B2C6F2" stroke="none" stroke-width="1"/>
+<text x="1255" y="159.89" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">33</text>
+<text x="1255" y="214" fill="#52617A" font-size="18" font-weight="400" text-anchor="middle" class="label">26.9</text>
+<rect x="1218" y="228" width="74" height="42" rx="5" fill="#244CA9" stroke="none" stroke-width="1"/>
+<text x="1255" y="256" fill="white" font-size="21" font-weight="700" text-anchor="middle" class="id">W04</text>
+<path d="M174 178 L1302 178" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<path d="M174 274 L174 283" stroke="#52617A" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="174" y="305" fill="#52617A" font-size="17" font-weight="500" text-anchor="middle" class="label">19:30</text>
+<path d="M456 274 L456 283" stroke="#52617A" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="456" y="305" fill="#52617A" font-size="17" font-weight="500" text-anchor="middle" class="label">19:45</text>
+<path d="M738 274 L738 283" stroke="#52617A" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="738" y="305" fill="#52617A" font-size="17" font-weight="500" text-anchor="middle" class="label">20:00</text>
+<path d="M1020 274 L1020 283" stroke="#52617A" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="1020" y="305" fill="#52617A" font-size="17" font-weight="500" text-anchor="middle" class="label">20:15</text>
+<path d="M1302 274 L1302 283" stroke="#52617A" stroke-width="1.5" stroke-dasharray="none" fill="none"/>
+<text x="1302" y="305" fill="#52617A" font-size="17" font-weight="500" text-anchor="middle" class="label">20:30</text>
+<path d="M32 329 L1318 329" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<path d="M689 354 L689 684" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="32" y="375" fill="#172741" font-size="24" font-weight="700" text-anchor="start" class="label">最后一格为什么写成 W04？</text>
+<text x="32" y="410" fill="#52617A" font-size="17" font-weight="400" text-anchor="start" class="label">从 66 项条件概率中选出四项。距离由全部 66 项计算。</text>
+<text x="32" y="453" fill="#172741" font-size="18" font-weight="600" text-anchor="start" class="label">接下来会发生什么</text>
+<text x="343" y="453" fill="#172741" font-size="18" font-weight="600" text-anchor="middle" class="label">本次</text>
+<text x="477" y="453" fill="#244CA9" font-size="18" font-weight="600" text-anchor="middle" class="label">W04 中心</text>
+<text x="604" y="453" fill="#6247BC" font-size="18" font-weight="600" text-anchor="middle" class="label">W06 中心</text>
+<rect x="418" y="464" width="118" height="173" rx="5" fill="#ECF1FE" stroke="none" stroke-width="1"/>
+<text x="32" y="494" fill="#172741" font-size="19" font-weight="400" text-anchor="start" class="label">15 分钟波动加快</text>
+<text x="343" y="494" fill="#172741" font-size="19" font-weight="400" text-anchor="middle" class="id">21.5%</text>
+<text x="477" y="494" fill="#244CA9" font-size="19" font-weight="600" text-anchor="middle" class="id">19.0%</text>
+<text x="604" y="494" fill="#6247BC" font-size="19" font-weight="400" text-anchor="middle" class="id">26.3%</text>
+<text x="32" y="536" fill="#172741" font-size="19" font-weight="400" text-anchor="start" class="label">15 分钟成交加快</text>
+<text x="343" y="536" fill="#172741" font-size="19" font-weight="400" text-anchor="middle" class="id">22.7%</text>
+<text x="477" y="536" fill="#244CA9" font-size="19" font-weight="600" text-anchor="middle" class="id">17.1%</text>
+<text x="604" y="536" fill="#6247BC" font-size="19" font-weight="400" text-anchor="middle" class="id">26.8%</text>
+<text x="32" y="578" fill="#172741" font-size="19" font-weight="400" text-anchor="start" class="label">一小时波动加快</text>
+<text x="343" y="578" fill="#172741" font-size="19" font-weight="400" text-anchor="middle" class="id">20.8%</text>
+<text x="477" y="578" fill="#244CA9" font-size="19" font-weight="600" text-anchor="middle" class="id">21.3%</text>
+<text x="604" y="578" fill="#6247BC" font-size="19" font-weight="400" text-anchor="middle" class="id">28.5%</text>
+<text x="32" y="620" fill="#172741" font-size="19" font-weight="400" text-anchor="start" class="label">一小时成交加快</text>
+<text x="343" y="620" fill="#172741" font-size="19" font-weight="400" text-anchor="middle" class="id">28.1%</text>
+<text x="477" y="620" fill="#244CA9" font-size="19" font-weight="600" text-anchor="middle" class="id">22.5%</text>
+<text x="604" y="620" fill="#6247BC" font-size="19" font-weight="400" text-anchor="middle" class="id">31.5%</text>
+<text x="32" y="676" fill="#52617A" font-size="17" font-weight="400" text-anchor="start" class="label">到本次预测的加权距离</text>
+<text x="477" y="676" fill="#244CA9" font-size="19" font-weight="700" text-anchor="middle" class="id">2.24</text>
+<text x="604" y="676" fill="#6247BC" font-size="19" font-weight="700" text-anchor="middle" class="id">4.05</text>
+<text x="724" y="375" fill="#172741" font-size="24" font-weight="700" text-anchor="start" class="label">读完一天，下一小时会越线吗？</text>
+<text x="724" y="410" fill="#52617A" font-size="17" font-weight="400" text-anchor="start" class="label">三个种子的直接预测取平均。虚线为通知人来查的门槛。</text>
+<text x="724" y="496" fill="#52617A" font-size="19" font-weight="400" text-anchor="start" class="label">去词</text>
+<rect x="843" y="479" width="288.585" height="19" rx="2" fill="#52617A" stroke="none" stroke-width="1"/>
+<text x="1146.59" y="496" fill="#52617A" font-size="19" font-weight="600" text-anchor="start" class="id">24.25%</text>
+<text x="724" y="539" fill="#244CA9" font-size="19" font-weight="600" text-anchor="start" class="label">加词</text>
+<rect x="843" y="522" width="134.428" height="19" rx="2" fill="#244CA9" stroke="none" stroke-width="1"/>
+<text x="992.428" y="539" fill="#244CA9" font-size="19" font-weight="600" text-anchor="start" class="id">11.30%</text>
+<text x="724" y="582" fill="#08695B" font-size="19" font-weight="400" text-anchor="start" class="label">连续</text>
+<rect x="843" y="565" width="260.554" height="19" rx="2" fill="#08695B" stroke="none" stroke-width="1"/>
+<text x="1118.55" y="582" fill="#08695B" font-size="19" font-weight="600" text-anchor="start" class="id">21.90%</text>
+<text x="724" y="625" fill="#52617A" font-size="19" font-weight="400" text-anchor="start" class="label">分钟线</text>
+<rect x="843" y="608" width="274.397" height="19" rx="2" fill="#52617A" stroke="none" stroke-width="1"/>
+<text x="1132.4" y="625" fill="#52617A" font-size="19" font-weight="600" text-anchor="start" class="id">23.06%</text>
+<path d="M843 460 L843 648" stroke="#52617A" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<path d="M1081 459 L1081 646" stroke="#A8411E" stroke-width="2" stroke-dasharray="5,4" fill="none"/>
+<text x="1081" y="449" fill="#A8411E" font-size="18" font-weight="700" text-anchor="middle" class="id">20%</text>
+<text x="724" y="676" fill="#08695B" font-size="19" font-weight="600" text-anchor="start" class="label">21:35 结算      实测 117.45 bp，低于警戒线 139.89 bp。</text>
+<path d="M32 708 L1318 708" stroke="#C9D5E3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="32" y="739" fill="#52617A" font-size="17" font-weight="400" text-anchor="start" class="label">加快指单位时间的波动强度或成交笔数超过此前一小时的水平。15 分钟从 20:30 开始，一小时从 20:35 开始。</text>
+<text x="32" y="767" fill="#52617A" font-size="17" font-weight="400" text-anchor="start" class="label">词中心给出构词月同类片段的平均预测。右侧比较的是两个分别训练的读者，去词时删除了一整天的 W。</text>
+</svg>

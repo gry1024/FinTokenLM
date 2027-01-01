@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; worker-src blob:; img-src data:; connect-src 'none'">
+<title>QuantLLM · 离线接收端</title>
+<style>
+*{box-sizing:border-box}
+html{font-family:-apple-system,BlinkMacSystemFont,Arial,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;background:#f7f8fc;color:#17243d;line-height:1.6;font-size:14px;font-variant-numeric:tabular-nums}
+body,h1,h2,p{margin:0}body{min-width:300px}
+header{background:#fff;border-bottom:1px solid #e2e7ef}.inner,main{width:min(980px,92vw);margin:0 auto}.inner,header>div,.heading,.ctl,.scale{display:flex;align-items:center;justify-content:space-between;gap:13px;flex-wrap:wrap}
+.inner{min-height:65px}.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:-.7px}.logo i{display:block;width:29px;height:29px;background:#18233e;border-radius:8px;padding:6px}.logo svg{display:block;width:17px;height:17px}
+.sub{font-size:12px;color:#6a7489}.lock{display:flex;align-items:center;gap:8px;color:#325478;font-size:13px}
+.lock:before{content:"";height:7px;width:7px;background:#008872;border-radius:50%}
+main{margin:36px auto 60px}.heading{margin-bottom:27px}.kicker{color:#3858c6;font-size:12px;font-weight:600;letter-spacing:.02em}
+h1{font-size:clamp(24px,2.6vw,36px);line-height:1.34;letter-spacing:-.035em;margin-top:8px}
+h1 span{color:#68758b;font-size:.68em;font-weight:500}
+p{font-size:14px;color:#596781;margin-top:10px;line-height:1.8}
+h2{font-size:16px;letter-spacing:-.02em}.compact{margin-bottom:19px}
+.card{background:#fff;border:1px solid #dfe4ee;border-radius:15px;box-shadow:0 2px 6px #14213f04}
+#drop{display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center;border-style:dashed;border-color:#b9c6e5;padding:62px 18px;background:#fff}
+#drop.over{background:#eaf0ff;border-color:#3458df}
+#drop svg{margin:0 0 9px}
+#drop p{margin-top:0;font-size:13px}
+button{font:inherit;background:white;color:#283654;font-size:13px;font-weight:560;border:1px solid #d4dcea;box-shadow:0 1px 2px #2030630b;line-height:1.2;padding:11px 17px;cursor:pointer;border-radius:9px}button:disabled{opacity:.6}
+button.main{color:#fff;border-color:#3858df;background:#3858df}button.main:hover{background:#2f4acb}
+button#load{margin-top:8px}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:25px;padding:25px 6px}
+.columns p,.fine,.words p,.answer p{font-size:13px}.fine{margin-top:20px}
+.answer{display:grid;grid-template-columns:1fr 1fr;gap:25px;padding:27px}
+.decision{border-right:1px solid #e2e6ee;padding:0 26px 0 0}
+.label{font-size:14px;color:#334463;font-weight:600}
+.large{font-size:clamp(36px,5vw,56px);font-weight:675;color:#203563;letter-spacing:-.04em;margin-top:10px;line-height:1.2}
+.bars{margin-top:12px;display:flex;align-items:flex-end;gap:2px;position:relative;height:88px;border-bottom:1px solid #dfe5f1}
+.bars i{flex:1;background:#5876e3;border-radius:2px 2px 0 0}.bars i.high{background:#d8a05c}.bars em{position:absolute;height:100%;border-left:2px dashed #b44820}
+.scale{font-size:11px;color:#6b7991;margin:5px 0 0}
+.words{margin-top:17px;padding:23px 27px}
+.row{display:grid;grid-template-columns:repeat(12,1fr);gap:5px;margin-top:14px}
+.sym{display:flex;flex-direction:column;color:#3452b9;background:#edf2ff;align-items:center;justify-content:center;border-radius:7px;padding:8px 0;font-size:12px}.sym b{font-size:13px}
+details{margin-top:15px}summary{cursor:pointer;font-size:13px;color:#3455ca}
+.raw{font:12px/1.9 "SFMono-Regular",Consolas,monospace;max-height:285px;overflow:auto;margin-top:13px}
+#error{padding:12px 16px;color:#a13721;background:#fcefe9;border-radius:10px;margin:12px 0}
+footer{font-size:12px;border-top:1px solid #dfe4ef;margin-top:24px;padding-top:15px;color:#657791;overflow-wrap:anywhere}
+@media(max-width:760px){.row{grid-template-columns:repeat(6,1fr)}.answer,.columns{grid-template-columns:1fr}.answer,.words{padding:18px}.decision{padding:0;border:none}.heading{margin-bottom:17px}main{margin-top:22px}.columns{gap:12px}.columns p{margin-top:5px}.logo .sub{display:none}#drop{padding:38px 15px}.ctl{gap:8px}}
+#window{padding:17px 20px;margin-bottom:22px}
+.monthline{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12.5px;color:#5b6882}
+.monthline b{font-size:15px;color:#203052}
+.monthline .ctl{gap:5px}.monthline button{font-size:12px;padding:7px 10px}
+.monthline output{color:#2344bd;font-weight:650;font-size:14px}
+#window p{font-size:12px}#m-range{width:100%;margin:14px 0 4px;accent-color:#3858df}
+#busy{padding:28px 0;color:#4459ad}
+@media(max-width:560px){.monthline span{display:none}.monthline button{font-size:11px;padding:7px 9px}}
+</style>
+</head>
+<body>
+<header><div class="inner"><div class="logo"><i><svg aria-hidden="true" viewBox="0 0 18 18" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-width="2.3"><path d="M1 8v2M5 4v10M9 1v16M13 3v12M17 7v4"/></svg></i>QuantLLM<span class="sub">行为文件接收端</span></div><span class="lock">独立离线推理</span></div></header>
+<main>
+<div id="error" hidden></div>
+<section id="welcome"><div class="heading"><div>
+  <div class="kicker">金融语言模型　/　接收端</div>
+  <h1>用一天的行为词，续写下一小时</h1>
+  <p>这个页面只带词典和模型。放入文件后，浏览器会据此重建输入并生成 384 条情景。</p>
+</div></div>
+<div class="card" id="drop"><svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="13" fill="#edf2ff"/><path d="M13 24v2m5-8v13m6-19v24m6-21v18m5-12v6" stroke="#405edb" stroke-width="3.5" stroke-linecap="round"/></svg>
+<h2>拖入日文件或月度存档</h2><p>支持 .qlm、.qli 和 .qlm.gz。文件和计算结果都留在本机。</p>
+<button class="main" id="load">选择行为文件</button></div>
+<div class="columns"><div><h2>748 字节，能做什么</h2><p>读取强度、节奏、方向和行为词四个分量，给出下一小时波动越线概率。用前三个分量也能运行单独训练的去词版本，观察两次预报的差别。</p></div>
+<div><h2>丢掉了什么</h2><p>没有成交价、完整交易量或订单。只能还原模型的输入，不能还原逐笔数据。568 字节的 .qli 仅带三个分量，只运行去词版本。</p></div></div>
+</section>
+<input type="file" accept=".qlm,.qli,.gz" id="file" hidden>
+<section id="window" hidden class="card">
+  <div class="monthline"><b id="m-caption"></b><div class="ctl"><button id="m-prev">上一小时</button><button id="m-next">下一小时</button><button id="m-save">导出这一天</button></div></div>
+  <input type="range" step="300" id="m-range" aria-label="选择截止时间，精确到五分钟">
+  <div class="monthline"><span id="m-first"></span><output id="m-at"></output><span id="m-last"></span></div>
+  <p>移动滑块后重算。只取截至所选时点的 24 小时，不传之后的词。</p>
+</section>
+<div id="busy" hidden>正在用选定的 288 组词计算…</div>
+<div id="report" hidden></div>
+<footer>QuantLLM　·　2026 年 9 月词典　$LEXICON$　·　10–11 月训练的模型　·　北京时间</footer>
+</main>
+<script>
+$INLINE$
+</script>
+</body></html>

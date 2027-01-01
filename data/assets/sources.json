@@ -1,0 +1,3242 @@
+[
+ {
+  "asset": "1INCH",
+  "scale": [
+   12.14329232401834,
+   501.27051,
+   9.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "cae03cc4e098716b246680dd690c7e9455e8b69884ec1c2f4e650bfb6fce1a73",
+     "1m": "8a67509c7ab2dfaf0da80d042683463e7a428749ebb8d7416d4c12db0475661a"
+    },
+    "n": 270494,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "46d00b059fa15875a4fd702bb1a3097c650a13201eb054a4bbcd915801e4dd2e",
+     "1m": "cb3e06584daf181297ee7acc11c3c1d3cd1c67eac1f27fd6204dc3c9291c2fa4"
+    },
+    "n": 355368,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "e9572043b58cabceb4aa520b97ca12e8bf46ad91664e4ff8c42efc19770f8a6e",
+     "1m": "e5f3b15516135873cd43cccd89c9cab07f96d7eef72dd30e117998077d8a5b50"
+    },
+    "n": 232864,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "afe834833886a11a44f2a1ed05e3121254bc9b75da35b383cf6f0518f35499b6",
+     "1m": "73275290d62396d2eb68aec9a9728b7e451c172dc419714025b84be1b969a667"
+    },
+    "n": 253865,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "AAVE",
+  "scale": [
+   14.092629200786314,
+   21816.40144,
+   274.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "18b547744ecec8022a600989154f77569a29abe2d7b3f5583795683e71edbf7e",
+     "1m": "527d0dc5b9b86efbda693b0970c9537cc4130e576479fbbdf41be35d01e9d138"
+    },
+    "n": 5588117,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "bb21ce6752c424e8e3812fedd9a6f01776a1a345a6c72427499c63f73780fb38",
+     "1m": "90311cd1ffb27b7743249cd951dd7767f8fd482bd8b8d30b6d6491ac28532663"
+    },
+    "n": 7449749,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "e8451091e6a74b683a3210fb7b9ec1ea802379915cfeedb51ee2b7236e5a2ee3",
+     "1m": "42663803d6ad47a6ff2b77ea2b4079c7e28ed4e1f16f6dcea1b5a082e45bf71d"
+    },
+    "n": 4921864,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "ab7182edccd1f5bbb712af5de5994f9549bcb87b77af0932c6c82c398756212d",
+     "1m": "5f91c4a9a6e6c0a706cee0b142575095943719adb987e4fdbb027bf5bd075217"
+    },
+    "n": 3761039,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ACH",
+  "scale": [
+   23.174981403624173,
+   569.04849,
+   10.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "bfcdfcba1916558a779684df6fc45712102e8f43b4877b2e03b8bcdaa830e7d3",
+     "1m": "b395e9409204c92c05ba47a3a3967442623656a7fdb25ceadd78f3ffc3b0314b"
+    },
+    "n": 220707,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "9e67693c8993a03f0916a8f831dcd91c6db3573d5406c1d17e77b77a54ffc644",
+     "1m": "15ac5d9a9faaf65c2d0e0448f9411d7c30d0654e4b37b76bad5cce9a430b0235"
+    },
+    "n": 401044,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "48ea6c6cb5d930ac8bd4a7f6552c308869ad2d05c6d95155fabb43d2910b35b4",
+     "1m": "80972fbace0fa2652ac03a457db6164914e28189d3cd2f0672175bd8f48eb3f1"
+    },
+    "n": 255712,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "b454679e4e750e634803b10354f52a344aab79669eb00902487e8bc86ad56069",
+     "1m": "1b80e43fd51eaca5fb7a41be5e676bbabf17d053aeeea4a75d7687a14e5d4f6f"
+    },
+    "n": 91264,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ADA",
+  "scale": [
+   24.78506427832598,
+   64257.630769999996,
+   308.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "243d5d89dfeb6d71801185c97b4eb3baf3468a54e8d529e2f7733d91d3f65855",
+     "1m": "03e8cf5a9874442e2fd9981cc60588c0beed6ed8b47ff657c3ec6c397d8bb93b"
+    },
+    "n": 5252806,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "cbbe35a057d5b84aca422195bdd53513edd0581d3234231b5ab3c8c7ae668077",
+     "1m": "bb4d8a12037c66a1ef18a6f686ef90ec532dd1015d94dcbd4a219a2c1d2cdf3b"
+    },
+    "n": 5501203,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "f554950428f413df431e07fea1f80fb3a2501cae24c00cb42bba782c5eb493cc",
+     "1m": "60e5b17c96107a540c5ec21e917b7656a84b433aeb8ba784a7dfab6e3260cc73"
+    },
+    "n": 3764661,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "a55f0741cff0ad2c99cc188ffb56d7f07bcf80d5170b35f520b8bdde5138ebc1",
+     "1m": "f5f48b347470abff597fd73a1eac18f24d716e72b4aa3549f8c25e63ae2d2f26"
+    },
+    "n": 2455180,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ALGO",
+  "scale": [
+   20.175317453787148,
+   2850.817400000001,
+   27.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "baab5a9d94fae54292349b5bd8cbdbb855aa5170615e65e3c0de60f792701da1",
+     "1m": "75e7c93cadc1e7ae174a5286265853e2b5b134eb300e01d5c381082a444ce4df"
+    },
+    "n": 544080,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "bfd97e066b3bc1a868bbfbafc370949ba965f18796416f39efee65a77f468f09",
+     "1m": "49370dfea72e9f2c5334735ce48a89408044395d52bbdc69e04b4ab5e8c2f5b6"
+    },
+    "n": 1383775,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "b8036e0f1e054eb89b45d4a6055ce344882c94593beb4ec7b2293b8f981b8154",
+     "1m": "a7f90cec491a74fcc4c0c29e45aeb1f9d6caeb9bb5d99c6eae0b756e6686d6b2"
+    },
+    "n": 884966,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "706ce9b56d1993f0a4cccbd07a64bd031a4d7b0aae92616e7c5d1f1cb9f4d019",
+     "1m": "7a59c9996b5ec4bb8df6bcbacf3ecccf0ac36bb628e1a954be35f7d2a60c710f"
+    },
+    "n": 408678,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "API3",
+  "scale": [
+   14.75444643349449,
+   395.51690199999996,
+   13.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "9c3c6ab0a711ad87986e67184f437b528586f11286189ef40ef59f76aae781b9",
+     "1m": "150d75f977d1c9182e89d6d261fb519ec68028b049c6bb3c6edaaf85c1c39029"
+    },
+    "n": 305683,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "d5c01e4ca63837a67e8aeedf6891c8c76df4d3eb37717310f168bb425e822326",
+     "1m": "4c183b07a16974a109540fa3ffba69a0e79735aeafc80250b429280bc52c955b"
+    },
+    "n": 737611,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "3274cd0f50552cf214300a0529b30ee61f443fd9d6b25555a71f8b24fbf1bb6c",
+     "1m": "e7d766eda53ea80554297806773935a2c19a710126082c7f015f426cf565a773"
+    },
+    "n": 1012395,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "0e3fef73560f85dbf608c765319decb2b70941accc76d57c26264773128f80fb",
+     "1m": "8d3defb5119e7b06d3f4c01e4e879f30b728825d4e42449508d5fc4914c03123"
+    },
+    "n": 285089,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "APT",
+  "scale": [
+   28.98830480115289,
+   7385.34972,
+   34.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "953e16780ba740d890dd76b8d3c3ed5420d2221ee0d9f99e82007486f2168a23",
+     "1m": "cc30bcee30af464733f6f1f582ff4f2b8b4f330ff7dcdbcd5532b7aba41bedca"
+    },
+    "n": 611198,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "dcf45b213d76658a35be7624b7ef2c3a08726ffd2e5bbafc5ed2492e0438cf38",
+     "1m": "0b0b304183640be8da23fdc50ffd9602a65d95a7988ab2278f9ce5a72a196fe0"
+    },
+    "n": 2715579,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "c10b36c9f7c06109ac7011cf16ec1f89ab37f146ce2bf718fffbc980443c2fae",
+     "1m": "d649118952fe53b39a26a58e4b673a66343b6c2919c680b774261d108ad7d2d2"
+    },
+    "n": 3540675,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "034203d7446594f17cfa45a80e1c6c3a3992719d090e74a8cf333fccc42313b1",
+     "1m": "0644395d6bc9786ea4f8e2ae9c5b789b50532a67b2d435d628e76aaa820399a9"
+    },
+    "n": 1256447,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ARB",
+  "scale": [
+   24.691375273409612,
+   7575.9230800000005,
+   48.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "52cd7ae704b16519dee629b237cd837e77add93bccaa5d39a5ba76692f693fcc",
+     "1m": "cb78c5b6bc9079dcb0da9e833cf4f6d83c23c33eb36a5ea6d73c393a8f6bc852"
+    },
+    "n": 960008,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "fcb14132a14b98db5a8a791ab6689952c77b3f46ea00b404db72627c4028882f",
+     "1m": "0541dec20ac2b731b162a89a1f982e1a9bd443cbe86ebe0975806c7309c04248"
+    },
+    "n": 7506629,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "a3759759a60ba5017169cb835301fc98896aa41d5bb8f547261680cc1cd35678",
+     "1m": "42a355a354a26da8649fbf30326eb7a91ed5ab06ec5fc7290d23a7b760fa5391"
+    },
+    "n": 2195601,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "c2cb49956e6c3ebddfa37c9f78df71b8558d9e103543d624a0aefe059e27dccd",
+     "1m": "0bebfdfd36d22b84f96ba3438518e8e9c3bef45836e3b1a19bf5d2a7734db95c"
+    },
+    "n": 1478189,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ARPA",
+  "scale": [
+   11.500863832374364,
+   128.256646,
+   4.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "88717b9e0407df2b62bb25c10214a53ffcc4ec9297048d8d4321a68179a33461",
+     "1m": "11af11a875f2d4485947c5546ececb2b91b35034246ef839b4264905900736ac"
+    },
+    "n": 170782,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "6cc721a20bd94cc2b93a5471105a3147a020d6952ba3fc13187454745094785f",
+     "1m": "14fb582dd4054224ffce9158999984d7796d4b69286ba2e73854ca101e97ae0f"
+    },
+    "n": 364000,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "e6698f5efb2dde9b703f05c7612e17ce1e96f6fe6a461c1e82be6ccdce24249a",
+     "1m": "cea35a9e5534df7a7af6a06a7129636230f2e51e3e6639515522e1876059a7d8"
+    },
+    "n": 499249,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "a55d34cca4c1a8c9c439aa91e4345968d0475a5a968e77a61d775d2d0f276c8e",
+     "1m": "7000f06f32ac5884203dc4ed824b9d3caedcd1797758f2fb3c77e23a43e22715"
+    },
+    "n": 159395,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ASTR",
+  "scale": [
+   10.626108716770531,
+   115.01301799999999,
+   5.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "8808e72f3b33d8aa4427276d0e6a9736de82e36353e4c4e714e75a71e5e2e2b1",
+     "1m": "1affaa3e45e1a0b92f64a75e157d4e445643550059a647b2d8e7fc79ab08d22a"
+    },
+    "n": 145464,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "b799303ebe630668d5f6ccff6996f6288d17d35868dddee731d0ab64249f2d95",
+     "1m": "99fc7bbe9c86eea7898d23de76d1b6db92a3544c812a3c1c898d5523e092b00a"
+    },
+    "n": 694766,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "962d63464905f1808986ce43adc404338e20741eeb820754123b0003815a9019",
+     "1m": "71130fbfbacda2e6a66dc7a8df72c2752dd7b350a85bcc663859daf0f724b37b"
+    },
+    "n": 299786,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "fd16cf78554b75662e2cdf1dd6e08af522982d162f2e46bb4e18303523f95519",
+     "1m": "6a232ad9e4f745c29c76f84fb9c229548e8d8795c32f11a7ce005ae7a25b6a82"
+    },
+    "n": 290157,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ATOM",
+  "scale": [
+   15.978409221425736,
+   2665.0015099999996,
+   29.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "1828098736281c837ee19d4ad91eac1a1abf054b38d1fc16f9f763ba19d1039b",
+     "1m": "1ba6ef6e9e4e5a37a9d905b6ff26569292df05c9bf4feb94ccb6b7f575a2067d"
+    },
+    "n": 482230,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "23317814b203f01e505814592c486aac75c4fdded45d97a2ad7eac77a74d8640",
+     "1m": "2bceb5aae21c1363e6ff66b510dd690b4d15945b1efd94d3e1c1f911bce2bf55"
+    },
+    "n": 780034,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "14f8a66fa54336893ed37e7e4e15952268f515347490c5fb76711fc31235fc63",
+     "1m": "509bd4e97ce6976aead51de6793a00f4c04fdb1c8ef29e0977841058ec489484"
+    },
+    "n": 961674,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "d8e856c6c6190440b7a7b46fb22651ac8e84e1e89ff290ed5c0f60d1b087c59d",
+     "1m": "9fea0f3ac8bb44e7c197c2dfe10ef9e92b0fbb5939f876caac078dda87eee623"
+    },
+    "n": 434305,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "AVAX",
+  "scale": [
+   11.961497458836792,
+   23372.829520000007,
+   308.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "bd1bd4da701876245c1b36073e31d1e345b8a86ff7e99f5be5b7f3578b8a64cc",
+     "1m": "a81dde8798cc1262eeda7bb03d41a61ca09e80d93d2d7dbbd832c45a39a1633c"
+    },
+    "n": 5717776,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "21c68afbf069ab1a0a3ee44167e2b1847235e9233d32a66a19aafab39bae820b",
+     "1m": "bef7b67f8b8c409403bd48e950ae22bb5ca449254bb9c16bd35b1541378c5f53"
+    },
+    "n": 11408135,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "3cf5223a6e133d52abb13ea51f9a1451e64309eb40f2d5478452520d6b28c469",
+     "1m": "8ef4c9921e33e7c4e05769dfcfc9e92d1a085499e58b20b3c7861ee9df5513af"
+    },
+    "n": 7090933,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "4e0dde4615394e3eca75f241c82b9b2d6e942779b7c5ae323cdbc8b2202c23ce",
+     "1m": "f80753439165f8b1ef09ffda30b2c4231b265b65cb515ab983cbe1d0e6567b4e"
+    },
+    "n": 4996810,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "AXS",
+  "scale": [
+   16.46349756472385,
+   1449.2516999999998,
+   18.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "42e1331eaaf4162ffb6bcc8250269c15fad1711a1633e57310542832f689b24c",
+     "1m": "97dc8964fedcda2aa2f00af7ea7006189c774c6401e8dcf1c1cca07f2d40fb80"
+    },
+    "n": 451586,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "577d4e9689784bcedb7128266c488f3cc288926eccc6e0bbfbcb5c79e7a215d6",
+     "1m": "2ce09c9f68dcbd5bfc6cfc14ca5ae5be27fbc9d0603b5c113e584f5437ba74e1"
+    },
+    "n": 784676,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "d8e517401b1c5affacac36718deef2f55997975aaa8ea46bc1db0330a4464fa2",
+     "1m": "c9d90b020535a69d245bd5a9395a2da9e874a90ef50585a52d8f34811ae16cb3"
+    },
+    "n": 848095,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "a2456140a19cd533f8eda388e9b4ebae69f7bb11cff07fbe57690b6915fdbb54",
+     "1m": "73d9e8ff311a3803117d4e1363dc4bd3995480120e5cef09320319e6dabcec99"
+    },
+    "n": 217717,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "BAT",
+  "scale": [
+   15.232295405214202,
+   321.618,
+   5.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "cb810a4013a61d8a431436739dc328eb76f1a12e245233d624bb981e1d434745",
+     "1m": "3d5c474f3ad203710499f6ead96eb2dbfb3ee5468de75d5d1f022a195e3c96ec"
+    },
+    "n": 145610,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "5f521bffa5851b9a9b7e9be19e5615d27645bd3e6a590d8cf8c4b00fb1493811",
+     "1m": "6f17198026d1098972663d47ce42af4341c7d53616eefce3ac53b9c06fae5226"
+    },
+    "n": 209146,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "c2ad5c1937f387cadcfb5b737cad15b391597a82fcd461a422cba4931dec3a84",
+     "1m": "717ed496f3d16b63fee3a9c78c7ed31ce2c3c14593f2f76af2ce3d6478ac8dd1"
+    },
+    "n": 1850165,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "2c2b5296169eaa58f0fcda3f51a90c410efcd5aa6f70c30a57d9f070fd1c93b7",
+     "1m": "493f98292a616e8254fe193b1393841a3dd6c38ec4594644f719521428059711"
+    },
+    "n": 233235,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "BCH",
+  "scale": [
+   12.334099833802957,
+   6909.3667,
+   77.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "048b3b5d6f82dd62f63d455b1cc8f8aa7090667e23f75cfb10ad1ec217a07b1f",
+     "1m": "bebaf4fea26388df8e45e80a766a457b78a191d72a4a95f74d100c183b66bb54"
+    },
+    "n": 2356546,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "eafb0dbdad1d93869d503eacf65e896c202edc571ca2ef6222aeb8273eacaba1",
+     "1m": "5cbae101896c5bb2e79929f958a5279169906a69d45237197555b511ce34dbdb"
+    },
+    "n": 4769470,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "9bd3dc8c387f0216411fd2d93a9d41a599f10d45dc0b19dc3d8f3ad1dbec198a",
+     "1m": "050596cb9171f4d922a2cf33f1896b05b008727361675ec4f5bcfb38327f0c86"
+    },
+    "n": 2158474,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "b55a8b93db8de74b42097f890310db70a619993437f6360b9084493cdcf28875",
+     "1m": "e3d57ca7e2a7ec89549052defd0d9948aacec9c06cb6997f437abe8332beda1b"
+    },
+    "n": 1640081,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "BEL",
+  "scale": [
+   18.779451386442545,
+   654.84122,
+   19.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "2ec302ec46b90184dfd5ec0f36fba949ecd1e083a4cc5cf059a0c72c461c3ed5",
+     "1m": "5c728ed9f25b1603a0b699c6daf6e460404fb194833510987be3b4276ec1630b"
+    },
+    "n": 485263,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "2ef75a77e03ae54cf11c43e8115a03a5e232514500aebfa157998dda6b1c0046",
+     "1m": "c66af91d13a21188e74a7d5fdba749f632a4e75e614b583713be6679c73bd4c6"
+    },
+    "n": 254551,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "35b25bf2e28cdb71f443c23ce5578672f161ea83c69cd3bfdb7950ccab49d1dd",
+     "1m": "c10cd0ed848f1a0d0703bfbfaca52c7d1ae5c0e2fa5bad55af1ef4bd28fcd419"
+    },
+    "n": 319379,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "d9f20b13e06716469d62818c324bff199f7a056109ed6bca3544fbe7bcf9842c",
+     "1m": "c76baa8b93f8df2083fd438d5fe90e78fe4eec89bf83e45b0a8df77abd89cb09"
+    },
+    "n": 79149,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "BNB",
+  "scale": [
+   6.70757012614096,
+   165562.82,
+   1664.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "6cdd8a2808338469b76e8ca5834ab2a5d3958967c254d5505940861b449c2362",
+     "1m": "12eba4bd8dbbf61a04dd10f536f74521f4cb3590bcc5a40a46b98effdc31e9c1"
+    },
+    "n": 22000171,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "4362b93b4b78c353b2ab4eaee494f69f9f1ff57d6734423254f748dd94bef1f1",
+     "1m": "eb80524463d5a7b8f2f8018a479835948997120aaa9ed738edae1ff18e78fa57"
+    },
+    "n": 22521857,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "ca3acc881a99d161e4e5f582a0063cede4bc2ef2b663d12e34aa2592b12f0948",
+     "1m": "a81bf88d9b539b37cf30ccde8245786e638f636a628a34058a5264d6d91cd8fe"
+    },
+    "n": 16331736,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "7272cedf9a449020a6a2fd791d44a9159e45d120d004add78eee0fb3bc93a0d7",
+     "1m": "9143164e5da571c675ff63fd96eeabc971cf90ba084c23c14cd1968931f8c619"
+    },
+    "n": 17876409,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "BTC",
+  "scale": [
+   7.105392111186669,
+   2766426.134258899,
+   8790.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "9cbcb7c32afa5b6fc8750356b56d46552b704eaceb0de6c939ec5008412a1c95",
+     "1m": "acab442e02745177063031d402929703ae983715010064b40cf811c4beb843d4"
+    },
+    "n": 91916644,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "abb41581b4e83abcad58b37f8fb73a7c1f02652cd48529908e8df2db26add710",
+     "1m": "7a021fb5981cfdb1a56457d68fa81360ab27350c981ddfe63112b2322df44b56"
+    },
+    "n": 84441418,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "044e90a663cb9c7d2c40b81188d6547fe6d0cf4a8cddcb0fc1f87887376c85c5",
+     "1m": "17168f260306752e39177a6c038bb8952f52bf08ff20e36d8da6068732621f1c"
+    },
+    "n": 82746648,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "89e70c108d1c48c37edc6e5000d9d7e886c86d8d65eada5e67fc5ea7ba1cb6a4",
+     "1m": "3df0dc85c91e2bbfa94ffeeb2ad8892361cd53321858765585f4dac472cf20ab"
+    },
+    "n": 125072930,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "C98",
+  "scale": [
+   20.188633869275566,
+   400.633582,
+   8.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "791696fcb908017b1f100841833e1a24102005e3128ffbd97e49cb52e6ef21c6",
+     "1m": "80ab454e94845f84a4cddf6d18e444bdf54e5acc9663f2709c90ff930f7202b5"
+    },
+    "n": 315540,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "cf70809e1a7971282b4e472f6271fed10438e4b872f51d904e525443b7deba64",
+     "1m": "2d54fd92e7aa070ce3948d4f52607560d6d13e242df3df9f59404d083f2c93de"
+    },
+    "n": 199198,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "3d9ac0eabeb09199e3ae51f9875a69ec904c66ba573fdb998ef8afacc686ab7d",
+     "1m": "7ceeabfe45d563ee77a0b5a68a48642a0ea162da0e2fcec23ffccd07efe54add"
+    },
+    "n": 347002,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "cfef546e6b3fc58e65fffeb9a845949d44466041127cde98acdb897573ef1c41",
+     "1m": "1697f324bed15f2c9360a98045a6ac183376d8ee472ba94361683c8103e2e4c3"
+    },
+    "n": 68201,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "CHR",
+  "scale": [
+   15.656707103855442,
+   134.58307000000002,
+   4.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "40632ba8c049f16dff00e7dbf8e5d3d130e6a7f36c38c5c29a0c060a0f90fc04",
+     "1m": "c27db039a8d312c0c823652b68dbe02d814b0e9caf8069d305a9adb1dae77860"
+    },
+    "n": 94000,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "79946f8f2641c6a1b285fc6d475a1ab9d784ba350ff773e7424d90239b3acb74",
+     "1m": "26529ed8bb3cc1ba42f76833d72c6d5c4cb7b0c0a3d691b142c086134569a6c2"
+    },
+    "n": 320896,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "ae94d0c99fbe834ba0dea66ed9214990a3c4cb8ef8bddfbc93b508742a6ac8c7",
+     "1m": "a9f34bcc1c2a7309c4b08302b9866c44245b15e25041e93dc2c33b8888df933b"
+    },
+    "n": 202108,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "af87d432f8e39ba94a464079a8155ba3175ec8ee4cac3bf7df9c229688e6f991",
+     "1m": "9802d69e7c2d9ff194ec48e1f613f467668f1720d92770606917b759f9bb1726"
+    },
+    "n": 113825,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "CHZ",
+  "scale": [
+   16.51575741390912,
+   1981.06328,
+   24.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "c3d7d1ca56d5bd6ee997c5bffcc479e0602081a10a1a878f45a54e0433d0d7c8",
+     "1m": "2ee879d565ec7d750dfcb863320224082e408cb122dcdda1ee4bf2383e40d449"
+    },
+    "n": 397404,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "2945d997e95de25e4c26c483da36fa81ae6d82e0ae027dd22d8990d2197c3f1a",
+     "1m": "3971a7cf4abdb91cdb90ca491876bb646d6c00596a0f61b8a070b0b2c92be137"
+    },
+    "n": 423560,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "0aba082c5711ac202142248e5ae3979b46473e4a38d40e0fa4c50b1b1cab51a0",
+     "1m": "feec102f1217e3135ce2a5f462c069b79803a8dd533f07d99e260099545f86e4"
+    },
+    "n": 240493,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "9e02bf697bfc4bb462f1e0ff5a2678230fcbcb23baff56cfc31957a9831cc321",
+     "1m": "c06f241a90d228a51077316f9be9a71af9d378d65c97f96ae3b98fcd02a42058"
+    },
+    "n": 128350,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "COMP",
+  "scale": [
+   12.143966330139028,
+   493.07842,
+   9.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "95b5326056413c72479cf2a38832d45724eb332093bf3d076c1763badbb39238",
+     "1m": "43f3596a80fde3d898601f028ecee515597003ddf3cc59bd342fa23bbc0a0856"
+    },
+    "n": 277157,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "74534123d3fc32a4750f4d876252420b18e28fe7b8504a7e62d22443a36d94d5",
+     "1m": "3fcf3cfea9bee09164aeb1768ff3e533bd1eadd608b873bf5d73d11a0dd666aa"
+    },
+    "n": 326450,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "6aaf4761b0dc105523f68f47262439b616e4d0d0640fcecb403bb43ba31c5afc",
+     "1m": "f1bc98eb0b11fb29bff833e601ce30e52d52b41b47e50fc6832db51af2aeaeb4"
+    },
+    "n": 536379,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "2ce4f7e75da55796517c2da952e9a5c1c544444df23dc110808cdd18c70b0497",
+     "1m": "fc5a089d9dd780d0415aaf8daa86ce4a03c529aae8a57b35079f3f71378fe2e5"
+    },
+    "n": 214579,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "COTI",
+  "scale": [
+   44.19156812115817,
+   6097.770090000002,
+   104.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "3f13683e79d27d247fe434de512affbe6dd70a47a9a8e5bcb3c772b2faac37a5",
+     "1m": "eaf27f3819b4f2848f2ee7864ec24b7355200a40987e417b23527bce8e4b9189"
+    },
+    "n": 2335610,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "0541c33fbf79191729239e153a1e76674e7e7efb62554546c8ade55213fc9062",
+     "1m": "6d2aa9913460c3da0399734044c48331ffd2615660012d9ef065328fe8100676"
+    },
+    "n": 2621089,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "a5fd172988b4829193a807ac4f471c9d3cba4e5bb8ee7ad64ca8b63c44341e69",
+     "1m": "d4dfc14f0327971a70475b5a629fcbb71f644324f987d5024bc13b527e9667d5"
+    },
+    "n": 863319,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "247645255476dc8968cc9ef0dea3f76264843881b4858c192c319909ceced7b4",
+     "1m": "5b02d7d6c73aaf894b87386b62727da4892405bd40ce9f8f44d0e5c14e6f7369"
+    },
+    "n": 357235,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "CRV",
+  "scale": [
+   20.064178763687494,
+   5432.025240000001,
+   81.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "9f30a731add7542c93ce6e36bd3817c0c9f7a83c5ecba021477cff72d20cbd91",
+     "1m": "bc00de0355f9ee7ee6b5a27157ecbd4b1e4f4526d57f9ba15ccc44a3ab6c1246"
+    },
+    "n": 1660784,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "cf6e8247d8fc895607f9deb3bd67db1fef4f1691dbe4e2b245d15cbbbeb07a19",
+     "1m": "4661cf4699713d2c3c5bb484a8482d4299903fc8a638dfe9a5121ab3f3bc8ada"
+    },
+    "n": 2427093,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "379a48b58eb0a56cd89d53db4a9db738e50b734b166b0024aca03dc6cdcf8241",
+     "1m": "956c77f0a7edf9871d9b92c7358ce692208ae8226773b46a4bbcf7bc63cf82e6"
+    },
+    "n": 1537800,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "5828212c840d4bb506d47802a254705826623f9b13ae1b18de221c6c52955624",
+     "1m": "a45998954d35ee6644a3589897b6dbf9893ef99ae5b427c6885023182060db67"
+    },
+    "n": 536455,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "DASH",
+  "scale": [
+   16.61907801878663,
+   6955.985669999999,
+   62.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "1c2dc461acc715cbcf13d07fe1ddc77e1c97207ba127646ed326b0a5466a34c8",
+     "1m": "772664a766232c21bdc0dc7b46defe15c026ac551e1158de07fb76bc6632a479"
+    },
+    "n": 1675463,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "c62ca81dadb72b23a5a1b2469b4dee6fe39c2de98d4eb65bb1aeb668fa60ced4",
+     "1m": "eaaf642bf62c82ee1e3a7bc798526711274bffbe7454212a3ce440e081665f35"
+    },
+    "n": 5206416,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "ef0f822ad8e5a09cf90e414594abfc4ecb55ba93f13315154f18ae5d03f862f6",
+     "1m": "9ff0f45d01f46be683695b962a173c4d456624abf54374a4515685668c16fdcd"
+    },
+    "n": 1566508,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "efbdedd4d11b17a51407c670b1aa9f88225c13990888cc35ec7f13e5f230b1f2",
+     "1m": "59cdb88733353df9a53c6dd524083b7d6f2dad5d5c3287bbd21009a4a7fe7f76"
+    },
+    "n": 853198,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "DOGE",
+  "scale": [
+   10.471145162398866,
+   68203.69267999996,
+   721.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "7b7e3073faf52997b28b540099385bcfa10173930825a87792e5619b919cc661",
+     "1m": "ac6c9f0ecd41f903dab63c15076ed5c981b39021300d2a61d6b414312ac59a4b"
+    },
+    "n": 15653836,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "bf15aca92d15cd77f1fe5cbb508c38ede8d2d1e4fd8f5eef5e80d87f81648189",
+     "1m": "4a14f7aaeef51e69d26107b8b78814e273789f7838aac62721bf895ac783a19a"
+    },
+    "n": 21062453,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "0154fc52018918f1a21dd199925aa9c2632c6223f8d068e11ae4afa6b3e26407",
+     "1m": "91d5756f9ffd10eb0a60035b17f15c0c3f47f60d4fb35029b4c9e063d54346da"
+    },
+    "n": 10867265,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "de27d68edc8d79452ff2e05b1041c924b08952e8c0071dc82575ad29056a6259",
+     "1m": "743f5480f97c40d8b756a13c8292e6a2aa639598a103d276314fd823ea55bfd0"
+    },
+    "n": 9539676,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "DOT",
+  "scale": [
+   25.43721691947387,
+   7562.631269999999,
+   47.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "c643493d778236b77e4eedd20dda5c1dbb7f19e12d2af836ee8635be3ecd8dc5",
+     "1m": "c02cfeb26ec0d04b1ad7e1733c04d8056b1a6abb618e7150c46c284917c38357"
+    },
+    "n": 785369,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "da5392f3adcac3de0df36f0d3310a951ac581c4bc934b322bfcfc5b6546ef8c6",
+     "1m": "1df77b0ecac3b2f2e955c7841a6d9c0a5311952cace1c0ff42ffc2c1fd80479c"
+    },
+    "n": 2615830,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "ee1201af9fb93fc70a2acbf2770330065962376555b0c7e58a2c2de2dc521fc2",
+     "1m": "8db56dcd105bafacdeed4bf083c1d3d8edb6c24cec171c9ce10ee61188a103bc"
+    },
+    "n": 2234783,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "d7380f3de3495f36e72ea5e4bd1755b0f0cd9c62b9790d07da14e7a0120e9dc7",
+     "1m": "de63a445c0915c25775e032787f574e3dbcfe5d5bfd92d810b051311ba18e8e0"
+    },
+    "n": 739219,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "EGLD",
+  "scale": [
+   19.001935393232767,
+   344.95168000000007,
+   9.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "18b244dd16622552d928742fd13449c52ceb6d98bec72fb96a173464f9d27900",
+     "1m": "c54301f62f95a22e0cb8fd9c9bea2ca407c8b23ab9f8f2bc2df077cd9d62f26a"
+    },
+    "n": 368024,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "154b5887782ded5d0b81457bc4c14b3a6e5a5fddbeb7d29404df183ad62aaab8",
+     "1m": "3b6d19e8337ed7577e73e4e46f6b8dea84cff056da96ebfc7eda0117f9bf834e"
+    },
+    "n": 1085026,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "6fd28ffc2b6d43e8562c5a05fcd645ccd0d6029f4b0fa9da16f81851ce33389c",
+     "1m": "bd5dc6f5a02c9fec7a491104845df088a8956efbe82f8e14d5046caf183c4d56"
+    },
+    "n": 296383,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "89d8a8c1ea2ba79ba1eb0d9021e35cc7394c1c0fb79940ddc6df0871547330a4",
+     "1m": "e12301e1b90ea09b37430c8cdb4a99ccb2a2358fa89fb1dcfb3840acde825bb6"
+    },
+    "n": 180414,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ENS",
+  "scale": [
+   23.446669592539493,
+   582.4246,
+   6.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "26a225c3da451340a8c882b3aa0354842ed2bc7db27f1f63cc42eecd2d3f1e7c",
+     "1m": "aca711ab5092191d8c195ad316e82e59070891a11d064f8b52bf43fe2d84121a"
+    },
+    "n": 320230,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "8b69a33a598ab275fc6c10ace280a55e9aa915c269ef951874bcabefbe004677",
+     "1m": "f54766169f9c44ec988ec24b2845211b6afa54019cc3a43a119b71bdb4080e80"
+    },
+    "n": 559079,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "639ba457613dc18aa89d2a637c6d5e1865028671e796a2728eae1811c3996dab",
+     "1m": "1df0ed6d458a848f7e2143ec9ae7ef2a1fe53509b4f1d1a6e36c2990e99f971c"
+    },
+    "n": 292621,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "ce23b89c0a08b60c52c70034483705f30346c5b03e055df26ce40458d32c4190",
+     "1m": "4679c793e2eeee51e6689899c1cf3687fd859f96d0abd30a05fa812950de6506"
+    },
+    "n": 147409,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ETC",
+  "scale": [
+   21.841140439676206,
+   1981.544799999999,
+   27.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "535daf991bfc7d0fc7c9984352cdb8f31cb787f7ca8d2ac4c435daa0e96c45f0",
+     "1m": "071c10cd1f0bf0fef46d0784144f9656efca5284d9ec97fbffe083aceb864e14"
+    },
+    "n": 589811,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "576469ef901ef31ed1eca78a3f054bba17a4b7ba60d9575546e3e94fbcc8fb6c",
+     "1m": "a4482ad5b0c919cc76a79f89144d1b63c4015e733a0c399c43842fd9de167df3"
+    },
+    "n": 1144419,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "e9e54309678a545fe30c52246f3acfb38895a25c89934a79efca926f2511630a",
+     "1m": "25b9a85d05d823b17130ac1a7b2f42a112074bd994f6ce9b527b7948da9a8278"
+    },
+    "n": 564395,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "8dac78233dacc9a0245edc72ea6ba4d8974e3cbbec187ae31d76070e8d24353c",
+     "1m": "3c2697074248670bfe9ce3803d4257eba06290b84fbf693a11229ee9d61fc4eb"
+    },
+    "n": 322852,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ETH",
+  "scale": [
+   10.125300207236839,
+   1978148.5070399956,
+   10195.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "c1acb78a4b1f538b922ac83ef4a8f46c5d76a148783362c6033e433308efb12d",
+     "1m": "f2f2fe8da85467fb8ec8185e07f16f3af9f4ebcb266633ba494e76ac73c40c0c"
+    },
+    "n": 73659144,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "8a2c014993e3b9ba6e353b93e2cfbf292f44c1a38547c358fef659a1a98abc25",
+     "1m": "827b46043bdc877d542edf8ff178dc0411cfa166a56fa73f2f850ad06c951b50"
+    },
+    "n": 75370253,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "550c3760eb4fcd02bdc43e86296cf29c774e780d5b92de5bb34e837ece0e0385",
+     "1m": "bcbfb8f896ba57167f297e6529ce5bb73761500e3affcd47b9045bb0d5d6c833"
+    },
+    "n": 82711659,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "9a0778e50593d9e668ec0b01a890073d757bb23ae66cf2a3cce78d4c4d933bb8",
+     "1m": "3289e7714d09646ee1e7febc5c2c68fe72e16aa1d2cd9a1e17771978ac31d427"
+    },
+    "n": 70876523,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "FIDA",
+  "scale": [
+   17.296055046891468,
+   653.3786769999999,
+   15.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "76a2d5931fb3adf28a5c5a29317fe4bc363bce504679a1d02e79e93e393a3a30",
+     "1m": "dd8dae616a57269f2867089421d7384fb59674861807ad7ac755ca226fd2f530"
+    },
+    "n": 580186,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "5e66936e08803621654c54d142266e0e15bd01861bc5b29c15d78e9a957abd31",
+     "1m": "ba4e4c0ecb2ec85bca257559a960c99068b6792dde9738371f6dc000a3c06a34"
+    },
+    "n": 477781,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "ef10f6329eb9d5ba9170c72f9da3138ac48e0d03d25cf9ce7206c7af49fbb587",
+     "1m": "e3f38e4346c24a3cea643a360d8f6b8432599290dda30540df3e986f4075c2c1"
+    },
+    "n": 278004,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "9139dc04115c41ee04ca70d8d41b4f8023c6b4ea57f2205e5e98586c7b9872f6",
+     "1m": "96cd24bb6d2fe4364178d7edf7458357422f81466558af8b3ee919c0e73b6bc9"
+    },
+    "n": 107084,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "FIL",
+  "scale": [
+   13.28943939695253,
+   7936.208392999999,
+   133.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "4f48705a44a2319c3e1dd9478df32a464d99299977c446b8e36dc6e6fe6aab71",
+     "1m": "5e75dfe2e6d64939ebd7cd5417565e942f7d22e79231f7d13d2a5f2c889e2a65"
+    },
+    "n": 2421665,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "fa188dbb5d27f98dd538658b92b030b21d66dbbebf63056c297a64df2e23d8b0",
+     "1m": "74fa1e39aad01407ed12437c2a1bb35ea8cb42c02d7ce4183dd6b2826b11551c"
+    },
+    "n": 8446175,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "9f87e929e61beaf1814590b69bf75a8bcc887164d6d5dd7b24d53c50b7525192",
+     "1m": "fce84931fcc02d16ba977e9150fe0d81244e7962c1db153b4659dcbf46264cd6"
+    },
+    "n": 4996003,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "cd199a1fc0a9e7d564451de359ebef90a37fcdd87e953a906843cbcdbc096a34",
+     "1m": "bf5686633fecd9fed1d7f8429b6b33081fd676a510d871a71db1a790b4e8df53"
+    },
+    "n": 1991072,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "FLUX",
+  "scale": [
+   22.246950221109785,
+   147.8825,
+   6.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "81f01045ba142bd5f45f13d054317a9b589f25203886af0225a74eb00c32fd02",
+     "1m": "7b7715f825facbf8637cf49aecae811f145f583fe9b4c4553b7cc17a00da8a6e"
+    },
+    "n": 168654,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "13f061120b6a1336fda96399134048cd842f973d0f3e1a89cf8524cff23d7b45",
+     "1m": "b5449ebfbfdd77d6196bd77071361b21ca4e855d6efc04743d86956ae45a01b5"
+    },
+    "n": 181213,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "2c502cfb1b06f2dfcc7d39d937a84f07b29ec425cc9754eaf3af29dcde8b231a",
+     "1m": "c0181b1be5fb7af2e174f6b3d8f3fdb8b8491ceb69f90666b288c67e3f7b7941"
+    },
+    "n": 237382,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "8d3a00f2ff83fcb1a42821a4e571987aa2224f93ce1abab7169796b8b8181527",
+     "1m": "eb3a54084c220bd0fee450dc1c9d6ea0b68b6a99c13a720f8de139b89bf754d6"
+    },
+    "n": 111537,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "GALA",
+  "scale": [
+   18.084098849432053,
+   2588.5787489999993,
+   32.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "fdf1fad05eb8963400e86409c2c7825fee5663c0b92e6213376a3ae530faa966",
+     "1m": "ed2505bc9a481fbae40f2c3838cbd7e49aa48c18795e0e95b67d26bd5dd5d7cd"
+    },
+    "n": 899906,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "dc5e59257a4bfdf5d137af092f8d2139433143dadddd328eb59d4d667ca649a6",
+     "1m": "576c7474de120cf8aa92739dd43ae2836105e3462913ae86ee743ccf733dfad1"
+    },
+    "n": 933307,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "d9f5857540a7b84a6a10ee0d5c1ea8975504f6fb85503300e040af74bbcc539a",
+     "1m": "2d4944c64843f0b51911c7d2bc1626677bf0d5d2bea3388ac634601c2932d1de"
+    },
+    "n": 918653,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "28c5faaa0e3c3fae27dd95d8778ec63654a781725fc5349fd26948bba4454e0d",
+     "1m": "e432dbd3f7a4acc7e8c9d271e28d62e07c8454328183385539681e9c6e0bc531"
+    },
+    "n": 361613,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "GLM",
+  "scale": [
+   8.853475567240821,
+   26.55675,
+   1.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "0cd9ca34e275592af9d12e64040e407188034066dcdcd944b2af20b07ff25468",
+     "1m": "c6887c7cc14f5132a90b0506597474a0535da2c6682f8cdb34bd022f9ff1669c"
+    },
+    "n": 81702,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "98d2c02901a319e4bbc499a1c3a670421997d46f4cbe1ce0b14bf5b2ad6799e7",
+     "1m": "139167555677da268f541cbd0d8c8ca74803e0471e23633fe4ea868a402f757e"
+    },
+    "n": 216705,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "6a323ccb8bf90d73bf619c5457a7d72c3dc88069318f6238cde0823c3bfe230c",
+     "1m": "9941b3e63339218abca9044c7188d2faa4773adae5bad2911d9d530b613b9af6"
+    },
+    "n": 115252,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "a0a4a70b3231bf54a092834aeae768966154df8e22f521c9f1e7e2ee15381025",
+     "1m": "4f76011dcf90e8bb88dd998066b57d578cfb0e1c5d037bb7abdcb4886674ba65"
+    },
+    "n": 108127,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "GMT",
+  "scale": [
+   22.21859942291234,
+   411.31005100000004,
+   13.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "8cefd4a13ea7d66949f557ab33106101d90bc29df6a3a6e831ce129d9fddd4ee",
+     "1m": "21a21e3a89bb941e2bf3fa716b96fc9cd1840f8246c0f36d55bff7711c2d8999"
+    },
+    "n": 309133,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "c0aacd6e2df5ad21e32f2640601ba971e92e81a61d137ebfe867495737bc9181",
+     "1m": "5a96627b352f2d5114697e8ccb21ed4f92fd19d0963bcb010f43a43cb2b39485"
+    },
+    "n": 336060,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "5ad9ed90583b1df94d1ca2ad1d02fe2873b4aec3645a93393c0f41bff1a5387f",
+     "1m": "d53bdfeaea62b5999d02eeac16925c0d8e3e7de84391764ea6d4adaba6fed1d4"
+    },
+    "n": 475513,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "2bf2275a1be915390b5e80e38d95dc7baeb4411ffb90a6e2e7b67d93fbb0a3a3",
+     "1m": "f8c5271373a868b4479c3742aa7d1b3c1fe019a6b08df1998c5d2317404fa33d"
+    },
+    "n": 169741,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "GRT",
+  "scale": [
+   17.986963621568613,
+   993.59308,
+   21.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "9ba31bf5cb1a65f4adf70b603934d551cfce7a75f18760e7cc60584be9a89e5e",
+     "1m": "335e4e2d8a402f72a966010fcf9506e3b718434832292b95d5b655867594df8e"
+    },
+    "n": 348763,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "9f0e1eed9801c7fdedb8f4f1b7df144b84413b3e265c417281841c2288bffc80",
+     "1m": "dde839cbf18c5fc5d408c97b3aee899b82ad26f520c658e49ef889a5d1f05c14"
+    },
+    "n": 738108,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "58d53190abfa93433d9b8fcc55b14205061f5939a5f2372e3b80dd7d9b40fd7e",
+     "1m": "fa68a43a9ebeb808ff9609f0bc789bc2ca5bf72ba2b268be2858fba9e7de9e4b"
+    },
+    "n": 413932,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "d4d18495ddb920b9bb5492715fcd3cc2e0335b4601c79ece380a0826efbeb34b",
+     "1m": "08927c875c89b6bd9abe722835bd917a4b009910b356dbfcf6cbe3079a6f6fb3"
+    },
+    "n": 281417,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "HBAR",
+  "scale": [
+   9.850630892610127,
+   8419.505350000005,
+   105.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "805c15d6a06e2c46eb24cb30ccc5ac5d9464ec935b082a123f4e421cf208e4e7",
+     "1m": "86d7898505b2cd10a2602c7d660f342ede7d05e133b3b4bc7f4ca1b558bec579"
+    },
+    "n": 2283534,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "6f7ef4ef696957e6370c25de84c0e8702abf5b7e11bb1a5c8d84a4ab525d7d4f",
+     "1m": "fc5975b7e9543cdbf756844c4d6beaae1b1073a5591bb3fe4756faf2f1d24b35"
+    },
+    "n": 6529453,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "6e2ce9967a5fbc097bad306c9d1e1c943b80d9715bca39c510d54d0350cab9f8",
+     "1m": "12cc2712ff2be2c9785e69c8f76174a6fa80064b2b6d06f76b77831ef9781cc7"
+    },
+    "n": 2892838,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "2de6771454acac99330bf8f8b010398768148b60df7b4f4dd7528ee200bfee2c",
+     "1m": "c13372a68ebc7dad86d7d3e801121ac518223b1a609f243d4a3774688f0f3be7"
+    },
+    "n": 1393310,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ICP",
+  "scale": [
+   15.99636045150394,
+   6853.0638500000005,
+   59.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "a65878e9ee24277b73865c0584d8f4f25bd9e32e7c496c1968c5945e0eb8a16f",
+     "1m": "d16ac961fa2ea950ea53c04d06aec939457ee7d7b5078fc251c2460d65b4cc69"
+    },
+    "n": 1048783,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "54692511979ebce9c2dc51ab9fc3f5bde0a80a095cfd67c96a7ea50ab1201c3b",
+     "1m": "6b42fe906800a50c80058457ef98f9e4d4a24b92d725c9fd7fe7776aaf613e6e"
+    },
+    "n": 2320050,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "001a228bba05e85ec1efd376fd6273c8217a11167b4e6f0ebfb593de04e2146c",
+     "1m": "a4c5f7685d043bec38175c8a63d9c6862afc40b89f549b9c11416766d0057cfa"
+    },
+    "n": 1515950,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "1cc2e77ed43ab37a8ea13e1b79a0f6b0f46359fb42fb1e1d6a189c97f1173337",
+     "1m": "c7a80130bba49ae272042f8975a1f5004cd0f2d90cffd63e097dfadfefef6f5d"
+    },
+    "n": 1104285,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ID",
+  "scale": [
+   30.721990369704244,
+   329.308,
+   6.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "b3c01e6d2851b48ad30bcea08dbdd6c0cf58471722ff7bc07be52c3deace7f3b",
+     "1m": "9273f700cf447bc4c6a77f2c5944623d9c4e8c84baeb0052ae1c518d5703036b"
+    },
+    "n": 208180,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "33bd2508da041e0f5a76ee5f0b655c3d55dcf33ab106a6ecaaf1fcc68db70ac9",
+     "1m": "d1dc6637dd9087ddc77eaaac2a76d215aa589271c1c3b2fd87260f22bbdcea0d"
+    },
+    "n": 274647,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "7f7f3de448db882c36eb818c984ace2dd57b224d272fd9cf02ce87ddc7083046",
+     "1m": "20c54c13f0eb2105669a5cf2c9e2c4e6b563eb20b8b7f8654d2bd989a68104c8"
+    },
+    "n": 323652,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "b2f972e0d30fc72a1f726a090b9942770b6818014b7aaf7790f4f750ed709aa8",
+     "1m": "3b9158a4e6d8b01c2332f7ab7530dd92b3ac41c5eedcccebfa2308e299b0b90b"
+    },
+    "n": 122603,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ILV",
+  "scale": [
+   30.627895305459507,
+   114.05402,
+   4.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "eae7193a7942a3837dc6e170e3cd0c2fde74479f56efc475bc2f44498ebe7317",
+     "1m": "a7b09b28a48935c8f2e43a2a0b7d1a1a4bd589677cf11749746f774189e9a9fc"
+    },
+    "n": 115398,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "b9056c75e1c4e358a72d6e77a2db6c2a5b50902854e08dfdb45d363ca4877520",
+     "1m": "f4ee057d1607dea7fcacca2075c74a759a8b1c23d2ad8b62948a71261f310aea"
+    },
+    "n": 288229,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "f6342872045f748882312e0607470795dbfd21f33fd244701fedc1981293de78",
+     "1m": "4801436d3b903a1be41d89d1d9c01eccdd1c57068497b76e03cdfc171eba1e9c"
+    },
+    "n": 196975,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "df6366be7b63255e8e6f670b44fd97c35130f52106e89315c40be3b328648c35",
+     "1m": "391ac8e90fb51cb0908a07d2994829dc5233af1c90842a0363892683719bef84"
+    },
+    "n": 79213,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "IMX",
+  "scale": [
+   16.134629117947775,
+   394.819705,
+   10.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "bc579db2bfdbb25bebd466453c70c5eb608731140c7892a92d62a801e6bebb7a",
+     "1m": "7c27e52489fdff316d11eb42be2076b84771ad907501aa3b4d27ebbaa6dbfb4d"
+    },
+    "n": 264876,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "6302ad49a5253a21388078135051dadb5430092bd2f1a3f70851a948aa10cac0",
+     "1m": "3892bdeb852ff8fe159e74020c0a28f94926931c3151682380718d50f5e5dc6d"
+    },
+    "n": 338743,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "85bce5f803b9e88d73819999dce3ffc7262ca9d6afb132280aa166f463a63ac6",
+     "1m": "890a422a10ba6851af6ae0fb23e480760cd90757d58967d7ce03a02198cf55f9"
+    },
+    "n": 407424,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "5ea82008fb6141c5ac841eb6e262c5285bc38ed6da4bca0ba36e93f3dceef509",
+     "1m": "0444779bb2bde134a713261c86ce640eb1e1fb52482463bfecd58bee4d0bde83"
+    },
+    "n": 213673,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "INJ",
+  "scale": [
+   17.54242702303264,
+   7908.737209999999,
+   150.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "94e33a26025d156fd57b7db54f1f63f4dc6187d06854b4895b9cfcb7ee054c58",
+     "1m": "c7ecc4cc85ff14d47d6596beaa8b749c0528f51b86a284b7f5d4b62520d0b5da"
+    },
+    "n": 2713155,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "IOST",
+  "scale": [
+   17.021280705309394,
+   114.590553,
+   4.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "2f6aee0af1d1f3d7b7c095351203db6e8f0f7d43fad416cb7ded20189994a45b",
+     "1m": "bf0ffe36ae92543aaadfe5603de2c1a7480a815a54ffbc014d81d94ba8c7fe28"
+    },
+    "n": 141941,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "IOTA",
+  "scale": [
+   29.542118974315024,
+   615.4467,
+   9.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "a7085e584ecc79d5862424166b1e0779dade3008b180819eef83142b7d74b6a7",
+     "1m": "1cd830aa471c6c002ee3305877d55bc1565a4107691dbc1b59e54373921f1628"
+    },
+    "n": 221881,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "JASMY",
+  "scale": [
+   25.47772078798083,
+   908.8351,
+   13.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "3ad1e45960b4d94decfccaa72b5e3c5edb1852ea208a80c3c0b110b9482f840a",
+     "1m": "62971fdfdf2752c3000d2c2c4a4d00fbf2be20ca89e5416598a779438dbd0eee"
+    },
+    "n": 384390,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "KAVA",
+  "scale": [
+   8.847395447397536,
+   293.773771,
+   7.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "29dfb950f294f50f1f8b0489445d1cb4d757741b59e09bfd0d7f9c18daca3bf8",
+     "1m": "cc109980f3e84f7155103cb79a0a11520716cad5a709bb10e8e48c9e68e44c1a"
+    },
+    "n": 263256,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "aef78dfef92cdb9c3b9866baa46348a18264d83f50b767ad9de99344d117cef5",
+     "1m": "61e39aa99c1593e708e5652e7a68d034e7c01c96bccf6fe2b31c634870738c91"
+    },
+    "n": 675691,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "d6517c067e8556fa78cf5f06ca31e079194d2b1d184d3f3076e60f1ff147ab6e",
+     "1m": "e1b0747bba1ce46abde46c015c1145b3728e1f2afad9ef497318b28a47633e9b"
+    },
+    "n": 253263,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "8622c77269e1ae15f4a9feda3fb6cd7f69d21836634fe91ae0da7ecb39fe9689",
+     "1m": "811a94fde1291f6e7f723b0c1fb086591f42eca35283fd2467c73a2d65d21338"
+    },
+    "n": 1341504,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "LDO",
+  "scale": [
+   19.8650181643113,
+   5008.519769,
+   93.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "30c66e6088df6ed29983dbaacfc2cc4e1f422505aeb9e92fcdc4e210438ac68a",
+     "1m": "659f351c9da4d1cc425307feb8907ff4d3e9e9e21fac1586d8278cc9f7a28a49"
+    },
+    "n": 1497898,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "LINK",
+  "scale": [
+   13.377597935136237,
+   42438.03343,
+   536.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "b99ab84c56d4a05b449107f44e01a842a0a5f1e951251ba4436b63d458d2d5f4",
+     "1m": "c7a1e12faf1c61e3846432d3570fa2eb57c8ce8b711209444e854245cf43e85a"
+    },
+    "n": 9887469,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "b6e2f28298d61835e1169cdc127d61305182124d423daf6d3fd130a655fbfd2b",
+     "1m": "47e0c4088f9a17b3f86ffe6d3ba9b4215985cf09e49574ed96823f77def48ed1"
+    },
+    "n": 13246499,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "9f02e8b345b7c49b342eb49c876657df8521c51f608419030930ea08f58e73aa",
+     "1m": "c73f09e334e1b2ab1bb6cf5b8c11e0dbcbd4170ce96d27df50e8ff3452c3f820"
+    },
+    "n": 6877987,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "7e080b101a36bc7a8a2cc877c5a8eab5814990ba9857530ad816bea5f7c110cb",
+     "1m": "1a06000d402b36967c60897a28b8b6c1ceff54f2786bc4db0752434e6ceb4783"
+    },
+    "n": 6191782,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "LPT",
+  "scale": [
+   14.114329262756916,
+   436.68825,
+   9.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "366425e495d2de245758766eb1ada6b9390e1c466da501b53ee54a134fc2f09b",
+     "1m": "54b7db99640b4082c5269c1a9e45941e72b4d5d28882fc2b5b50d48f4fecd594"
+    },
+    "n": 195570,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "LTC",
+  "scale": [
+   10.694616283930484,
+   25257.25257,
+   299.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "2e80a2c4eea1caaf83ea5b0523f9a712b2b8128fcd0b2b23124e9c6697569edf",
+     "1m": "f68a83b1d9866bf54fd4ac116cd3ddbcf1017e78be429791731f5fe8f15198e4"
+    },
+    "n": 4535023,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "0d6283e394898ea74a3fb1e66fccd2a6c99a9074a265de83bd4af01c7ce719a8",
+     "1m": "c2d1171dc24605b8635b9ae1589e1bd580c8bb7b9f9dc831d9354d7fd831fbdf"
+    },
+    "n": 8225917,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "d3cf9cc8a0a5dfee18119fee693f8ef1a0dbd0edcd3e88fdd21d5f82e5f73a74",
+     "1m": "4d3b57c02f6b5c3193d09b27d3d555958ea8e929b00665a07e7b7fc33c0f2837"
+    },
+    "n": 4636785,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "a5371c4ed8a3f68b07030a9874cf906e3cc21159b7e27306ea69b3208fbaa24c",
+     "1m": "fa02d0c3de3ee306552ce719385e518349c10203deeab403384d50f9a3f6b15e"
+    },
+    "n": 3840298,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "MAGIC",
+  "scale": [
+   22.296553272695974,
+   170.89758,
+   5.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "23098b0d9b7309739735ae81f26e8e719fb6108c14840d134ee025590561da23",
+     "1m": "e7463a27e5978806839e3fdb34de7c8d94f6d9c1ea1ef4d342aa939bdcc5df2a"
+    },
+    "n": 207480,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "MANA",
+  "scale": [
+   15.14004831215221,
+   215.03109999999998,
+   5.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "450edec3d0583a305418a556101d087f3d9d77467c9fcc21e258287945f3fb7f",
+     "1m": "cf1137a80a2ffd6feb47d752eda8ea30cc655249fa3346657a097516e08aa0ff"
+    },
+    "n": 146673,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "NEAR",
+  "scale": [
+   20.32415696909725,
+   43448.053599999985,
+   261.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "612f7b541eeed835355bd1d47afa148a7b75a025bffd35611e57d67c1ebedfd0",
+     "1m": "37003043527fe47c68337300510485246682c1c3a0c7a8c71afabf6c382080b2"
+    },
+    "n": 4351329,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "e915cf0d4af17a5c43c30293287bd1d83d027fcbf6e3496e2d635baa77bce1ce",
+     "1m": "b7cc729169f9a9f00062b33049496b43979bd1371f0ad8c63e8b1614ccf0ca8c"
+    },
+    "n": 23284244,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "bb6d4caf5fbeac27784da54ec44b1c3c2d2496b187516261f69405f444d6253b",
+     "1m": "afce6c321e0751d70a68435488f3d7cd82a4e0cb4723b570f3956f9bd96592f3"
+    },
+    "n": 18066760,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "d1333f818f59ba01deb4893e37ab7b5db597a130a07f9d99dcbc052badc75131",
+     "1m": "e2462e22deea9386eb5590f01c76dc44a98b49daf599b167b6e0a2d2602a54c1"
+    },
+    "n": 8811861,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "NEO",
+  "scale": [
+   12.062727638816328,
+   415.02425999999997,
+   10.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "afc630d6d9f31f2565066d47c89e86b55d46200da9d8e30b7d153cbbcd7dca0d",
+     "1m": "4a0bae508c2695b2846bd9aa60ec80b5ed3a7cc06e5e00865982c2dd182bb54b"
+    },
+    "n": 264154,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "5d125436a321a2a13e8713fa2cec90a2b228a2854e0f62cfa6c3c57adb46718e",
+     "1m": "82d1721f8a8af2f7f1a80f08751d065f0a26ab9d433fc9d14bdec0218c0912d8"
+    },
+    "n": 284360,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "aae33b339c8fea00851933903ed23af1efb70f69fc47305c7f60053a049ebf5f",
+     "1m": "c07df86179d8b4659e195b24c35e42012cf913e08954e44bd0c0929e72651620"
+    },
+    "n": 283361,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "761d2c697baa117022122fcf8483cf7af9e481c1abd0f71617179ab8c2fcb40b",
+     "1m": "10b39f50d139ef4ff93db64c6e8974e022e1b4939546bbca187cacde0e6c075f"
+    },
+    "n": 113938,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ONE",
+  "scale": [
+   35.08623952250717,
+   554.011272,
+   11.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "99774e88fcedd99b6f6ec23b37f6476b30079d7e8b6cceb4e40c010290591712",
+     "1m": "2e175b116f21714333bc22dfee2b725d2bc43817d7ae30910199e23dd1743d1b"
+    },
+    "n": 487785,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "c280aed34ee5d4cda83d13f0be1fada86f55a9ab8009315166413ad4e83850e7",
+     "1m": "4d7cd1d1fc5bff9692d63dee8b162fad2083d397fb0aef6cef6451ea9635b799"
+    },
+    "n": 6117587,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "e37ae23071c1ae063ee08aa4755199330229becea77a6ffc07c832160b68c002",
+     "1m": "30dd6b3ca1f602235d9256f50d29f7827128dd1c4c0882d04361ec61df8f0556"
+    },
+    "n": 1376541,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "c2df4494d8dc828e49e775e0e377689727df0d7f7d299bf53476c3f38fe4acb3",
+     "1m": "472624150c2fe10402792aafc41736034616443a7e7e4e0e0fca19591ca3da26"
+    },
+    "n": 2351386,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "OP",
+  "scale": [
+   20.027578786795246,
+   3977.023535,
+   39.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "f8189e934d2220483ffe4123fe050780e2b9b6ead2051af077ee55288dd22aef",
+     "1m": "5f808d9d2b30dcadaf0bcf99b156c469535d2ce84ae23de84b7af82630cb6b75"
+    },
+    "n": 720631,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "PORTAL",
+  "scale": [
+   36.877058081078495,
+   2953.365028,
+   66.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "e0b2fb002613049a1dd7592a483cb1cad12aa1a9adf59087c6332bb850c81519",
+     "1m": "6de82f18cfb36dfc6fe5279b5d3b0a9c09b92c6c41b38816edba68d74ce230fb"
+    },
+    "n": 2194464,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "RENDER",
+  "scale": [
+   18.092384028944533,
+   4410.04904,
+   30.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "0f15e161df6a04d2153853521c88e17dee82273098d1d63233243e860b654748",
+     "1m": "4aa1be06f3db76402acf8aacaec04995dacb83c29df13f3ae1b116ce68bc956a"
+    },
+    "n": 630339,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "3d13fb3188adbe9ac780908cc863194a9b13f9bdd04e3c8fceb339c637645474",
+     "1m": "3fe49bf0f6ed75529e41637bbf4b2dbf6a54b166fb6c893de16d6fe0ae747d72"
+    },
+    "n": 1211282,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "62c14da166c3d3bfe22e420c56dd0b559524132b51df1189cd91280913ed148f",
+     "1m": "5d418a6a89578b7954f4b7a04d4de5fd0c13c2e0fba6ac67f469bef8afe2fa6d"
+    },
+    "n": 1176448,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "72657479f4b749210e98e8504ced78e2af99587639d907a92123d4e130b647a1",
+     "1m": "51556b34234e4c146cdc2103f7c569eeb35d1fc21dcb4062a0a6f396bf528281"
+    },
+    "n": 592264,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "ROSE",
+  "scale": [
+   19.02950146086546,
+   611.9335350000001,
+   11.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "c8e72b7652a871572e0df88b4574142525c5b43849c7bfac35bcbf03799a7e70",
+     "1m": "f28e149f1d9730f9da16647989784e986e1ed9fbd2e32b3cd008ef5963e4e36a"
+    },
+    "n": 294659,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "RSR",
+  "scale": [
+   14.110403689505036,
+   522.7950074,
+   11.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "93a875f4cb6d082304b500e5e7caa8ae1d91c18a0a6499b951d3014e6db0c819",
+     "1m": "fb3d5cb5b9be813822e25376c9ccf1c90361b7ab96559019515a6ad3d38f2806"
+    },
+    "n": 305552,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "RUNE",
+  "scale": [
+   22.54792387089033,
+   1353.1316000000002,
+   15.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "97060b6860d865532fc15c95bb24c40ca9bf4dd8c615e68f2cb3a320fc0c3d5b",
+     "1m": "527ef07ad42cff1b9336f06edff8d8f1e7c8eb3f7634facbc8d4a026a984389d"
+    },
+    "n": 456588,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "353d84196b6a807f4b429b45fb95689d24dfa9ba2196754cc5ee664682774831",
+     "1m": "1a8eb28d902741e1f83b6bc17b4062150706e436915a206c3d0ca0913ed91085"
+    },
+    "n": 1122619,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "29a6756477a63d19e53b262bfa4bf0ac736b57347617368b386d98aaf7bb696f",
+     "1m": "8749f1cfce7e4446738de7291aa6b796399bf28e5f3f0f68bd69ae7397754194"
+    },
+    "n": 969740,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "1fd15074f95c45b41b7fedc10bf446945fe27e10723b8560abcc9f1cb0ad9cb2",
+     "1m": "fbca110ca913c8391b8760a39bc734b5337a3c4167aa294dfdf5abfde3a4c72b"
+    },
+    "n": 639975,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "SAND",
+  "scale": [
+   15.612807767647126,
+   1164.7508200000002,
+   32.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "bf9213df50f6516a1727330514ae5359410ad04f6a9bc632160a487817fec518",
+     "1m": "64a95943911c86bcf0bb78d73e7f5b1987a4abe5e80be11525cc33f7a1199679"
+    },
+    "n": 624677,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "3620e146a0f410888fbe84723e2f5a9e632f0e9a440a9341266c9b8d4b57da48",
+     "1m": "b7390d77bfd39c8450b0b693d1df72eec0357ddfca048b38c719c077bfb5e469"
+    },
+    "n": 732044,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "fb966a3a28a61617520458a8b95c2175f2ca4c101df4712d85d8138752af0398",
+     "1m": "cb291a470b58814993336f2fc696f516ae7636df45e13d6793525931dbc6bf89"
+    },
+    "n": 4025988,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "05fc80603ebea88f6916154570a7ceb2a9d5a5e34412b5599ba6c9bdef826da9",
+     "1m": "545b3d8e26d1d830e0658838f8d337895fc2c0736a3001e8f49e4dc41f9f81d5"
+    },
+    "n": 447819,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "SEI",
+  "scale": [
+   11.666408350672652,
+   2626.60514,
+   51.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "34267c8a9058a33e0847ae0f3d3d31a40973764fa5035bbf2d3fe96e36b8523b",
+     "1m": "69767fed0442032f185103c96fc2ee11bcb666635365e20a11869e56122ab8be"
+    },
+    "n": 966729,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "d499e7129f587e4aa36731101a5d4069c0f3251e5ce0cb569d69df7aef9622e6",
+     "1m": "88b7cb4d1591d8d2967debc06711c68ad1cae64e539fc11f89839ffa31d149e5"
+    },
+    "n": 3519306,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "74c8e2a55762a49943866a612200f9d808527c363b82692cca3bcb1a5324edb3",
+     "1m": "38e91cabdab67321124bd03b019aeb58115f56f658aee9328c9d7b9ac7f1b623"
+    },
+    "n": 2184272,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "c20f41adb32742516c45aab97b6dc8dce111cc720fa52c073a508d10175ae0b8",
+     "1m": "d8ee83cefbe26457a2e9cdf4ac45d9772385dc4dac2e901c2cb3c38e999e28b2"
+    },
+    "n": 995716,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "SKL",
+  "scale": [
+   25.94035177046372,
+   250.09712000000002,
+   5.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "d9a7f0aefa401a37600c222cd2977b7fdfd085d9664bff0b7722bca539315499",
+     "1m": "01ad39b6e0b6bec9bca6afbde8ae276f4f37009d8b805c3bf648d600881d0bc3"
+    },
+    "n": 158909,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "SNX",
+  "scale": [
+   9.81032918787987,
+   344.2899,
+   6.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "03bb06163309fc3a463cce6569fcefae444abf03caf303cbd33514f9109f321b",
+     "1m": "a8a7586860a2f38c0f5e1c233077915044f767f10ad9cdbacd95b87f8987d487"
+    },
+    "n": 226317,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "SOL",
+  "scale": [
+   10.680693998520775,
+   366744.16427,
+   1469.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "8204c18c26d18767a332f5aecfd35767940feb5477a3efaf1e0ebfecb04f0aec",
+     "1m": "138412edb2c86df6109e0800b7b7399c6f7d2b4483d0e35ddf5921e70c0d08b6"
+    },
+    "n": 26880743,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "36853630bdf6104d922627bca0fbd23b0a736df127e0b4bc51cf4db9bb7a63bd",
+     "1m": "c18c258e478a84c3d87e88e2e16f17e5675bf087cb11bf789c0ae717c875ee0a"
+    },
+    "n": 26909845,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "ac6bb5e293fabe6dcdf80edd7bd5a0cbd88abbdea1172a6c5fa224eab28da88e",
+     "1m": "9e72021632390836accf41e4ae2746d7aae79327404997fcaeaf3740a75a3f96"
+    },
+    "n": 18396523,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "7ff9a17c200adb1d592c39d82eb9790d7ac4f413158677efbe148a602ba3ebeb",
+     "1m": "e7421c6f7e7be8ac9a067f8fd0bab6af441825fc71f2744d4ca593111c208736"
+    },
+    "n": 19732260,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "STX",
+  "scale": [
+   18.8015512394748,
+   1350.8554499999998,
+   19.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "0fd5876be2444f7a62a9f6ea4496e803c4204f07a2aa1927129204fcc84e64e8",
+     "1m": "672b099f82fd787edf5f7ba352f3609c8f397e4268e3d5dd378449a66b90db1a"
+    },
+    "n": 924832,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "c509553b05862a93a936e544e4df3e7c3e8ddea24259107c2e6f20bc38ecbf92",
+     "1m": "9dcb66430232b1951b08ec2d5b5647d7d36d04b02f60191626f49e2d2a5de734"
+    },
+    "n": 823395,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "734a9ba41a32911ab426e61c162d8368a9547b8d36fe7058f00490ed370860a2",
+     "1m": "c908f68042b26bcbe15bf3f70a9fe3acce3bdaf3420f2adbab95e81ddbb0462b"
+    },
+    "n": 1188910,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "97ff0f3e3b7b48299114b416d4f5455f4ca73a303660d83ce3f20f72095e6c98",
+     "1m": "4b697c30b42a85c0761cb0af5d3a0e630a40d1198adb6cfc4c6640ff1664d248"
+    },
+    "n": 404409,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "SUI",
+  "scale": [
+   20.734499089656694,
+   74725.16174,
+   740.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "12c062d930f9928e63d5de15cc0561ac3684ef4e8008e90d7fe3f8513faf458b",
+     "1m": "5371936732f7065a62dacb64a74bda9f32bd1fa886c84537bdc0c3bebf36d143"
+    },
+    "n": 7988357,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "af24d6c5071c85b9e345214c96f182dda7d37fcf6ea4b9d7b5a4068102bbedfc",
+     "1m": "ca06dcadeac2f34df5e379834fcbb4e661b3ba61d1a078288781098c5a755b16"
+    },
+    "n": 19471543,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "5165dbe5b48c8dd3d348e1f81a3057072829bba8e4ed46944572daf3e40ba825",
+     "1m": "36d1cf5ba9e0ab17aab803866a6791021b47b96ba20340e38eb3b6b026012923"
+    },
+    "n": 12453485,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "d82da1b0d10e77afa8da5577d5c36b586a6fd9486d9455f1d0b21177dd416b6e",
+     "1m": "c3e0bf79225ce0c4af3c7c225512c9de7e02e009697ade42455ff5d27c66bf28"
+    },
+    "n": 6643302,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "TAO",
+  "scale": [
+   18.594073361499767,
+   24487.943779999998,
+   179.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "0de30a0e4b4112271f2c902925f6a1e9c6e4b1f0ba50587d27c362a18ed97572",
+     "1m": "10519be6e41657dab2e6c27acab9e52169a0a11ab133f6450e4249a6f20e7661"
+    },
+    "n": 2904807,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "ac72a652f3931e23d1ebf9ed67ed7249d53be7f71140167e0099e5fccf5e7258",
+     "1m": "ea3639b195d7cdfc3e46c4d0d2ba314106ad5029db92d3fa9267199c7e37f429"
+    },
+    "n": 5756730,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "6a1e8c54f859b7f6b4afff6791ff399b061d4fbafe3fe083f3c5cd0f99f104ce",
+     "1m": "5f5da4372937b746522866bfea0f7272c60da3917adb10fe4d8984174a781c36"
+    },
+    "n": 3552047,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "d3e1b74216fc73039dfec3ff4e929eae881946d10aa4da7348e531aa54ec541e",
+     "1m": "c7a20c9c031cae993236a6d4f2b9353a19d655893873fbdc532183e919404a37"
+    },
+    "n": 2170890,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "THETA",
+  "scale": [
+   15.902626881770972,
+   485.76565000000005,
+   10.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "1a748a5451ec325dc9bf72963302ff9964dd0ac0a4774b85c98a4e6d83aa92c6",
+     "1m": "cf27081e9ab96ecc087303626723baccab8fbaacb5636bf2dab53c3ec45a6d7c"
+    },
+    "n": 238109,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "TIA",
+  "scale": [
+   15.851759399650192,
+   2932.257469,
+   74.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "3ec9029e378f001ac3d3e938f338cfce70f1dda42f6180ed380e1d3efac5976f",
+     "1m": "f549e41f7924dbe40dc40d377963ba985679ef598dc2b5663d5b5c7d384b2505"
+    },
+    "n": 1212425,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "28a5c3729d4ee7049edd35973129b7983222f054b51569370284efaab6377326",
+     "1m": "4f979e6a6cc396fdb307a819cf9bf4efdd650a2d8318c42fa2e879959ca24194"
+    },
+    "n": 3079801,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "33087a54e35cf186dc175f0103bd488fd1f892162fb7c72d8e045f141b03d12f",
+     "1m": "50f8e9f8e4ce1527db4ee5fd1d87cb9965431c3e649320dd6c1a5efaa4c46602"
+    },
+    "n": 5669924,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "d0a08e6167dfb5c506c38fcea1db1f171327a9231c16a3ea251e2e3afbb874e9",
+     "1m": "36b5ed8259b1b04d303694d087c6f59d2b202a2a8d6e3b3a14de821e11f40b48"
+    },
+    "n": 1529804,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "TRX",
+  "scale": [
+   9.068162637593426,
+   43768.47994,
+   158.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "551ce5dc0dd6b1e2f0516aaeae5c0ae565fe98bdb201346f625d85a14d3bb41c",
+     "1m": "7a186e62232d56d93c516f3b09fb8b4c2570249ca2b795dc04ed2996a8254024"
+    },
+    "n": 1785119,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "3284e91c98fd9d6c6423c2f6adc437df5c15c3b9f13e4e3d9976cbc83f262265",
+     "1m": "b40b0f73450e9fb4597cd821f43577385898648ccda7a5bbbde8c98ebd451828"
+    },
+    "n": 1820414,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "304f301e1fb5353fc3bb7b09275b758c4db131a5c0d3cecd84beb612f39daaac",
+     "1m": "efc3e4416e17edf816257b6bca4b579bdc149d3e7c1a07be7e5b8b62f8fe2a40"
+    },
+    "n": 3101076,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "90bf7420e4c82c547ac05513542686cbecf18723fa35d5826f6582eec5ba621f",
+     "1m": "2db438597cd181f6214495d470847caaebfc0b7b0aac1a787483391df3c3e7f1"
+    },
+    "n": 2126161,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "UNI",
+  "scale": [
+   21.48217556421697,
+   36072.10504999999,
+   276.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "30429488fee7ed9dc1d199c5dfa094c9d560a64d0c6edfb7b3906dffbc9cd6ce",
+     "1m": "91c448b597564df21dcfd77c0885b4901e6c34f10451bb383a9b4895a6f07e6d"
+    },
+    "n": 4338468,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "fe08c92423baffb42382053aa1c4657b1202e9625d409d711f1a6757502009f9",
+     "1m": "5b0a3afcfcdee4be27b6468c1adb889fe4fabdc219c780c8c3415d752cf1fa6d"
+    },
+    "n": 14121173,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "3d7d1a15b904c9c3ac97761a6ad7cdce2133689bb532aa05d298d1bca163d5c4",
+     "1m": "c668c6f175f33b88448c63ecc34f145c25e00d8650f79ee5e33e4407bbaa457f"
+    },
+    "n": 6459314,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "4ed7a8704f70f4bd4cd3b1b764a4af4c35fb33ddf92946fba04a738bfffc2e3b",
+     "1m": "b75ffaa4bbcff37ec84fbaa655f51a3ccb2586d76912c72720ea2e4911e7390a"
+    },
+    "n": 4820401,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "WLD",
+  "scale": [
+   23.193378213418814,
+   32541.983280000004,
+   323.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "ef0998ee91b34aee5375a789e0a498edb972799b3b791da46b08c87f884e3864",
+     "1m": "bf2d93ffc5e7bc19c5a6b8e2f958e3a4b2d4c1b16d5d77258d17a105fcdba150"
+    },
+    "n": 4821449,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "c90c90bd7fce99842f18d0809799e37482032d5440f07470f5586dd7985b5deb",
+     "1m": "d3d710ad90ffd043f2fd773993f00e0161fe3b0fc2a0a2893bd97322b69f0104"
+    },
+    "n": 9318106,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "c191a519a54aea324f45babecc85f531f9c7da01b42d9c4334075ce09b742d22",
+     "1m": "e926ae0a4a2b3978b5406d8662689f13f8a99a82bfdf6a4068f2e6ab892a3626"
+    },
+    "n": 9628153,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "81894135a9a3fb824c9df5b623a6b2615a70bce89e84cf4931084d5d6ea2bb5f",
+     "1m": "2362a5380996ece1fa61ace70163627b8a00301af8ae4ec64c03ffa35d2f848c"
+    },
+    "n": 2721887,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "XLM",
+  "scale": [
+   17.5815230648689,
+   17826.478499999997,
+   150.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "6d8b01a4af4aead08f2e3934b6d0fbd67bb801fc1c1a1890a154e069a753a45e",
+     "1m": "3a97c210b14aa9a9ff58dc2774f3ded00e4a85e642c7f23ffc9f825f2995cd77"
+    },
+    "n": 2894294,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "68566511af25992c98c4783ccd17b5ac8f438690b3d60313a28f58d3dd291143",
+     "1m": "ffbfe7e20a9e714393f5ad73224a1ac765ef5d78904af82920d9e55a4c45d0a6"
+    },
+    "n": 4051301,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "f40e9d8e870f296acbf113812d11e3d4b7c33e57bb3fd7328f42fa1b75359041",
+     "1m": "092b06804019c9a501d295398bc51a9b6eead8686f8daf111d2a5d8ff4b7e489"
+    },
+    "n": 1777532,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "cf8b080bcebc06ec96351f7e9d3b6c632feb534db86a5a508d5b269f1736e94e",
+     "1m": "cc92cfc4cb45ef4f660ba477e83108d8be79effd4cb329e620b4e3bdabad67dc"
+    },
+    "n": 1506328,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "XRP",
+  "scale": [
+   10.21862353765241,
+   205227.24155,
+   978.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "2c7e27c77d66a6bd485c4c5f65aa44cb0eae6e13e50edea6cd80e8a82c1f7c97",
+     "1m": "c2d64e7fccc79a915659e4453b6423f49d9fbec2cf3ce8b4fcb33852c2c1f5cf"
+    },
+    "n": 28430176,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-09",
+    "source": {
+     "trades": "62b98f00e080cf50892fc99273757eeba6da40b0c37d8d1ed04e6f8d02df588e",
+     "1m": "70f33c0a260df972a5e4179ad052880c944b4bb1a84136c193a3ea4d946ac52e"
+    },
+    "n": 31303449,
+    "minutes": 43200
+   },
+   {
+    "month": "2026-10",
+    "source": {
+     "trades": "4bf3f265861f62b0832093e55a90dfa0202109a2de41097591d2b89c969f983c",
+     "1m": "49d0fb5a11005f46ec0ec246db7a41a14bc617779b4d109763d4baf35ba8507e"
+    },
+    "n": 14929253,
+    "minutes": 44640
+   },
+   {
+    "month": "2026-11",
+    "source": {
+     "trades": "256d56499da04a6f2d925450154f934385a3b060d80de6e8a9c02ef4ff5971ed",
+     "1m": "b65c99651d013c464e5451dbb5e4c4ad4240589fcd46c64e119e16fe2f01239a"
+    },
+    "n": 14917633,
+    "minutes": 43200
+   }
+  ]
+ },
+ {
+  "asset": "XTZ",
+  "scale": [
+   13.380579250292726,
+   438.75534,
+   9.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "5c3262b611e98f9fc67e1053c0528bb649444ced969a8dc144dfd78ac6d5fc51",
+     "1m": "6afa3272491febd7d84e45101fbccff883ebcbf438c8623506eb3dc7aaa4d1ff"
+    },
+    "n": 219329,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "ZEC",
+  "scale": [
+   18.77022894157227,
+   144355.56269000005,
+   662.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "8068bef196d35d44a813d8d680afce810ae7dd50647a4a635a21d47c8d96a238",
+     "1m": "c65916c27ab1dbcc35ba6cf2cb4655d4cfb33b1426801e1dc136afc3837f304d"
+    },
+    "n": 12016303,
+    "minutes": 44640
+   }
+  ]
+ },
+ {
+  "asset": "ZIL",
+  "scale": [
+   15.658341878128564,
+   300.6254283,
+   10.0
+  ],
+  "archives": [
+   {
+    "month": "2026-08",
+    "source": {
+     "trades": "44fc94fc1121ea71292b0e900a8e05632dc1d6e38a8236548e4fcd88240b5572",
+     "1m": "354c4c7a5c5a88601a1f0346f0ce02fc15ccac6e1f96a0d6773e5a99b01ede04"
+    },
+    "n": 208791,
+    "minutes": 44640
+   }
+  ]
+ }
+]

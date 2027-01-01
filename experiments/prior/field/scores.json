@@ -1,0 +1,311 @@
+{
+ "through": 1798787184,
+ "coverage": {
+  "start": 1798776300,
+  "last": 1798783200,
+  "plan": 24,
+  "sealed": 15,
+  "settled": 15,
+  "main_plan": 2,
+  "main_mature": 1,
+  "status": {
+   "absent": [
+    1798779300,
+    1798779600,
+    1798779900,
+    1798780200,
+    1798780500,
+    1798780800,
+    1798781100,
+    1798781400,
+    1798781700
+   ],
+   "open": [],
+   "sealed": [],
+   "late": [],
+   "settled": [
+    1798776300,
+    1798776600,
+    1798776900,
+    1798777200,
+    1798777500,
+    1798777800,
+    1798778100,
+    1798778400,
+    1798778700,
+    1798779000,
+    1798782000,
+    1798782300,
+    1798782600,
+    1798782900,
+    1798783200
+   ],
+   "future": []
+  },
+  "lag": [
+   14.91100001335144,
+   61.11860003471372,
+   95.44690005779263,
+   113.58599996566772
+  ]
+ },
+ "by_hour": {
+  "1798783200": {
+   "timestamps": [
+    1798783200
+   ],
+   "n": 16,
+   "events": 1,
+   "models": {
+    "quarter": {
+     "brier": 0.018029882159760924,
+     "checks": 1,
+     "caught": 1,
+     "missed": 0,
+     "false": 0,
+     "expected": 0.6400697784574731
+    },
+    "no_word": {
+     "brier": 0.018213326002643603,
+     "checks": 1,
+     "caught": 1,
+     "missed": 0,
+     "false": 0,
+     "expected": 0.6379501732753852
+    },
+    "historical": {
+     "brier": 0.019739600081633047,
+     "checks": 1,
+     "caught": 1,
+     "missed": 0,
+     "false": 0,
+     "expected": 0.6043189903775783
+    },
+    "raw": {
+     "brier": 0.018900744906044133,
+     "checks": 1,
+     "caught": 1,
+     "missed": 0,
+     "false": 0,
+     "expected": 0.6228978206127067
+    },
+    "word": {
+     "brier": 0.015575243906908847,
+     "checks": 1,
+     "caught": 1,
+     "missed": 0,
+     "false": 0,
+     "expected": 0.6915856519917725
+    },
+    "base": {
+     "brier": 0.016249507283242107,
+     "checks": 1,
+     "caught": 1,
+     "missed": 0,
+     "false": 0,
+     "expected": 0.6831072312634205
+    },
+    "shape": {
+     "brier": 0.022418501935402974,
+     "checks": 1,
+     "caught": 1,
+     "missed": 0,
+     "false": 0,
+     "expected": 0.5485824996721931
+    },
+    "soft": {
+     "brier": 0.01793167951334083,
+     "checks": 1,
+     "caught": 1,
+     "missed": 0,
+     "false": 0,
+     "expected": 0.6021831680409377
+    },
+    "candle": {
+     "brier": 0.016341218751228754,
+     "checks": 1,
+     "caught": 1,
+     "missed": 0,
+     "false": 0,
+     "expected": 0.6242782346962485
+    }
+   }
+  }
+ },
+ "hour": {
+  "timestamps": [
+   1798783200
+  ],
+  "n": 16,
+  "events": 1,
+  "models": {
+   "quarter": {
+    "brier": 0.018029882159760924,
+    "checks": 1,
+    "caught": 1,
+    "missed": 0,
+    "false": 0,
+    "expected": 0.6400697784574731
+   },
+   "no_word": {
+    "brier": 0.018213326002643603,
+    "checks": 1,
+    "caught": 1,
+    "missed": 0,
+    "false": 0,
+    "expected": 0.6379501732753852
+   },
+   "historical": {
+    "brier": 0.019739600081633047,
+    "checks": 1,
+    "caught": 1,
+    "missed": 0,
+    "false": 0,
+    "expected": 0.6043189903775783
+   },
+   "raw": {
+    "brier": 0.018900744906044133,
+    "checks": 1,
+    "caught": 1,
+    "missed": 0,
+    "false": 0,
+    "expected": 0.6228978206127067
+   },
+   "word": {
+    "brier": 0.015575243906908847,
+    "checks": 1,
+    "caught": 1,
+    "missed": 0,
+    "false": 0,
+    "expected": 0.6915856519917725
+   },
+   "base": {
+    "brier": 0.016249507283242107,
+    "checks": 1,
+    "caught": 1,
+    "missed": 0,
+    "false": 0,
+    "expected": 0.6831072312634205
+   },
+   "shape": {
+    "brier": 0.022418501935402974,
+    "checks": 1,
+    "caught": 1,
+    "missed": 0,
+    "false": 0,
+    "expected": 0.5485824996721931
+   },
+   "soft": {
+    "brier": 0.01793167951334083,
+    "checks": 1,
+    "caught": 1,
+    "missed": 0,
+    "false": 0,
+    "expected": 0.6021831680409377
+   },
+   "candle": {
+    "brier": 0.016341218751228754,
+    "checks": 1,
+    "caught": 1,
+    "missed": 0,
+    "false": 0,
+    "expected": 0.6242782346962485
+   }
+  }
+ },
+ "all": {
+  "timestamps": [
+   1798776300,
+   1798776600,
+   1798776900,
+   1798777200,
+   1798777500,
+   1798777800,
+   1798778100,
+   1798778400,
+   1798778700,
+   1798779000,
+   1798782000,
+   1798782300,
+   1798782600,
+   1798782900,
+   1798783200
+  ],
+  "n": 240,
+  "events": 6,
+  "models": {
+   "quarter": {
+    "brier": 0.013232115150859885,
+    "checks": 15,
+    "caught": 6,
+    "missed": 0,
+    "false": 9,
+    "expected": 8.214586720700936
+   },
+   "no_word": {
+    "brier": 0.01338749858475754,
+    "checks": 15,
+    "caught": 6,
+    "missed": 0,
+    "false": 9,
+    "expected": 8.361920562833802
+   },
+   "historical": {
+    "brier": 0.013700729304206422,
+    "checks": 15,
+    "caught": 6,
+    "missed": 0,
+    "false": 9,
+    "expected": 8.110464939248232
+   },
+   "raw": {
+    "brier": 0.013235362350273035,
+    "checks": 15,
+    "caught": 6,
+    "missed": 0,
+    "false": 9,
+    "expected": 8.347425539530377
+   },
+   "word": {
+    "brier": 0.013593559714422065,
+    "checks": 10,
+    "caught": 5,
+    "missed": 1,
+    "false": 5,
+    "expected": 7.8160702642126125
+   },
+   "base": {
+    "brier": 0.014005025470262476,
+    "checks": 11,
+    "caught": 5,
+    "missed": 1,
+    "false": 6,
+    "expected": 8.405405632744078
+   },
+   "shape": {
+    "brier": 0.015458446706367528,
+    "checks": 10,
+    "caught": 5,
+    "missed": 1,
+    "false": 5,
+    "expected": 7.399583138401795
+   },
+   "soft": {
+    "brier": 0.013989528560104329,
+    "checks": 15,
+    "caught": 6,
+    "missed": 0,
+    "false": 9,
+    "expected": 7.76008071241813
+   },
+   "candle": {
+    "brier": 0.013095697148321496,
+    "checks": 15,
+    "caught": 6,
+    "missed": 0,
+    "false": 9,
+    "expected": 7.722637294096785
+   }
+  }
+ }
+}

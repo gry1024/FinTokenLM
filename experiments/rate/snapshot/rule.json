@@ -1,0 +1,50 @@
+{
+  "least": {
+    "name": "S22",
+    "eligible": 32,
+    "fallback": false,
+    "metric": "shared",
+    "limit": 8,
+    "normalized_minimum": 0.025106280705542102
+  },
+  "smaller": {
+    "name": "S22",
+    "eligible": 3,
+    "fallback": false,
+    "metric": "shared",
+    "limit": 4,
+    "normalized_minimum": 0.025106280705542102
+  },
+  "wire": {
+    "name": "P4",
+    "eligible": 32,
+    "fallback": false,
+    "metric": "wire",
+    "limit": 8,
+    "normalized_minimum": 0.045026581312906676
+  },
+  "strict": {
+    "name": "F44",
+    "eligible": 18,
+    "fallback": false,
+    "metric": "shared",
+    "limit": 8,
+    "normalized_minimum": 0.017128091944439455
+  },
+  "raw": {
+    "name": "S22",
+    "eligible": 32,
+    "fallback": false,
+    "metric": "raw",
+    "limit": 8,
+    "normalized_minimum": 0.025106280705542102
+  },
+  "cold": {
+    "name": "S22",
+    "eligible": 32,
+    "fallback": false,
+    "metric": "total",
+    "limit": 8,
+    "normalized_minimum": 0.025106280705542102
+  }
+}

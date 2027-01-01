@@ -1,0 +1,13 @@
+ref,issued,same_market,booked,added,lost,delta,both
+T-IPD,same,1,1616,0,0,0,161
+T-IPD,same,0,317,14,16,-2,5
+T-IPD,W earlier,1,111,7,16,-9,0
+T-IPD,W earlier,0,235,30,14,16,2
+T-IPD,W later,1,142,11,7,4,0
+T-IPD,W later,0,275,16,30,-14,4
+T-X,same,1,1451,0,0,0,171
+T-X,same,0,409,19,17,2,5
+T-X,W earlier,1,171,9,16,-7,0
+T-X,W earlier,0,308,22,25,-3,2
+T-X,W later,1,132,10,9,1,0
+T-X,W later,0,225,8,34,-26,4

@@ -1,0 +1,612 @@
+{
+ "epoch": "2024-04",
+ "salt": "QL5-revision-2024-04:",
+ "assets": [
+  "POLS",
+  "DAR",
+  "KEY",
+  "MDT",
+  "ARKM",
+  "SXP",
+  "KLAY",
+  "DGB",
+  "BAL",
+  "ORN",
+  "XEC",
+  "WAN",
+  "COMBO",
+  "COS",
+  "KP3R",
+  "GLMR"
+ ],
+ "excluded": [
+  "1INCH",
+  "1MBABYDOGE",
+  "AAVE",
+  "ACE",
+  "ACH",
+  "ACM",
+  "ADA",
+  "ALGO",
+  "ALICE",
+  "ALPINE",
+  "ALT",
+  "AMP",
+  "ANKR",
+  "API3",
+  "APT",
+  "ARB",
+  "ARPA",
+  "ASR",
+  "ASTR",
+  "ATA",
+  "ATOM",
+  "AUCTION",
+  "AVA",
+  "AVAX",
+  "AXS",
+  "BADGER",
+  "BANANA",
+  "BANANAS31",
+  "BAND",
+  "BAT",
+  "BCH",
+  "BEL",
+  "BICO",
+  "BNB",
+  "BNSOL",
+  "BOME",
+  "BONK",
+  "BROCCOLI714",
+  "BTC",
+  "BTTC",
+  "C98",
+  "CAKE",
+  "CGPT",
+  "CHR",
+  "CHZ",
+  "CITY",
+  "CKB",
+  "CLV",
+  "COMP",
+  "COTI",
+  "CRV",
+  "CVP",
+  "DASH",
+  "DEXE",
+  "DODO",
+  "DOGE",
+  "DOT",
+  "DREP",
+  "EDU",
+  "EGLD",
+  "EIGEN",
+  "ENA",
+  "ENJ",
+  "ENS",
+  "ERN",
+  "ETC",
+  "ETH",
+  "ETHDOWN",
+  "EUR",
+  "FDUSD",
+  "FIDA",
+  "FIL",
+  "FIO",
+  "FLM",
+  "FLOKI",
+  "FLUX",
+  "FTT",
+  "FUN",
+  "GALA",
+  "GHST",
+  "GLM",
+  "GMT",
+  "GMX",
+  "GNO",
+  "GNS",
+  "GPS",
+  "GRT",
+  "GTC",
+  "HBAR",
+  "HIFI",
+  "ICP",
+  "ICX",
+  "ID",
+  "ILV",
+  "IMX",
+  "INJ",
+  "IO",
+  "IOST",
+  "IOTA",
+  "JASMY",
+  "KAVA",
+  "KMD",
+  "KSM",
+  "LDO",
+  "LINA",
+  "LINK",
+  "LPT",
+  "LSK",
+  "LTC",
+  "LTO",
+  "LUMIA",
+  "LUNC",
+  "MAGIC",
+  "MANA",
+  "MANTA",
+  "MAV",
+  "MBL",
+  "ME",
+  "MKR",
+  "MLN",
+  "NEAR",
+  "NEO",
+  "NKN",
+  "NULS",
+  "OG",
+  "OGN",
+  "OM",
+  "ONE",
+  "OP",
+  "OXT",
+  "PENGU",
+  "PEOPLE",
+  "PEPE",
+  "PHA",
+  "PIVX",
+  "PIXEL",
+  "POLYX",
+  "PORTAL",
+  "PORTO",
+  "POWR",
+  "PSG",
+  "QKC",
+  "QTUM",
+  "QUICK",
+  "RENDER",
+  "REQ",
+  "RIF",
+  "RLC",
+  "ROSE",
+  "RSR",
+  "RUNE",
+  "SAND",
+  "SEI",
+  "SHIB",
+  "SKL",
+  "SNX",
+  "SOL",
+  "STEEM",
+  "STPT",
+  "STX",
+  "SUI",
+  "SUPER",
+  "SUSHI",
+  "SYN",
+  "SYS",
+  "TAO",
+  "TFUEL",
+  "THE",
+  "THETA",
+  "TIA",
+  "TRB",
+  "TRU",
+  "TRUMP",
+  "TRX",
+  "TVK",
+  "TWT",
+  "UFT",
+  "UNI",
+  "VELODROME",
+  "VIC",
+  "VITE",
+  "WBTC",
+  "WLD",
+  "XAI",
+  "XLM",
+  "XRP",
+  "XTZ",
+  "XVG",
+  "YFI",
+  "YFII",
+  "YGG",
+  "ZEC",
+  "ZEN",
+  "ZIL",
+  "ZK"
+ ],
+ "screen": [
+  {
+   "asset": "POLS",
+   "accepted": true,
+   "daily": "26aeadbfcfb1a3341cd5963dd016cdafefe36988ae8006858ea866d37ec0aa43",
+   "quote": 44957100.913569994,
+   "count": 736737,
+   "minute": "e7a1c1f3f05c8610acea4e06014d9696a22a87cca19910599afc9150bbfb2b64",
+   "median5": 43.0,
+   "median_hour": 88.7502957192782,
+   "reason": "selected"
+  },
+  {
+   "asset": "BRKBB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "SCR",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "STO",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "BUSD",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "NXPC",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "PLTRB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "DAR",
+   "accepted": true,
+   "daily": "d8d23eee683c76de4b171cbbd3bee918e2fc5a664beec3eb867f0c7506ea13b4",
+   "quote": 105219288.4503,
+   "count": 1607110,
+   "minute": "6f30004721c1c8d68a604547a77e6c07f39eb192c7dd354b507fce3d586894c8",
+   "median5": 111.0,
+   "median_hour": 103.31271144636582,
+   "reason": "selected"
+  },
+  {
+   "asset": "KEY",
+   "accepted": true,
+   "daily": "f4e47d4af660a03b61e6f074eca06c15e49bbf96848512ccd1615753b6ee9e7d",
+   "quote": 226112043.15684,
+   "count": 2134010,
+   "minute": "0785b32ecc87d6f8f898c38c3256de76e594df392eb21c926d94024c00a13a76",
+   "median5": 126.0,
+   "median_hour": 112.62452834464898,
+   "reason": "selected"
+  },
+  {
+   "asset": "RKLBB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "MDT",
+   "accepted": true,
+   "daily": "a21ddca4691845dec5749b4002bd0ef6067ba44f4a6f4de53ee9826ba2901317",
+   "quote": 127428944.05154599,
+   "count": 1629170,
+   "minute": "f5eeefcecf9dd0f03f20505b6ed11cc5f1c53b073dc83ae5c4169a3ad29231e2",
+   "median5": 112.0,
+   "median_hour": 104.637982059508,
+   "reason": "selected"
+  },
+  {
+   "asset": "ARKM",
+   "accepted": true,
+   "daily": "06f17c4d54a0d497acb20216909ef6516bd50dbf4a9ba251f46e467990357171",
+   "quote": 1139143795.8819,
+   "count": 6993410,
+   "minute": "6b7a2c4957a9b16e467f80ef8115f4c627c830bf0b6c58c9e7dc801aa8df57dc",
+   "median5": 533.0,
+   "median_hour": 153.8442024943141,
+   "reason": "selected"
+  },
+  {
+   "asset": "RED",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "CBRSB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "SXP",
+   "accepted": true,
+   "daily": "516fefbd0cf44f0d3e974808d1150a8a65c3c9a1cc01fcf299a45a201af344c3",
+   "quote": 137686379.47929,
+   "count": 870100,
+   "minute": "c19c68cb58ce76bb60c2d118d9ce8df1b5f4a06704ee2650cf0096c1989417a4",
+   "median5": 56.0,
+   "median_hour": 89.40376186999222,
+   "reason": "selected"
+  },
+  {
+   "asset": "G",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "PUMP",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "NEBL",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "COHRB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "AUTO",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "AIGENSYN",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "ONDO",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "SHAZB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "BCHSV",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "D",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "FRHCB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "KLAY",
+   "accepted": true,
+   "daily": "3c9d0e3a112ab6c10aad892852798030fe456510ece765a0ac90889a1f60a882",
+   "quote": 142050065.46208,
+   "count": 1215554,
+   "minute": "b9c6b44cc8460d227ecfd041807eac274de9651a96ed6408ccb9be305ce1016f",
+   "median5": 86.0,
+   "median_hour": 83.39359292688178,
+   "reason": "selected"
+  },
+  {
+   "asset": "NUB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "HNT",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "DGB",
+   "accepted": true,
+   "daily": "eb00afe8519bd4d227fd3fb0e06df66a503561fe3db7f36945cab83422361d07",
+   "quote": 126909178.40491599,
+   "count": 1052284,
+   "minute": "f148c119c02044bdd1dcb2e7c05b9f187594ae087645a93c3514b6a10d99deff",
+   "median5": 42.0,
+   "median_hour": 119.19910728713376,
+   "reason": "selected"
+  },
+  {
+   "asset": "MET",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "BAL",
+   "accepted": true,
+   "daily": "e22bfd62f5d3bf5b4034af5f5bda49574b57fb0e70d7bc50eb50919de40cc44c",
+   "quote": 48935696.11056,
+   "count": 488118,
+   "minute": "eca421d38d138db44c1e7b80808f042de3e99c5843181ca874563cb14a3e9b9b",
+   "median5": 31.0,
+   "median_hour": 83.2125302358494,
+   "reason": "selected"
+  },
+  {
+   "asset": "SOXXB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "TOMO",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "RDDTB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "QNTB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "TENCENTB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "AAVEDOWN",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "SXPDOWN",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "ACT",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "YB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "AMCB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "ORN",
+   "accepted": true,
+   "daily": "d606931c8a43c4a08915ed1fdceb6cf9a5d39b71fc6b7be04acc33031e48d21f",
+   "quote": 219117893.64630002,
+   "count": 3297606,
+   "minute": "d09a73d7c3c69a93cef44e17f7d9454b0cdaaeb779f65e33c5d80a02d869f401",
+   "median5": 234.0,
+   "median_hour": 137.99063604082514,
+   "reason": "selected"
+  },
+  {
+   "asset": "XEC",
+   "accepted": true,
+   "daily": "7f766924238f5744b99040f0a9f9b0e7f6abcaab59221a964d58750aafefaf28",
+   "quote": 394837280.0564028,
+   "count": 2814561,
+   "minute": "77d018367410692fdabcf09bc383b21215ec7ca5ea39135576a57f5dfbe4f69c",
+   "median5": 172.0,
+   "median_hour": 110.98527814692943,
+   "reason": "selected"
+  },
+  {
+   "asset": "C",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "WAN",
+   "accepted": true,
+   "daily": "ebf71e20917c684d13fcd88e3fcf90ef217ee9a6fc000ee76a37dd6754d56b57",
+   "quote": 61111145.36490001,
+   "count": 919387,
+   "minute": "dceacf1ff8ac7e88d5ea5c39ee131f8704fff00574232b49fce5ac41b635cc3f",
+   "median5": 51.0,
+   "median_hour": 119.38223070723151,
+   "reason": "selected"
+  },
+  {
+   "asset": "COMBO",
+   "accepted": true,
+   "daily": "98a0b2d22bf340d3371426e082400b4b87d1042449aa20ef536a96403d3a1253",
+   "quote": 103964569.85962,
+   "count": 1433922,
+   "minute": "af9247e5a23dde34eb83eb5d5c342394be84b16e40cef70549f8f3f261d8d2ed",
+   "median5": 89.0,
+   "median_hour": 108.97616598960477,
+   "reason": "selected"
+  },
+  {
+   "asset": "GIGGLE",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "UNIDOWN",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "NPXS",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "COS",
+   "accepted": true,
+   "daily": "16b5e8f886539df9065a80f06976a69ec9bd2bc0d23d9a6cfb755c4d857bdf0b",
+   "quote": 708219630.7022941,
+   "count": 4040750,
+   "minute": "7d8ce0d8cb284bdeb1a3c65a465938475f72febb33d69f2b7ed92f5d6e465577",
+   "median5": 160.0,
+   "median_hour": 180.35500459359736,
+   "reason": "selected"
+  },
+  {
+   "asset": "MUUB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "KP3R",
+   "accepted": true,
+   "daily": "f6840245e90cc626082f978b5d626fd26bbfc3eb4a2b7bac621b10863f29393f",
+   "quote": 168179369.25120002,
+   "count": 3181404,
+   "minute": "e64e2bae3b6918b86bc9141029b739be9559fcee1d6bf025a0efa7161d7d584a",
+   "median5": 177.0,
+   "median_hour": 109.67843853911594,
+   "reason": "selected"
+  },
+  {
+   "asset": "YFIDOWN",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "S",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "ROBO",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "ASTSB",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "NBT",
+   "accepted": false,
+   "reason": "absent_daily"
+  },
+  {
+   "asset": "GLMR",
+   "accepted": true,
+   "daily": "846ead6c0a5b1491fa514883c1541018c53c56447faef089bc6b7398c17a38e7",
+   "quote": 156220155.77562,
+   "count": 1185480,
+   "minute": "2a6645ad213d84e61d7fc6a9208afab37f462c4fc53cdc7770dd62876c3ef619",
+   "median5": 82.0,
+   "median_hour": 102.48952614871808,
+   "reason": "selected"
+  }
+ ]
+}

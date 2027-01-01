@@ -1,0 +1,136 @@
+{
+ "rule": 0.2,
+ "miss": 10,
+ "fraction": 0.5,
+ "models": {
+  "word": {
+   "checks": 22325,
+   "hits": 13380,
+   "fp": 8945,
+   "misses": 5856,
+   "cost": 147785.0
+  },
+  "raw": {
+   "checks": 21168,
+   "hits": 13201,
+   "fp": 7967,
+   "misses": 6035,
+   "cost": 147523.0
+  },
+  "raw_word": {
+   "checks": 20787,
+   "hits": 13080,
+   "fp": 7707,
+   "misses": 6156,
+   "cost": 147747.0
+  },
+  "base": {
+   "checks": 22538,
+   "hits": 13362,
+   "fp": 9176,
+   "misses": 5874,
+   "cost": 148088.0
+  },
+  "candle": {
+   "checks": 19904,
+   "hits": 12332,
+   "fp": 7572,
+   "misses": 6904,
+   "cost": 150604.0
+  },
+  "soft": {
+   "checks": 21385,
+   "hits": 13181,
+   "fp": 8204,
+   "misses": 6055,
+   "cost": 147840.0
+  },
+  "shape": {
+   "checks": 22242,
+   "hits": 13334,
+   "fp": 8908,
+   "misses": 5902,
+   "cost": 147932.0
+  }
+ },
+ "pairs": {
+  "word/base": {
+   "add_hits": 500,
+   "lose_hits": 482,
+   "add_false": 1468,
+   "save_false": 1699,
+   "extra": -213,
+   "benefit": 303,
+   "per1000": 1.184426549917911,
+   "per1000_ci": [
+    0.046070395946763515,
+    2.3419030755241104
+   ]
+  },
+  "word/raw": {
+   "add_hits": 566,
+   "lose_hits": 387,
+   "add_false": 2059,
+   "save_false": 1081,
+   "extra": 1157,
+   "benefit": -262,
+   "per1000": -1.024157610820108,
+   "per1000_ci": [
+    -2.39919337467424,
+    0.356178180575362
+   ]
+  },
+  "word/soft": {
+   "add_hits": 392,
+   "lose_hits": 193,
+   "add_false": 1358,
+   "save_false": 617,
+   "extra": 940,
+   "benefit": 55,
+   "per1000": 0.21499491830193104,
+   "per1000_ci": [
+    -0.8037483510170536,
+    1.3239236228597118
+   ]
+  },
+  "word/shape": {
+   "add_hits": 537,
+   "lose_hits": 491,
+   "add_false": 1604,
+   "save_false": 1567,
+   "extra": 83,
+   "benefit": 147,
+   "per1000": 0.5746227816433429,
+   "per1000_ci": [
+    -0.6230229586767334,
+    1.7940119876923424
+   ]
+  },
+  "word/candle": {
+   "add_hits": 1507,
+   "lose_hits": 459,
+   "add_false": 2884,
+   "save_false": 1511,
+   "extra": 2421,
+   "benefit": 2819,
+   "per1000": 11.01946681260261,
+   "per1000_ci": [
+    6.382123063594999,
+    16.31813057341825
+   ]
+  },
+  "raw_word/raw": {
+   "add_hits": 184,
+   "lose_hits": 305,
+   "add_false": 584,
+   "save_false": 844,
+   "extra": -381,
+   "benefit": -224,
+   "per1000": -0.8756156672660464,
+   "per1000_ci": [
+    -1.7781006067838565,
+    0.0077777380726576605
+   ]
+  }
+ }
+}

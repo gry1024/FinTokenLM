@@ -1,0 +1,5 @@
+# Python 3.11. CPU is enough for running the local service and the saved readers.
+numpy>=1.26,<3
+scipy>=1.12,<2
+requests>=2.31,<3
+torch>=2.4,<3

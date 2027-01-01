@@ -1,0 +1,62 @@
+{
+  "train_symbols": [
+    "ADA",
+    "ASTR",
+    "ATOM",
+    "BTC",
+    "CHR",
+    "DOT",
+    "ETC",
+    "ETH",
+    "GLM",
+    "KAVA",
+    "NEAR",
+    "ONE",
+    "STX",
+    "SUI",
+    "UNI",
+    "XLM"
+  ],
+  "first": 1788314400,
+  "last": 1793486400,
+  "last_outcome": 1793490300,
+  "timestamps": 4311,
+  "observations": 68976,
+  "events": 8486,
+  "parameters": {
+    "objective": "binary",
+    "metric": "binary_logloss",
+    "num_threads": 1,
+    "min_data_in_leaf": 128,
+    "learning_rate": 0.055,
+    "lambda_l2": 4.0,
+    "max_bin": 127,
+    "feature_fraction": 1.0,
+    "bagging_fraction": 1.0,
+    "seed": 128,
+    "deterministic": true,
+    "force_col_wise": true,
+    "verbosity": -1
+  },
+  "rounds": 160,
+  "capacities": [
+    7,
+    15
+  ],
+  "lightgbm": "4.7.0",
+  "numpy": "2.4.6",
+  "export_error": {
+    "clock_7": 1.1102230246251565e-16,
+    "clock_15": 2.7755575615628914e-17,
+    "variance_7": 5.551115123125783e-17,
+    "variance_15": 1.1102230246251565e-16,
+    "recent_7": 5.551115123125783e-17,
+    "recent_15": 1.1102230246251565e-16,
+    "micro_7": 1.1102230246251565e-16,
+    "micro_15": 1.1102230246251565e-16,
+    "timing_variance_7": 1.1102230246251565e-16,
+    "timing_variance_15": 5.551115123125783e-17,
+    "lag_variance_7": 5.551115123125783e-17,
+    "lag_variance_15": 5.551115123125783e-17
+  }
+}
